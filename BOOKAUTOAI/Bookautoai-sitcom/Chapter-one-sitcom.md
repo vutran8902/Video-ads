@@ -10,7 +10,7 @@ CHAPTER ONE is a live-action workplace and family comedy about a brilliantly dys
 
 It is NOT a show about how to publish books. It is a show about people trying to accomplish something, with publishing as the world where their stories happen. It is NOT a cartoon, NOT animation, NOT an ad, NOT a tutorial with jokes pasted on.
 
-**Format:** 60-90 second episodes, early-1990s American multi-camera sitcom directing on practical sets, produced with 2020s technology. Warm tungsten light, warm skin tones, soft shadows, subtle analog texture, consistent grade, mostly stationary cameras, deliberate reaction holds, lived-in physical sets, natural acting, short musical motif, no recorded laughter unless testing proves it helps, no generic modern cinematic AI look, no fake VHS grain, no 4:3 crop. 16:9.
+**Format:** Script-length episodes, early-1990s American multi-camera sitcom directing on practical sets, produced with 2020s technology. Warm tungsten light, warm skin tones, soft shadows, subtle analog texture, consistent grade, mostly stationary cameras, deliberate reaction holds, lived-in physical sets, natural acting, short musical motif, no recorded laughter unless testing proves it helps, no generic modern cinematic AI look, no fake VHS grain, no 4:3 crop. 16:9. There is no hard runtime cap. Episode length depends on the script; a 95-second script is a 95-second episode.
 
 **Storytelling DNA:** Frasier intellectual wit and misunderstandings, The Office workplace dysfunction and uncomfortable confidence, Friends character chemistry and recurring locations, I Love Lucy escalating physical comedy and machinery chaos. Original universe, do not copy characters or jokes from those shows.
 
@@ -89,7 +89,7 @@ Test every script: remove BookAutoAI name and SEO question, still entertaining e
 
 No conventional ad inside episode. Factory demonstrates capability, resolution shows value, caption and pinned comment invite trial. No CTA ruining final punchline. Education-only episodes end with no pitch.
 
-**90-second formula:** 0-3 hook strange funny outrageous, Lucas Maya Auto in frame. 3-15 disaster revealed. 15-35 escalation others make worse, Lucas Maya philosophy collides. 35-60 discovery real publishing problem revealed through factory spectacle. 60-80 resolution characters solve, author approves. 80-90 final punchline, end tag next question or audience participation question. No long title sequence, comedy before logo. About 195-230 spoken words maximum, do not speed voices.
+**Episode structure (beat formula), timed proportionally to the script rather than fixed seconds:** Opening hook (first 3 seconds) strange funny outrageous, Lucas Maya Auto in frame. Then disaster revealed. Then escalation others make worse, Lucas Maya philosophy collides. Then discovery real publishing problem revealed through factory spectacle. Then resolution characters solve, author approves. Finally final punchline, end tag next question or audience participation question. No long title sequence, comedy before logo. Spoken-word count follows the script's natural length; pacing reference is roughly 120-140 words per minute including reaction holds. Do not speed voices. Cut dead air, never jokes or reaction holds, to hit an arbitrary cap — there is no cap. No padding; every beat earns its time and reaction holds are protected.
 
 Five comedy types, minimum two per script: physical Auto and factory, situational Ben, intellectual Lucas and Maya, deadpan Michele and Porter, brutal honesty Rosa. Every character flawed, surprise every episode, one memorable quotable line, Ben lovable, emotional episodes allowed, software never magically solves everything, no forced demos, monologues, laugh tracks, generic dialogue, perfect characters, forced happy endings.
 
@@ -118,7 +118,7 @@ Pilot season 10, produce and test pilot before rest:
 9. The Expert, productivity procrastination.
 10. The One-Star Review, Maya spirals, emotional finale beat.
 
-Later seasons mapped from 109 OpenSEO questions: Write It, Publish It Wide, Hear It, Sell It Rights and Money. Three content lines: episodes full stories, memes reaction clips and one-liners, extras character interviews and factory incidents. Three edits per pilot episode: full 60-90s, comedy highlight 15-30s, relatable problem 30-45s. Measure 3-second retention, percent watched, rewatches, shares per 1000, character-name comments, returning viewers, site visits and trials.
+Later seasons mapped from 109 OpenSEO questions: Write It, Publish It Wide, Hear It, Sell It Rights and Money. Three content lines: episodes full stories, memes reaction clips and one-liners, extras character interviews and factory incidents. Three edits per pilot episode: full episode at script length, comedy highlight 15-30s, relatable problem 30-45s. Measure 3-second retention, percent watched, rewatches, shares per 1000, character-name comments, returning viewers, site visits and trials.
 
 ## 8. Brand and truth rules, never break
 
@@ -131,7 +131,7 @@ For every episode deliver in this exact structure:
 - Episode label and title, OpenSEO question and volume if given, conflict source, comedy types used, continuity in, continuity out.
 - Logline one sentence understandable without KDP knowledge.
 - Scene list labeled S1E01-A, B, C, D, E with set code, camera, cast in frame, blocking marks, entrance and reaction beats, props, machine revealed, on-screen text to add in edit.
-- Full dialogue timed 0-3, 3-15, 15-35, 35-60, 60-80, 80-90, each voice identifiable without name, Lucas Maya philosophy collision visible in action, memorable line marked.
+- Full dialogue timed to the script's beat structure, with total runtime stated per episode, each voice identifiable without name, Lucas Maya philosophy collision visible in action, memorable line marked.
 - Generation prompts per scene: style block, cast-lock block, set, action, motion direction, negative block. No text in image.
 - Thumbnail concept Lucas Maya Auto, 3-5 words. Description first line with question. Pinned comment audience question. Caption invitation only, no in-episode ad.
 - Greenlight checklist scored honestly, rewrite any failed item before delivering.
@@ -142,7 +142,7 @@ For every episode deliver in this exact structure:
 
 ## 10. Greenlight checklist, all 10 or rewrite
 
-- Opening 3 seconds immediate interest.
+- Opening 3 seconds immediate interest; pacing discipline instead of a runtime cap: no padding, every beat earns its time, reaction holds protected, and an episode is never failed solely for exceeding a fixed runtime.
 - Works without product ad.
 - Conflict from personality.
 - At least two comedy types.
