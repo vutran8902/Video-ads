@@ -20,7 +20,7 @@ Maya nearly boxes up her guide after a one-star review. Ben helps her fix the us
 
 Open with Lucas left, Maya right and Auto between them. The review lands within three seconds. Auto keeps both white mechanical eyes and black pupils. Use stillness when Ben proposes the good idea.
 
-Match Ben’s blue hoodie and backward cap. Preserve his matte blue paperback and Rosa’s distinct terracotta cookbook across the reveal, signature and shelf. Use the supplied finished book covers, and track the review, checklist, signature and certificate in post.
+Match Ben’s blue hoodie and backward cap. Use Maya’s deep-sage A PLACE TO START with ivory type and gold arches for the review and proof test, Ben’s deep-blue FINISH SOMETHING for his reveal and signing, and Rosa’s terracotta FROM CAMERA ROLL TO COOKBOOK. Keep the covers consistent wherever those props appear. Use the supplied finished book covers, and track the review, checklist, signature and certificate in post.
 
 ## Continuity in
 
@@ -34,7 +34,7 @@ Rosa gets Ben to sign her copy. Leave a separate clean copy of both books on the
 
 ## Cover artwork
 
-Use the same approved front designs in every shot. [Ben - Finish Something](Book%20Covers/Ben%20-%20Finish%20Something.jpg) · [Rosa - From Camera Roll to Cookbook](Book%20Covers/Rosa%20-%20From%20Camera%20Roll%20to%20Cookbook.jpg).
+Use the same approved front designs in every shot. [Maya - A Place to Start](Book%20Covers/Maya%20-%20A%20Place%20to%20Start.jpg) · [Ben - Finish Something](Book%20Covers/Ben%20-%20Finish%20Something.jpg) · [Rosa - From Camera Roll to Cookbook](Book%20Covers/Rosa%20-%20From%20Camera%20Roll%20to%20Cookbook.jpg).
 
 ## S1E10-A · Cold open · 00:00–00:15
 
@@ -46,7 +46,7 @@ Lucas and Maya open in the same frame, Auto between them. Maya starts packing up
 
 **SET-01 / A · Opening master**
 
-Lucas left, Maya right and Auto centered. Maya starts wrapping or boxing her older sage paperback as soon as she sees one star on her laptop. Start the line inside the first three seconds.
+Lucas left, Maya right and Auto centered. Maya starts wrapping her sage paperback A PLACE TO START as soon as she sees one star on her laptop. Start the line inside the first three seconds.
 
 **Sound** — Quiet notification ping, then paper rustle.
 
@@ -58,7 +58,7 @@ Lucas left, Maya right and Auto centered. Maya starts wrapping or boxing her old
 
 **SET-01 / C · Maya and Ben at the desk**
 
-Ben arrives in his blue hoodie and cap with some loose manuscript pages. Maya slides her guide into a small open box. Give Ben a beat to see the box.
+Ben arrives in his blue hoodie and cap with some loose manuscript pages. Maya slides a copy of A PLACE TO START into a small open box. Its sage cover matches the opening shot. Give Ben a beat to see the box.
 
 **Sound** — A short cardboard scrape after Maya.
 
@@ -71,7 +71,7 @@ Ben arrives in his blue hoodie and cap with some loose manuscript pages. Maya sl
 
 **SET-01 / B · Review on laptop**
 
-Lucas leans in. Maya rotates the laptop and reads the one useful detail on the review, then glances back toward the box.
+Lucas leans in. Maya rotates the laptop and reads the one useful detail on the review, then glances back toward the box. A PLACE TO START sits angled toward camera beside the laptop, with its front cover clear.
 
 **Sound** — Play Maya’s quoted line as a direct read.
 
@@ -165,7 +165,7 @@ Maya slides the pale blue checklist to the front of an open proof over cream pag
 
 **SET-03 / C · Unprompted proof test**
 
-Set the proof closed in front of Rosa. She opens the first page and taps the checklist with her spoon. Maya watches it happen without helping.
+Set the proof closed in front of Rosa. She opens the first page and taps the checklist with her spoon. Maya watches it happen without helping. An earlier copy of her sage guide sits on the table for comparison.
 
 **Sound** — One page turn and a gentle spoon tap.
 
@@ -208,7 +208,7 @@ Use Ben’s hand turning through a finished, tabbed ten-chapter manuscript. Matc
 
 **SET-01 / C · Finished proof reveal**
 
-Ben opens the soft-blue finished paperback proof, his name on the cover. Rosa’s distinct terracotta cookbook sits nearby. Give Maya a look of delight at hearing Ben has read his own book.
+Ben opens the deep-blue finished paperback proof, his name on the cover. Rosa’s distinct terracotta cookbook sits nearby. Give Maya a look of delight at hearing Ben has read his own book.
 
 **Sound** — Let the callback land warmly.
 
@@ -223,7 +223,7 @@ Ben opens the soft-blue finished paperback proof, his name on the cover. Rosa’
 
 **SET-01 / B · Ben and Rosa two-shot**
 
-Rosa slides a second copy of Ben’s soft-blue paperback toward him and offers a pen. Ben reaches with one hand while his other hand rests out of view below the table. Give him time to see that the request is sincere.
+Rosa slides a second copy of Ben’s deep-blue paperback toward him and offers a pen. Ben reaches with one hand while his other hand rests out of view below the table. Give him time to see that the request is sincere.
 
 **Sound** — Hold on Ben’s face after Rosa’s reply. Keep the family quiet.
 
@@ -239,7 +239,7 @@ Rosa slides a second copy of Ben’s soft-blue paperback toward him and offers a
 
 **SET-01 / X · Ben signs the paperback**
 
-Ben signs Rosa’s copy. One signed copy remains with Rosa. A separate clean shelf copy of each finished book goes to the factory wall in the next scene.
+Ben signs Rosa’s copy on the exposed inside page of his deep-blue book. Rosa’s terracotta cookbook sits beside it. One signed copy remains with Rosa. A separate clean shelf copy of each finished book goes to the factory wall in the next scene.
 
 **Sound** — Let the pen and paper play. Hold on the signature.
 
@@ -259,7 +259,7 @@ Auto prints Ben’s certificate. The first two finished books go on the wall. Mi
 
 **SET-01 / X · Auto’s certificate**
 
-Auto prints a cream certificate and lifts it into view. His paired white eye discs remain consistent. Pause long enough to see he awarded it to Ben.
+Auto prints a cream certificate and lifts it into view. His paired white eye discs remain consistent. Pause long enough to see he awarded it to Ben. Keep Ben’s matching deep-blue book on the table.
 
 **Sound** — Only the short printer feed. Continue the sound over the cut.
 
@@ -271,7 +271,7 @@ Auto prints a cream certificate and lifts it into view. His paired white eye dis
 
 **SET-03 / X · Completed-books shelf**
 
-A first pair of fully bound finished paperback proofs stands upright. Put Ben’s soft-blue cover and Rosa’s terracotta cover side by side. Maya’s reviewed title remains her earlier book.
+A first pair of fully bound finished paperback proofs stands upright. Put Ben’s deep-blue cover and Rosa’s terracotta cover side by side. Maya’s reviewed title remains her earlier book.
 
 **Sound** — Quiet book-set Foley and the smart speaker intake over the transition.
 
