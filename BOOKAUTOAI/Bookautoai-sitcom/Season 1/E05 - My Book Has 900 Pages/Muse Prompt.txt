@@ -1,0 +1,11 @@
+You’re directing, generating, and editing S1E05 of CHAPTER ONE, an original live-action family and workplace sitcom set in a book factory and the apartment above it. Deliver “My Book Has 900 Pages.”
+
+Lucas builds systems. Maya brings author judgment. Auto is the full-size charcoal robot in a mustard scarf, now wearing a tiny mustard hardhat. Ben is a sincere beginner who confuses more pages with more value. Rosa gives him a better example with her recipes. Porter is the deadpan hallway voice. Michele narrates from the smart speaker. Keep both voices offscreen.
+
+Open START HERE.md, read the illustrated storyboard and exact shot notes, and use Shot List.csv and Dialogue - Script.txt for the cut and spoken lines. Generate one clip per numbered live-action shot and use the approved cast sheets and voice references. Match the supplied apartment and factory plates. Use the written blocking wherever a still differs. Stage and light it like a 1990s Hollywood multicamera sitcom on real sets with modern devices. Keep Lucas and Maya with Auto between them in the first three seconds.
+
+Ben’s paper stack enters on a blue dolly and looks taller than Auto. The visor lowers on “Filler approaching.” Keep the stack physically grounded and protect the page-turn and desk-creak beats. The Word Counter loops cards and overheats before Maya pulls the separate sage Approval Lever. Sort the pages into KEEP, CUT and REPEAT. Add the headings, labels, and all readable text in post. The 900-page count and $799 price come from the joke. Ben ends with ten tight chapters in his plan and price undecided, based on value, format, and costs. Rosa’s 24 recipe pages stay separate.
+
+Finish with the chair holding cut pages, Michele’s dry speaker line, and Auto’s “Filler detected. Author learning.” Hold the family, cut to black, then use the supplied CHAPTER ONE end card. The two educational questions and invitation belong in the release copy. Use the supplied 900 PAGES? thumbnail separately.
+
+Export a 16:9 1080p MP4. The board budgets 94 seconds through the title card. Conform the cut to natural delivery and protect the reactions. Deliver a separate SRT timed to the final audio, plus numbered clips and an editable timeline where supported. If an asset is inaccessible, identify the file and continue where you can.
