@@ -1,0 +1,82 @@
+1
+00:00:00,000 --> 00:00:02,100
+If you're still creating nonfiction
+books
+
+2
+00:00:02,100 --> 00:00:05,250
+by copying and pasting chapter after
+chapter from ChatGPT,
+
+3
+00:00:05,250 --> 00:00:07,611
+there's a much better way
+
+4
+00:00:07,611 --> 00:00:09,500
+to manage your workflow.
+
+5
+00:00:09,500 --> 00:00:11,500
+BookAutoAI was built specifically
+
+6
+00:00:11,500 --> 00:00:13,500
+for nonfiction book creation.
+
+7
+00:00:13,500 --> 00:00:16,500
+It organizes your table of contents,
+
+8
+00:00:16,500 --> 00:00:19,500
+develops your chapters
+
+9
+00:00:19,500 --> 00:00:22,000
+and keeps your entire manuscript
+
+10
+00:00:22,000 --> 00:00:23,500
+inside one project.
+
+11
+00:00:23,500 --> 00:00:27,000
+You can edit your content,
+
+12
+00:00:27,000 --> 00:00:29,000
+generate a cover
+
+13
+00:00:29,000 --> 00:00:32,500
+and download a professionally
+formatted manuscript.
+
+14
+00:00:32,500 --> 00:00:34,100
+No more stitching dozens
+
+15
+00:00:34,100 --> 00:00:35,300
+of conversations together.
+
+16
+00:00:35,300 --> 00:00:36,900
+No more starting from
+
+17
+00:00:36,900 --> 00:00:38,500
+an empty Word document.
+
+18
+00:00:38,500 --> 00:00:40,500
+Just one dedicated workspace
+
+19
+00:00:40,500 --> 00:00:42,500
+for your next book.
+
+20
+00:00:42,500 --> 00:00:47,500
+Try it at BookAutoAI.com.
