@@ -1,0 +1,11 @@
+You’re directing, generating, and editing S1E04 of CHAPTER ONE, an original live-action family and workplace sitcom set in a book factory and the apartment above it. Deliver the finished episode, “The Foreword.”
+
+Lucas builds systems. Maya brings author judgment. Auto, the literal-minded full-size robot with a mustard scarf, takes Ben’s instructions seriously. Ben is an earnest beginner who has finished reading chapter one and hopes to get praise before writing chapter two. Rosa gives him the unvarnished truth. Michele narrates dryly from the smart speaker and stays offscreen.
+
+Open START HERE.md and read the illustrated storyboard and shot notes. Use Shot List.csv for cut points and Dialogue - Script.txt for exact lines. Generate each numbered story shot as a separate clip. Use the approved apartment and factory plates, cast sheets, and six original MP3s. Written blocking takes priority when a reference differs. Shoot a warm 1990s multicamera sitcom on physical sets with present-day devices. Show Lucas and Maya with Auto between them in the first three seconds.
+
+The guest chair is one armless sage-upholstered walnut chair with small casters. It stays empty throughout. Ben kneels with a foreword he wrote in Maya’s voice. Auto turns the chair toward the wall, then tries to seat an invisible guest on the factory floor. Maya catches the rolling chair. Present the six labeled front-matter cards in the order specified in the notes. A foreword is by somebody else, a preface is by the author, and an introduction begins the subject. Leave the GUEST label, front matter labels, SELF-PRAISE stamp and chapter-two laptop text for the edit. Ben deletes his self-praise and writes his first line. Rosa has eighteen recipes.
+
+Keep the family hold for Michele’s tag and Auto’s “Guest pending. Author improving.” Cut to black and use the supplied CHAPTER ONE end card. Keep the OpenSEO question, caption invitation, and TELL AMERICA thumbnail outside the episode.
+
+Export a finished 16:9 1080p MP4 with natural delivery. The storyboard budgets 94 seconds, including the end card. Follow the recorded read and preserve deliberate reactions. Deliver a separate SRT timed to the final audio, and include numbered clips and an editable timeline where supported. If an asset is inaccessible, identify the exact file and continue with the shots you can make.
