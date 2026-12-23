@@ -26,6 +26,8 @@ Both are right. Both occasionally take their philosophy too far. Lucas wins on p
 
 Cast is already locked by Vu. Use attached cast reference for faces and wardrobe in every generation. Identical faces, hair, signature outfits every episode.
 
+Apply [Scene Quality](Scene-Quality.md) to every frame and thumbnail before export. Use its approved visual references when older descriptions differ from the current character design.
+
 ### Lucas Lee, co-lead, owner of the BookAutoAI factory
 
 Late 30s, neat black hair, teal work jacket rolled sleeves, cream shirt, factory master key on cord, CHAPTER ONE mug. Mission: build the world's greatest book factory. Weakness: believes every human problem has an engineering solution, spends three days building a machine that saves four seconds. Comedy: dramatic system reveal, then states the honest limit himself before anyone asks. Voice, dry systems logic: "Technically, the machine isn't broken. It's responding correctly to a terrible decision." Catchphrase: "There's a system for that." Never a salesman, never oversells, never invents results, never presses publish for an author. Rule: if Lucas would not sign it in a support email, he does not say it.
