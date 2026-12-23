@@ -16,6 +16,10 @@ The latest user-approved character sheet and wardrobe direction govern the visua
 | Porter | Match the approved face, navy doorman uniform, and cap when visible. Follow the script for entrances and offscreen lines. | [Porter](../Character/Porter/Porter%20-%20Sitcom%20Character%20Sheet%20-%208K.png) |
 | Michele | Use her approved voice through the specified speaker or recording device. Follow the script for any visual representation of her voice. | [Michele’s voice](../Character/Michele/Voice/Michele%20-%20Voice%20Sample.mp3) |
 
+## Laptop continuity
+
+**Laptops** — Every laptop shown in a scene is an Apple MacBook. Match its finish and model across connected shots. When the rear lid is visible, show the Apple logo. Use the approved BookAutoAI screen references for product inserts.
+
 ## Review each shot
 
 1. Compare the expected cast and blocking with the whole frame. Check the opening positions for Lucas, Maya, and Auto. Verify who enters, who stays offscreen, and who holds each prop.
