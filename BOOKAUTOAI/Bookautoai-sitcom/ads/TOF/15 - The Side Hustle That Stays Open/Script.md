@@ -1,44 +1,62 @@
 # 15 · The Side Hustle That Stays Open
 
-**Audience** — People looking for a publishing side business they can start with one useful book.
+[Editable storyboard in Paper](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa9) · [Shot list and screen references](Storyboard.md)
 
-**Angle** — A book can stay listed online and earn royalties when readers buy it after launch.
+**Audience** — People looking for a publishing side business they can start with one useful nonfiction book.
+
+**Angle** — An ebook can stay listed for sale after the author closes their laptop. Sales can earn royalties.
 
 **Cast and set** — Ben, Maya, Auto, and Michele on voice-over. SET-07, the storefront window.
 
-**Runtime** — 40 seconds, 16:9.
+**Runtime** — 41 seconds, 16:9.
 
 ## Script
 
-### 0:00–0:05 · Clock out
+### 01 · 0:00–0:04 · Who’s on the night shift?
 
-Ben reaches for the shop’s light switch. Maya leaves the little display lamp on over a phone showing her ebook cover.
+Ben clicks off the counter lamp and lifts his keys. The phone stays lit in the dim shop. Maya taps the ebook cover with one finger.
 
-**MAYA** “You can go home. The book can stay on sale.”
+**BEN** “Who’s working the night shift?”
 
-**Opening overlay** — Build a book that can earn royalties after launch
+**MAYA** “The book.”
 
-### 0:05–0:12 · Where the book came from
+**Opening overlay** — Build a book you can sell while you’re off the clock.
 
-Ben looks from the display to an open laptop.
+### 02 · 0:04–0:10 · What the book started as
 
-**BEN** “You made the whole book?”
+Maya slides the lit phone beside her laptop. Ben sets the keys down. Keep the cover visible as Maya turns the laptop toward him.
 
-**MAYA** “I planned and produced it with BookAutoAI.”
+**MAYA** “I used BookAutoAI to turn a nonfiction idea into an ebook I could sell.”
 
-### 0:12–0:29 · Show the asset
+### 03 · 0:10–0:15 · Start with one useful idea
 
-Follow one real project, *Make Room for a Home Office*, from its outline to the editable manuscript, cover, and EPUB preview. Match the cover on the phone. Show Maya checking the finished ebook before taking the files to her publishing account.
+Put the cursor in the BookAutoAI idea field. Use this as the starting screen for a nonfiction guide about calmer daily routines.
 
-**MICHELE, voice-over** “BookAutoAI helps you build a nonfiction book from an idea. Edit the chapters, prepare the cover, and export the ebook. Once you list it, it can earn royalties when readers buy it.”
+**MICHELE, voice-over** “Start with a nonfiction idea. Tell BookAutoAI who it’s for.”
 
-### 0:29–0:35 · Employee of the night
+### 04 · 0:15–0:23 · Prepare the ebook
 
-Ben puts a tiny **BACK AT NINE** sign beside the phone. Auto quietly turns it to face Ben.
+Cut forward to EPUB Converter after the manuscript and cover review. Move the cursor from Source to Review & convert. Use the chapter and cover review as an edit cue.
 
-**AUTO** “That’s your sign.”
+**MICHELE, voice-over** “Review your chapters and cover. Then use BookAutoAI’s EPUB Converter to prepare the ebook file.”
 
-### 0:35–0:40 · End card
+**On screen** — Publishing tools included with paid plans.
+
+### 05 · 0:23–0:30 · The book stays open
+
+Cut to The Calm Mind Method reader-facing book page. Begin on the cover and sample spread. Drift toward “Get the book” so the audience sees where a reader would go.
+
+**MICHELE, voice-over** “Keep your book listed after launch. When someone buys a copy, you can earn a royalty.”
+
+### 06 · 0:30–0:36 · Back at nine
+
+Ben places a BACK AT NINE card in front of the phone. Auto rotates it to face Ben. Maya watches Ben take the hint.
+
+**AUTO** “Only one of you clocks in at nine.”
+
+### 07 · 0:36–0:41 · Start your free book plan
+
+Cut to the evergreen BookAutoAI card and hold it for the full five seconds.
 
 **MICHELE, voice-over** “Start your free book plan at BookAutoAI.com.”
 
@@ -46,4 +64,6 @@ Ben puts a tiny **BACK AT NINE** sign beside the phone. Auto quietly turns it to
 
 ## Production notes
 
-Use the approved [cast sheets and voices](../../README.md#cast-and-starter-premises) and [Scene Quality](../../../Scene-Quality.md). Open on the practical switch click and keep the phone lit. Use an original soft closing-time instrumental under Michele. Hold for Auto’s line before the sting. Show a staged book listing or preview with readable words. Keep the income example conditional on a sale. [Free book plan](https://bookautoai.com/)
+Use the approved [cast sheets and voices](../../README.md#cast-and-starter-premises) and follow [Scene Quality](../../../Scene-Quality.md). Start inside the action with the counter lamp switch. Leave enough practical light to see the faces and keep the same phone on the same mark through the final joke. Michele reads the three tutorial shots as one passage. Use a low original ’90s-style bass-and-keys cue, room tone for Auto’s tag, and a short closing sting.
+
+The tutorial moves from the nonfiction idea field to EPUB preparation and the reader-facing book page. Use the supplied BookAutoAI captures and follow the [insert cues](Storyboard.md#tutorial-screen-refs). The reader page is the product’s example for *The Calm Mind Method*. In the ad, it illustrates how an ebook stays available through the author’s chosen retailer. Royalties are tied to sales, and the CTA leads to a free plan preview. [BookAutoAI](https://bookautoai.com/)

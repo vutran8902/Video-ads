@@ -14,7 +14,7 @@ These ads introduce a publishing opportunity or a problem the viewer already rec
 - 06 · Open for Business · [Script](TOF/06%20-%20Open%20for%20Business/Script.md) · [Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa6)
 - 13 · It Worked at My House · [Script](TOF/13%20-%20It%20Worked%20at%20My%20House/Script.md)
 - 14 · The Bookstore for Problems · [Script](TOF/14%20-%20The%20Bookstore%20for%20Problems/Script.md)
-- 15 · The Side Hustle That Stays Open · [Script](TOF/15%20-%20The%20Side%20Hustle%20That%20Stays%20Open/Script.md)
+- 15 · The Side Hustle That Stays Open · [Script](TOF/15%20-%20The%20Side%20Hustle%20That%20Stays%20Open/Script.md) · [Storyboard](TOF/15%20-%20The%20Side%20Hustle%20That%20Stays%20Open/Storyboard.md) · [Paper wireframe](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa9)
 - 16 · One Book, Two Products · [Script](TOF/16%20-%20One%20Book%20Two%20Products/Script.md)
 - 17 · The Store That Fits in a Drawer · [Script](TOF/17%20-%20The%20Store%20That%20Fits%20in%20a%20Drawer/Script.md)
 - 18 · Turn the Question You Always Get Into a Book · [Script](TOF/18%20-%20Turn%20the%20Question%20You%20Always%20Get%20Into%20a%20Book/Script.md)
