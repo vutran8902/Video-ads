@@ -12,6 +12,7 @@ Use the [sitcom bible](../Chapter-one-sitcom.md) for character voices and direct
 - 04 · A Magnifying Glass for Chapter Two · [Script](04%20-%20A%20Magnifying%20Glass%20for%20Chapter%20Two/Script.md) · [Paper wireframe](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa4)
 - 05 · The Tomato on the Budget Book · [Script](05%20-%20The%20Tomato%20on%20the%20Budget%20Book/Script.md) · [Paper wireframe](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa5)
 - 06 · Open for Business · [Script](06%20-%20Open%20for%20Business/Script.md) · [Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa6)
+- 07 · Can You Gift-Wrap a Link? · [Script](BOF/07%20-%20Can%20You%20Gift-Wrap%20a%20Link/Script.md) · [Storyboard](BOF/07%20-%20Can%20You%20Gift-Wrap%20a%20Link/Storyboard.md) · [Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa7)
 
 ## Cast and starter premises
 
