@@ -8,9 +8,10 @@ Use the [sitcom bible](../Chapter-one-sitcom.md) for character voices and direct
 
 - 01 · Chapter One. Again. · [Script](01%20-%20Chapter%20One%20Again/Script.md) · [Paper wireframe](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa1)
 - 02 · Where’s Step One? · [Script](02%20-%20Wheres%20Step%20One/Script.md) · [Paper wireframe](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa2)
-- 03 · Grandma’s Handful · [Script](03%20-%20Grandmas%20Handful/Script.md) · [Paper wireframe](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa3)
+- 03 · Grandma’s Cookbook on a Napkin · [Script](03%20-%20Grandmas%20Handful/Script.md) · [Paper wireframe](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa3)
 - 04 · A Magnifying Glass for Chapter Two · [Script](04%20-%20A%20Magnifying%20Glass%20for%20Chapter%20Two/Script.md) · [Paper wireframe](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa4)
 - 05 · The Tomato on the Budget Book · [Script](05%20-%20The%20Tomato%20on%20the%20Budget%20Book/Script.md) · [Paper wireframe](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa5)
+- 06 · Open for Business · [Script](06%20-%20Open%20for%20Business/Script.md) · [Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa6)
 
 ## Cast and starter premises
 
@@ -20,7 +21,7 @@ Use the [sitcom bible](../Chapter-one-sitcom.md) for character voices and direct
 | Maya | Ben brings her a pretty cover. She asks who would pick up the book and helps him settle on a promise he can deliver. **BookAutoAI** | [Maya](../../Character/Maya/Maya%20-%208K%20Character%20Sheet.png) | [Sample](../../Character/Maya/Voice/Maya%20-%20Voice%20Sample.mp3) |
 | Ben | His phone dies as he reaches the best part of his book pitch. He starts putting the idea into a book plan. **BookAutoAI** | [Ben](../../Character/Ben/Ben%20-%20Sitcom%20Character%20Sheet%20-%208K.png) | [Sample](../../Character/Ben/Voice/Ben%20-%20Voice%20Sample.mp3) |
 | Auto | He stamps Ben’s overflowing paper stack “NEEDS REVIEW” and slides one outline across the desk for approval. **BookAutoAI** | [Full-size Auto](../../Character/BookAutoAI/BookAutoAI%20-%20Full-Size%20Robot%20Suit%20-%208K.png) | [Sample](../../Character/BookAutoAI/Voice/BookAutoAI%20-%20Voice%20Sample.mp3) |
-| Rosa | Her camera roll is full of soup photos. Ben asks for a measurement and she hands him the spoon. **BookAutoAI cookbooks** | [Rosa](../../Character/Rosa/Rosa%20-%20Sitcom%20Character%20Sheet%20-%208K.png) | [Sample](../../Character/Rosa/Voice/Rosa%20-%20Voice%20Sample.mp3) |
+| Rosa | She brings a cookbook title on a napkin. BookAutoAI turns it into a plan and then a cookbook she can test, review, and list for sale. **BookAutoAI cookbooks** | [Rosa](../../Character/Rosa/Rosa%20-%20Sitcom%20Character%20Sheet%20-%208K.png) | [Sample](../../Character/Rosa/Voice/Rosa%20-%20Voice%20Sample.mp3) |
 | Porter | Ben brings five stacks of identical book details. Porter slides one stack back, stamps “DRAFT,” and hands it to Ben to review. **BookUploadPro** | [Porter](../../Character/Porter/Porter%20-%20Sitcom%20Character%20Sheet%20-%208K.png) | [Sample](../../Character/Porter/Voice/Porter%20-%20Voice%20Sample.mp3) |
 | Michele | A warm audiobook sample comes from the speaker. She reads Ben’s margin note with the same care as the opening line, and he reaches for the draft. **HumanizeAudio** | [Michele V3](../../Character/Michele/Michele%20-%20Sitcom%20Character%20Sheet%20-%208K%20-%20V3.png) | [Sample](../../Character/Michele/Voice/Michele%20-%20Voice%20Sample.mp3) |
 | Lindsey, guest | She catches a chapter numbered twice in Ben’s “final” proof. Hold on her raised eyebrow before the review beat. **BookAutoAI** | [Lindsey](../../Character/Lindsey/Lindsey%20-%20Original%20Photo.png) | [Sample](../../Character/Lindsey/Voice/Lindsey%20-%20Voice%20Sample.mp3) |

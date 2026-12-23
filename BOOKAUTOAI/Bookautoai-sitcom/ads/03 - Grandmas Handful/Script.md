@@ -1,56 +1,56 @@
-# 03 · Grandma’s Handful
+# 03 · Grandma’s Cookbook on a Napkin
 
 [Paper wireframe in Chapter1](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa3)
 
-**Buyer** — Family cooks and recipe creators whose best recipes are spread across notebooks, texts, and camera rolls.
+**Buyer** — First-time cookbook publishers with a title idea who want to sell a cookbook online.
 
-**Angle** — Preserve tested recipes and food photos in a cookbook someone else can use.
+**Angle** — Start with a title. BookAutoAI builds the cookbook for you to review, export, and list for sale.
 
-**Cast and set** — Rosa, Ben, Maya, and Auto. SET-02, Kitchen and Cookbook Studio.
+**Cast and set** — Rosa, Ben, Maya, and Auto, with Michele narrating. SET-02, Kitchen and Cookbook Studio.
 
-**Runtime** — 30 seconds.
+**Runtime** — 44 seconds.
 
 ## Script
 
-### 0:00–0:04 · X insert into A wide
+### 0:00–0:05 · X napkin insert into A wide
 
-Auto brings a robot-sized handful of dry beans over Rosa’s mixing bowl. Rosa blocks his wrist with her wooden spoon.
+Ben slides a tray across the kitchen table, ready for a stack of recipes. Rosa drops a single napkin into it. In Rosa’s handwriting, the napkin reads **WEEKNIGHT DINNERS FOR TWO**.
 
-**ROSA** “My handful. Put half of that back.”
+**ROSA** “My entire cookbook is on that napkin.”
 
-**Opening overlay** — Family recipes stuck in your camera roll?
+**Opening overlay** — Make a cookbook from a title
 
-### 0:04–0:10 · B, Ben and Rosa
+### 0:05–0:13 · B into X, title and free plan
 
-Ben scrolls through six photos of the same pot.
+Ben flips the napkin over. Maya types Rosa’s title into the real BookAutoAI cookbook planner. Cut to the chapter plan preview.
 
-**BEN** “Six soups. Where’s the recipe?”
+**BEN** “Where are the recipes?”
 
-Rosa taps a stained index card with her spoon.
+**MICHELE, voice-over** “Enter a title in BookAutoAI and preview your cookbook plan for free.”
 
-**ROSA** “Write it down before your phone dies.”
+**On screen** — Enter a title · Preview the plan
 
-### 0:10–0:21 · C, then X recipe spread
+### 0:13–0:32 · X, cookbook demo and review
 
-Rosa measures out her own handful. Maya types the tested amount. Match cut from Ben’s food photo to the same photo beside the ingredients in a real BookAutoAI cookbook preview. Rosa checks the amount on the page.
+Cut from the plan to a later cookbook preview for the same title. Show a recipe, its full-color food image, and the designed page. Rosa tastes a spoonful and marks up the recipe proof. Maya checks the ebook and paperback files.
 
-**MAYA** “Put your recipes and photos into BookAutoAI. Check the amounts, then review the cookbook pages.”
+**MICHELE, voice-over** “In Cookbook Studio, BookAutoAI drafts the recipes, creates full-color food images, and lays out the ebook and paperback.”
 
-**ROSA** “From camera roll to cookbook.”
+**MICHELE, voice-over** “Review and test the recipes. Then export your files and list the cookbook for sale through your own publishing account.”
 
-### 0:21–0:26 · A, reaction
+**Proof overlay** — Ebook + paperback · Full creation uses plan credits
 
-Ben quietly slides the bowl closer.
+### 0:32–0:39 · A, kitchen reaction
 
-**BEN** “Can I taste the sample?”
+Ben reaches for the proof. Rosa puts a spoon in his hand. Auto sets a bowl of soup in front of him.
 
-Rosa hands him a dish towel.
+**BEN** “So can I skip the cooking?”
 
-**ROSA** “After the dishes.”
+**ROSA** “You can start with the soup.”
 
-### 0:26–0:30 · End card
+### 0:39–0:44 · End card
 
-**MAYA, voice-over** “Start your free cookbook plan.”
+**MICHELE, voice-over** “Start your free cookbook plan at BookAutoAI.com.”
 
 **On screen** — **BookAutoAI** / **Start Your Free Cookbook Plan** / Preview your outline
 
@@ -58,6 +58,6 @@ Rosa hands him a dish towel.
 
 Use the approved [cast sheets and voices](../README.md#cast-and-starter-premises) and follow [Scene Quality](../../Scene-Quality.md) for every shot.
 
-Use the bean rattle, spoon tap, and towel slap as practical effects. Give the family exchange a light brushed-drum cue and leave the apron line dry. Show the actual cookbook preview as a later production stage. The free offer is the plan preview. The full cookbook uses plan credits.
+Use the tray clack and the spoon tap as practical effects. Open with room tone, bring light ’90s sitcom keys under Michele, and drop them for Rosa’s last line. Use actual product capture to show the move from title to preview to reviewed files. Show the same cookbook title on the napkin, in the planner, and on the proof. The free CTA leads to the plan preview.
 
-**Intent and offer** — “How do I make a recipe book?” is the existing E03 OpenSEO question. The cookbook page offers a free outline and shows the recipe and photo layout workflow. [E03 storyboard](<../../Season 1/E03 - Grandma Goes Viral/Storyboard.md>) · [BookAutoAI cookbook generator](https://bookautoai.com/ai-cookbook-generator)
+**Intent and offer** — “How do I make a recipe book?” is the existing E03 OpenSEO question. This ad answers it for a buyer starting with a title and looking to sell the finished edition online. [E03 storyboard](<../../Season 1/E03 - Grandma Goes Viral/Storyboard.md>) · [BookAutoAI cookbook generator](https://bookautoai.com/ai-cookbook-generator)
