@@ -1,6 +1,6 @@
 # CHAPTER ONE · Ad 07 · Can You Gift-Wrap a Link?
 
-[Editable Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa7) · [Storyboard PDF](Storyboard.pdf) · [Script](Script.md) · [Front cover](The%20First%20Apartment%20Handbook%20-%20Front%20Cover.png)
+[Editable Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa7) · [Storyboard PDF](Storyboard.pdf) · [Script](Script.md) · [Front cover](The%20First%20Apartment%20Handbook%20-%20Front%20Cover.png) · [Back cover](The%20First%20Apartment%20Handbook%20-%20Back%20Cover.png)
 
 **Runtime** — 43 seconds, 16:9. Hold the final card for five seconds.
 
@@ -39,13 +39,13 @@
 
 **MAYA** “Take me from that chat to a book I can hand him.”
 
-**Edit** — Cut to the actual BookAutoAI project on “him.” Bring in the light ’90s-style instrumental under the demo.
+**Edit** — Cut to the BookAutoAI outline on “him.” Bring in the light ’90s-style instrumental under the demo.
 
 ### 03 · 0:14–0:19 · Open the outline
 
 [Frame](Storyboard%20Frames/03%20-%20Outline.png)
 
-**Camera** — X · Product capture. Open *The First Apartment Handbook* and hold its outline in view. Sample chapter headings are “01 Before you move in,” “02 Set up one room at a time,” and “03 Make a weekly reset plan.”
+**Camera** — X · BookAutoAI book-plan preview. Hold on *The First Apartment Handbook* and its first three numbered chapters. [Outline screen in Paper](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa7/a1H3)
 
 **MICHELE, voice-over** “BookAutoAI puts the whole project in one place. Build your outline,”
 
@@ -55,7 +55,7 @@
 
 [Frame](Storyboard%20Frames/04%20-%20Editable%20Chapter.png)
 
-**Camera** — X · Product capture. Open Chapter 2 from the same project. Keep the chapter number and edited text visible together. Land on a specific revised sentence such as “Start with a lamp, a chair, and a clear path to the door.”
+**Camera** — X · BookAutoAI manuscript editor. Open Chapter 2 and hold on “Start with a lamp, a chair, and a clear path to the door.” [Manuscript screen in Paper](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa7/a1HN)
 
 **MICHELE, continuing** “edit your chapters together,”
 
@@ -63,15 +63,15 @@
 
 [Frame](Storyboard%20Frames/05%20-%20Cover%20Preview.png)
 
-**Camera** — X · Product capture. Open the cover preview. Hold on the evergreen headline, ivory background, and ochre doorway so the audience can recognize the paperback in shot 07.
+**Camera** — X · BookAutoAI Cover Studio. Hold on the selected front cover with its evergreen headline, ivory background, and ochre doorway. Match the physical book in shot 07. [Cover Studio screen in Paper](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa7/a1IO)
 
 **MICHELE, continuing** “and prepare the cover,”
 
 ### 06 · 0:25–0:33 · Review the book and file options
 
-[Frame](Storyboard%20Frames/06%20-%20Review%20and%20Export.png)
+[06A · EPUB review](Storyboard%20Frames/06a%20-%20EPUB%20Review.png) · [06B · Paperback Wrapper](Storyboard%20Frames/06%20-%20Review%20and%20Export.png)
 
-**Camera** — X · Product capture. Show the available ebook and paperback file options for the same title. Show Maya checking the preview and chapter order before any export. Frame the file format labels so they can be read.
+**Camera** — X · BookAutoAI publishing tools. At 0:25, show EPUB Converter with the same title, selected cover, and chapter-order check. At 0:29, cut to Paperback Wrapper and hold on the matching back, spine, and front before export. Treat the displayed trim and page count as demonstration values. [EPUB screen in Paper](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa7/a1J7) · [Paperback screen in Paper](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa7/a1JJ)
 
 **MICHELE, continuing** “ebook, and paperback files. You review the book before you export.”
 
@@ -99,7 +99,9 @@
 
 ## Capture and prop continuity
 
-Shots 01, 02, and 07 use generated keyframes based on the approved Ben, Maya, and Porter sheets. Shots 03–06 use the product wireframes to plan coverage. Record the real product for shots 03–06, on a plan where the shown publishing tools are available. Match the title and cover on the project, ebook preview, and paperback proof. Keep the phone, open bag, and bow on their established sides of the counter. Review the cut against [Scene Quality](../../../Scene-Quality.md).
+Shots 01, 02, and 07 use generated keyframes based on the approved Ben, Maya, and Porter sheets. For shots 03–06, use the supplied PNGs as the screen inserts or match their framing in a live recording. The inserts adapt the shared [BookAutoAI outline wireframe](https://app.paper.design/file/01M8RDTWCZYHKQXZAWA7V94254/Pa6/a4V2), [current Nonfiction screens](https://app.paper.design/file/01M8RDTWCZYHKQXZAWA7V94254/PaF), and the saved [manuscript, cover, and publishing wireframes](<../../../../The Assembly/References/Product Wireframes>) to Ben’s fictional book. Add the paid-plan overlay in the edit. Match the title and front cover on the project, ebook, and paperback proof. Keep the phone, open bag, and bow on their established sides of the counter. Review the cut against [Scene Quality](../../../Scene-Quality.md).
+
+The new evergreen back cover carries the headline “Make yourself at home,” a short description, and three reader takeaways. Its reserved barcode area is for layout preview. [Editable back cover in Paper](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa7/a1GQ)
 
 The front cover was generated with the built-in ImageGen tool from a brief for an original 2:3 practical nonfiction cover with oversized evergreen serif type, ivory paper, a silkscreen-style ochre apartment doorway, and the exact title, subtitle, and Ben Carter byline.
 

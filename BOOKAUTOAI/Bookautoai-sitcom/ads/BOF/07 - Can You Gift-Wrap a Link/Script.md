@@ -1,6 +1,6 @@
 # 07 · Can You Gift-Wrap a Link?
 
-[Storyboard](Storyboard.md) · [Front cover](The%20First%20Apartment%20Handbook%20-%20Front%20Cover.png)
+[Storyboard](Storyboard.md) · [Front cover](The%20First%20Apartment%20Handbook%20-%20Front%20Cover.png) · [Back cover](The%20First%20Apartment%20Handbook%20-%20Back%20Cover.png)
 
 **Buyer objection** — “Why should I pay when I already have ChatGPT?”
 
@@ -28,7 +28,7 @@ Porter leaves the bag open on the counter. Ben turns to Maya as if he has a perf
 
 ### 0:14–0:33 · Show the whole project
 
-Open a real BookAutoAI project for *The First Apartment Handbook*. Show how the outline leads to numbered, editable chapters. Maya checks the chapter order, then opens the cover and the ebook and paperback export options for that same title.
+Use the BookAutoAI screen inserts for *The First Apartment Handbook*. Show the numbered outline progressing to the Chapter 2 edit, then the matching front cover in Cover Studio. Check the chapter order in EPUB Converter and cut to the front, spine, and back in Paperback Wrapper.
 
 **MICHELE, voice-over** “BookAutoAI puts the whole project in one place. Build your outline, edit your chapters together, and prepare the cover, ebook, and paperback files. You review the book before you export.”
 
