@@ -56,8 +56,8 @@ Ben reaches for the proof. Rosa puts a spoon in his hand. Auto sets a bowl of so
 
 ## Production notes
 
-Use the approved [cast sheets and voices](../README.md#cast-and-starter-premises) and follow [Scene Quality](../../Scene-Quality.md) for every shot.
+Use the approved [cast sheets and voices](../../README.md#cast-and-starter-premises) and follow [Scene Quality](../../../Scene-Quality.md) for every shot.
 
 Use the tray clack and the spoon tap as practical effects. Open with room tone, bring light ’90s sitcom keys under Michele, and drop them for Rosa’s last line. Use actual product capture to show the move from title to preview to reviewed files. Show the same cookbook title on the napkin, in the planner, and on the proof. The free CTA leads to the plan preview.
 
-**Intent and offer** — “How do I make a recipe book?” is the existing E03 OpenSEO question. This ad answers it for a buyer starting with a title and looking to sell the finished edition online. [E03 storyboard](<../../Season 1/E03 - Grandma Goes Viral/Storyboard.md>) · [BookAutoAI cookbook generator](https://bookautoai.com/ai-cookbook-generator)
+**Intent and offer** — “How do I make a recipe book?” is the existing E03 OpenSEO question. This ad answers it for a buyer starting with a title and looking to sell the finished edition online. [E03 storyboard](<../../../Season 1/E03 - Grandma Goes Viral/Storyboard.md>) · [BookAutoAI cookbook generator](https://bookautoai.com/ai-cookbook-generator)

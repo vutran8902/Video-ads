@@ -56,8 +56,8 @@ Maya gives him one held look.
 
 ## Production notes
 
-Use the approved [cast sheets and voices](../README.md#cast-and-starter-premises) and follow [Scene Quality](../../Scene-Quality.md) for every shot.
+Use the approved [cast sheets and voices](../../README.md#cast-and-starter-premises) and follow [Scene Quality](../../../Scene-Quality.md) for every shot.
 
 The cover mix-up happens in Lucas’s paper workflow. Use an actual queue from an eligible plan, then show the draft, cover, and export options for one title. Open with the conveyor clunk, use light ’90s sitcom bass under the spreadsheet gag and Michele’s read, then drop to room tone on Maya’s final look.
 
-**Intent and offer** — This angle comes from the marketing brief’s catalog-building audience. Queue capacity varies by plan. Send the end-card click to the pricing section so buyers can compare options. [Marketing framework](../bookautoai-marketing.md) · [BookAutoAI plans](https://bookautoai.com/#pricing)
+**Intent and offer** — This angle comes from the marketing brief’s catalog-building audience. Queue capacity varies by plan. Send the end-card click to the pricing section so buyers can compare options. [Marketing framework](../../bookautoai-marketing.md) · [BookAutoAI plans](https://bookautoai.com/#pricing)

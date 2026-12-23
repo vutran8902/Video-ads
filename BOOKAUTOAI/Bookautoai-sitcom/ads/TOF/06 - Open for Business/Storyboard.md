@@ -4,17 +4,17 @@
 
 **Runtime** — 58 seconds at 16:9. Hold the end card for five seconds.
 
-**Set** — [SET-04 Export Station](../../Season%201/Scenes/SET-04%20-%20Export%20Station). Use its walnut table, warm practical lamps, green shelving, and background monitor.
+**Set** — [SET-04 Export Station](../../../Season%201/Scenes/SET-04%20-%20Export%20Station). Use its walnut table, warm practical lamps, green shelving, and background monitor.
 
 ## Cast and voices
 
 | Character | Visual reference | Voice sample |
 | --- | --- | --- |
-| Lucas Billie | [Approved V3 sheet](../../../Character/Lucas%20Billie/Lucas%20Billie%20-%20Sitcom%20Character%20Sheet%20-%20BookAutoAI%20-%208K%20-%20V3.png) | [Lucas](../../../Character/Lucas%20Billie/Voice/Lucas%20Billie%20-%20Voice%20Sample.mp3) |
-| Maya | [Approved sheet](../../../Character/Maya/Maya%20-%208K%20Character%20Sheet.png) | [Maya](../../../Character/Maya/Voice/Maya%20-%20Voice%20Sample.mp3) |
-| Ben | [Approved sheet](../../../Character/Ben/Ben%20-%20Sitcom%20Character%20Sheet%20-%208K.png) | [Ben](../../../Character/Ben/Voice/Ben%20-%20Voice%20Sample.mp3) |
-| Auto | [Approved full-size suit](../../../Character/BookAutoAI/BookAutoAI%20-%20Full-Size%20Robot%20Suit%20-%208K.png) and mustard scarf | [Auto](../../../Character/BookAutoAI/Voice/BookAutoAI%20-%20Voice%20Sample.mp3) |
-| Michele | Off-screen narration | [Michele](../../../Character/Michele/Voice/Michele%20-%20Voice%20Sample.mp3) |
+| Lucas Billie | [Approved V3 sheet](../../../../Character/Lucas%20Billie/Lucas%20Billie%20-%20Sitcom%20Character%20Sheet%20-%20BookAutoAI%20-%208K%20-%20V3.png) | [Lucas](../../../../Character/Lucas%20Billie/Voice/Lucas%20Billie%20-%20Voice%20Sample.mp3) |
+| Maya | [Approved sheet](../../../../Character/Maya/Maya%20-%208K%20Character%20Sheet.png) | [Maya](../../../../Character/Maya/Voice/Maya%20-%20Voice%20Sample.mp3) |
+| Ben | [Approved sheet](../../../../Character/Ben/Ben%20-%20Sitcom%20Character%20Sheet%20-%208K.png) | [Ben](../../../../Character/Ben/Voice/Ben%20-%20Voice%20Sample.mp3) |
+| Auto | [Approved full-size suit](../../../../Character/BookAutoAI/BookAutoAI%20-%20Full-Size%20Robot%20Suit%20-%208K.png) and mustard scarf | [Auto](../../../../Character/BookAutoAI/Voice/BookAutoAI%20-%20Voice%20Sample.mp3) |
+| Michele | Off-screen narration | [Michele](../../../../Character/Michele/Voice/Michele%20-%20Voice%20Sample.mp3) |
 
 ## Shot list
 

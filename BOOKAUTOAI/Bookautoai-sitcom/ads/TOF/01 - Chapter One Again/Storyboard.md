@@ -4,7 +4,7 @@
 
 **Runtime** — 47 seconds, 16:9. Assemble the eight shots in order and hold the end card for five seconds.
 
-**Set** — [SET-01 Maya studio](../../Season%201/Scenes/SET-01%20-%20Maya%20Studio%20Apartment). Anchor the studio with the amber lamp, walnut desk, sage sofa, and blue factory railing.
+**Set** — [SET-01 Maya studio](../../../Season%201/Scenes/SET-01%20-%20Maya%20Studio%20Apartment). Anchor the studio with the amber lamp, walnut desk, sage sofa, and blue factory railing.
 
 **Opening overlay** — [Transparent 1920 × 1080 artwork](Opening%20Overlay.png), 0:00–0:04. Apply the overlay once in the edit if the plate is clean.
 
@@ -12,12 +12,12 @@
 
 | Character | Approved visual reference | Voice |
 | --- | --- | --- |
-| Lucas Billie | [Character sheet](../../../Character/Lucas%20Billie/Lucas%20Billie%20-%20Sitcom%20Character%20Sheet%20-%20BookAutoAI%20-%208K%20-%20V3.png) | [Voice sample](../../../Character/Lucas%20Billie/Voice/Lucas%20Billie%20-%20Voice%20Sample.mp3) |
-| Maya | [Character sheet](../../../Character/Maya/Maya%20-%208K%20Character%20Sheet.png) | [Voice sample](../../../Character/Maya/Voice/Maya%20-%20Voice%20Sample.mp3) |
-| Ben | [Character sheet](../../../Character/Ben/Ben%20-%20Sitcom%20Character%20Sheet%20-%208K.png) | [Voice sample](../../../Character/Ben/Voice/Ben%20-%20Voice%20Sample.mp3) |
-| Auto | [Character sheet](../../../Character/BookAutoAI/BookAutoAI%20-%20Full-Size%20Robot%20Suit%20-%208K.png) | [Voice sample](../../../Character/BookAutoAI/Voice/BookAutoAI%20-%20Voice%20Sample.mp3) |
-| Lindsey | [Character sheet](../../../Character/Lindsey/Lindsey%20-%20TikTok%20Character%20Sheet.png) · [Source photo](../../../Character/Lindsey/Lindsey%20-%20Original%20Photo.png) | [Voice sample](../../../Character/Lindsey/Voice/Lindsey%20-%20Voice%20Sample.mp3) |
-| Michele | Desk speaker only | [Voice sample](../../../Character/Michele/Voice/Michele%20-%20Voice%20Sample.mp3) |
+| Lucas Billie | [Character sheet](../../../../Character/Lucas%20Billie/Lucas%20Billie%20-%20Sitcom%20Character%20Sheet%20-%20BookAutoAI%20-%208K%20-%20V3.png) | [Voice sample](../../../../Character/Lucas%20Billie/Voice/Lucas%20Billie%20-%20Voice%20Sample.mp3) |
+| Maya | [Character sheet](../../../../Character/Maya/Maya%20-%208K%20Character%20Sheet.png) | [Voice sample](../../../../Character/Maya/Voice/Maya%20-%20Voice%20Sample.mp3) |
+| Ben | [Character sheet](../../../../Character/Ben/Ben%20-%20Sitcom%20Character%20Sheet%20-%208K.png) | [Voice sample](../../../../Character/Ben/Voice/Ben%20-%20Voice%20Sample.mp3) |
+| Auto | [Character sheet](../../../../Character/BookAutoAI/BookAutoAI%20-%20Full-Size%20Robot%20Suit%20-%208K.png) | [Voice sample](../../../../Character/BookAutoAI/Voice/BookAutoAI%20-%20Voice%20Sample.mp3) |
+| Lindsey | [Character sheet](../../../../Character/Lindsey/Lindsey%20-%20TikTok%20Character%20Sheet.png) · [Source photo](../../../../Character/Lindsey/Lindsey%20-%20Original%20Photo.png) | [Voice sample](../../../../Character/Lindsey/Voice/Lindsey%20-%20Voice%20Sample.mp3) |
+| Michele | Desk speaker only | [Voice sample](../../../../Character/Michele/Voice/Michele%20-%20Voice%20Sample.mp3) |
 
 ## Shot list
 
@@ -167,4 +167,4 @@ Set the first three clip-in pages with the same **CHAPTER ONE** heading. The adv
 
 Use the SET-01 plates and approved cast sheets for continuity. Direct the performances like a live-action 1990s multicamera sitcom with warm practical lighting, anchored cameras, and present-day props. Match Lucas’s navy BookAutoAI.com shirt, Maya’s mustard blouse and round frames, Ben’s blue hoodie and backward cap, Lindsey’s oatmeal knit and tortoiseshell glasses, and Auto’s charcoal suit with two white eyes, six chest studs, an antenna, and a mustard scarf.
 
-Use the frame references for shots 01–05 and 07. Match every speaking line to the corresponding cast voice and shot timing. Keep the binder rings and printed text fixed as the page turns, both pencils accounted for, and Michele’s voice placed at the desk speaker. Finish shot 06 with the real product capture and use frame 08 as supplied. Apply the [shot quality review](../../Scene-Quality.md) before export.
+Use the frame references for shots 01–05 and 07. Match every speaking line to the corresponding cast voice and shot timing. Keep the binder rings and printed text fixed as the page turns, both pencils accounted for, and Michele’s voice placed at the desk speaker. Finish shot 06 with the real product capture and use frame 08 as supplied. Apply the [shot quality review](../../../Scene-Quality.md) before export.

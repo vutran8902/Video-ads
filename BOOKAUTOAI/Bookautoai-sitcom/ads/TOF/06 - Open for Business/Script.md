@@ -66,7 +66,7 @@ Ben reaches for the bell again. Auto gives it one neat tap. Maya immediately sli
 
 ## Production notes
 
-Use the approved [cast sheets and voices](../README.md#cast-and-starter-premises) and follow [Scene Quality](../../Scene-Quality.md) on every shot. Play Ben’s announcement straight. Start with the practical bell, bring in a low original ’90s sitcom groove after Maya’s question, then drop to room tone on the second bell. Hold on Ben as the notes land before the closing sting.
+Use the approved [cast sheets and voices](../../README.md#cast-and-starter-premises) and follow [Scene Quality](../../../Scene-Quality.md) on every shot. Play Ben’s announcement straight. Start with the practical bell, bring in a low original ’90s sitcom groove after Maya’s question, then drop to room tone on the second bell. Hold on Ben as the notes land before the closing sting.
 
 Use a demo project titled *The Weekend Garage Reset*. Match the title and cover across the laptop, ebook preview, and paperback proof. The proof and previews show prepared files. Depict retailer names as possible destinations using plain text and keep the submission step on the author’s side. Send the CTA to the free outline preview. [BookAutoAI book plan and publishing tools](https://bookautoai.com/)
 

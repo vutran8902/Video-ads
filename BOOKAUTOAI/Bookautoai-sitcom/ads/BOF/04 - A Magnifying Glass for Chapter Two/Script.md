@@ -50,8 +50,8 @@ Porter sets the magnifying glass down and takes a comfortable reading distance.
 
 ## Production notes
 
-Use the approved [cast sheets and voices](../README.md#cast-and-starter-premises) and follow [Scene Quality](../../Scene-Quality.md) for every shot.
+Use the approved [cast sheets and voices](../../README.md#cast-and-starter-premises) and follow [Scene Quality](../../../Scene-Quality.md) for every shot.
 
 Use the same passage in the fixed-layout gag and the reflow demo. Record the actual converter, then the exported EPUB in a reader app. Porter inspects the file. Keep his clipboard parked and his five keys on the belt. Use a soft keyboard hit on the magnifying glass reveal, low ’90s sitcom music under Michele, and a short chord after Porter’s last line.
 
-**Intent and offer** — The buyer already has a manuscript and is searching for manuscript-to-EPUB conversion. Conversion is included with paid plans. [Marketing framework](../bookautoai-marketing.md) · [BookAutoAI EPUB Converter](https://bookautoai.com/epub-converter)
+**Intent and offer** — The buyer already has a manuscript and is searching for manuscript-to-EPUB conversion. Conversion is included with paid plans. [Marketing framework](../../bookautoai-marketing.md) · [BookAutoAI EPUB Converter](https://bookautoai.com/epub-converter)

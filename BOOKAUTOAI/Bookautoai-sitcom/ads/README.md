@@ -4,16 +4,39 @@ Make short commercials in the CHAPTER ONE world. Give each character a turn as t
 
 Use the [sitcom bible](../Chapter-one-sitcom.md) for character voices and directing, [Scene-Quality.md](../Scene-Quality.md) for the approved look and shot review, and the [Season 1 sets](../Season%201/Scenes) for locations. Use the original character assets linked below as the source for each shoot.
 
-## Scripts and Paper wireframes
+## TOF · Discover BookAutoAI
 
-- 01 · Chapter One. Again. · [Script](01%20-%20Chapter%20One%20Again/Script.md) · [Paper wireframe](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa1)
-- 02 · Where’s Step One? · [Script](02%20-%20Wheres%20Step%20One/Script.md) · [Paper wireframe](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa2)
-- 03 · Grandma’s Cookbook on a Napkin · [Script](03%20-%20Grandmas%20Handful/Script.md) · [Paper wireframe](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa3)
-- 04 · A Magnifying Glass for Chapter Two · [Script](04%20-%20A%20Magnifying%20Glass%20for%20Chapter%20Two/Script.md) · [Paper wireframe](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa4)
-- 05 · The Tomato on the Budget Book · [Script](05%20-%20The%20Tomato%20on%20the%20Budget%20Book/Script.md) · [Paper wireframe](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa5)
-- 06 · Open for Business · [Script](06%20-%20Open%20for%20Business/Script.md) · [Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa6)
+These ads introduce a publishing opportunity or a problem the viewer already recognizes.
+
+- 01 · Chapter One. Again. · [Script](TOF/01%20-%20Chapter%20One%20Again/Script.md) · [Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa1)
+- 02 · Where’s Step One? · [Script](TOF/02%20-%20Wheres%20Step%20One/Script.md) · [Paper wireframe](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa2)
+- 03 · Grandma’s Cookbook on a Napkin · [Script](TOF/03%20-%20Grandmas%20Handful/Script.md) · [Paper wireframe](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa3)
+- 06 · Open for Business · [Script](TOF/06%20-%20Open%20for%20Business/Script.md) · [Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa6)
+- 13 · It Worked at My House · [Script](TOF/13%20-%20It%20Worked%20at%20My%20House/Script.md)
+- 14 · The Bookstore for Problems · [Script](TOF/14%20-%20The%20Bookstore%20for%20Problems/Script.md)
+- 15 · The Side Hustle That Stays Open · [Script](TOF/15%20-%20The%20Side%20Hustle%20That%20Stays%20Open/Script.md)
+- 16 · One Book, Two Products · [Script](TOF/16%20-%20One%20Book%20Two%20Products/Script.md)
+- 17 · The Store That Fits in a Drawer · [Script](TOF/17%20-%20The%20Store%20That%20Fits%20in%20a%20Drawer/Script.md)
+- 18 · Turn the Question You Always Get Into a Book · [Script](TOF/18%20-%20Turn%20the%20Question%20You%20Always%20Get%20Into%20a%20Book/Script.md)
+- 20 · Sell the Guide Between Appointments · [Script](TOF/20%20-%20Sell%20the%20Guide%20Between%20Appointments/Script.md)
+- 21 · My Book Doesn’t Need a Ring Light · [Script](TOF/21%20-%20My%20Book%20Doesnt%20Need%20a%20Ring%20Light/Script.md)
+- 22 · The Box That Never Arrived · [Script](TOF/22%20-%20The%20Box%20That%20Never%20Arrived/Script.md)
+- 23 · My Calendar Has a Hole in It · [Script](TOF/23%20-%20My%20Calendar%20Has%20a%20Hole%20in%20It/Script.md)
+- 24 · I’m Retiring. The Answer Isn’t. · [Script](TOF/24%20-%20Im%20Retiring%20The%20Answer%20Isnt/Script.md)
+- 27 · Someone Searched for That? · [Script](TOF/27%20-%20Someone%20Searched%20for%20That/Script.md)
+- 28 · The Email That Should’ve Been a Book · [Script](TOF/28%20-%20The%20Email%20That%20Shouldve%20Been%20a%20Book/Script.md)
+- 29 · Add It to the Basket · [Script](TOF/29%20-%20Add%20It%20to%20the%20Basket/Script.md)
+
+## BOF · Evaluate BookAutoAI
+
+These ads demonstrate a specific publishing task or answer an objection someone has before trying or paying for the product.
+
+- 04 · A Magnifying Glass for Chapter Two · [Script](BOF/04%20-%20A%20Magnifying%20Glass%20for%20Chapter%20Two/Script.md) · [Paper wireframe](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa4)
+- 05 · The Tomato on the Budget Book · [Script](BOF/05%20-%20The%20Tomato%20on%20the%20Budget%20Book/Script.md) · [Paper wireframe](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa5)
 - 07 · Can You Gift-Wrap a Link? · [Script](BOF/07%20-%20Can%20You%20Gift-Wrap%20a%20Link/Script.md) · [Storyboard](BOF/07%20-%20Can%20You%20Gift-Wrap%20a%20Link/Storyboard.md) · [Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa7)
 - 10 · I Already Wrote That · [Script](BOF/10%20-%20I%20Already%20Wrote%20That/Script.md) · [Storyboard](BOF/10%20-%20I%20Already%20Wrote%20That/Storyboard.md) · [Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa8)
+- 11 · What Do I Actually Get? · [Script](BOF/11%20-%20What%20Do%20I%20Actually%20Get/Script.md)
+- 12 · Try My Actual Idea · [Script](BOF/12%20-%20Try%20My%20Actual%20Idea/Script.md)
 
 ## Cast and starter premises
 

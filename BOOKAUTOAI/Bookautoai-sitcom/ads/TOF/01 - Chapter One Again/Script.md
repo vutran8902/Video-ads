@@ -68,6 +68,6 @@ Ben turns back to the binder’s actual first page. Michele reads it in exactly 
 
 ## Production notes
 
-Use the [approved cast references](Storyboard.md#cast-and-voices) and [Scene Quality](../../Scene-Quality.md). Put the existing “AI drafts piling up?” overlay on the opening wide from 0:00 to 0:04. Let Ben’s admission play as genuine frustration. Keep Michele on the desk speaker and leave a beat for Ben’s final reply.
+Use the [approved cast references](Storyboard.md#cast-and-voices) and [Scene Quality](../../../Scene-Quality.md). Put the existing “AI drafts piling up?” overlay on the opening wide from 0:00 to 0:04. Let Ben’s admission play as genuine frustration. Keep Michele on the desk speaker and leave a beat for Ben’s final reply.
 
 Capture the outline, numbered chapters, and Chapter 7 sentence edit in a real BookAutoAI sample project. Use a draft about focus so the binder and product demo feel like the same book. Keep the CTA pointed to the [BookAutoAI KDP landing page](https://bookautoai.com/amazon-kdp-book-generator).
