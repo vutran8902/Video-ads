@@ -13,6 +13,7 @@ Use the [sitcom bible](../Chapter-one-sitcom.md) for character voices and direct
 - 05 · The Tomato on the Budget Book · [Script](05%20-%20The%20Tomato%20on%20the%20Budget%20Book/Script.md) · [Paper wireframe](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa5)
 - 06 · Open for Business · [Script](06%20-%20Open%20for%20Business/Script.md) · [Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa6)
 - 07 · Can You Gift-Wrap a Link? · [Script](BOF/07%20-%20Can%20You%20Gift-Wrap%20a%20Link/Script.md) · [Storyboard](BOF/07%20-%20Can%20You%20Gift-Wrap%20a%20Link/Storyboard.md) · [Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa7)
+- 10 · I Already Wrote That · [Script](BOF/10%20-%20I%20Already%20Wrote%20That/Script.md) · [Storyboard](BOF/10%20-%20I%20Already%20Wrote%20That/Storyboard.md) · [Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa8)
 
 ## Cast and starter premises
 
