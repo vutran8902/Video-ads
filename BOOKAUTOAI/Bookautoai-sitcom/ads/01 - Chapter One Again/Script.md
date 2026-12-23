@@ -1,54 +1,66 @@
 # 01 · Chapter One. Again.
 
-[Production storyboard](Storyboard.md) · [Paper wireframe in Chapter1](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa1/a1)
+[Production storyboard](Storyboard.md) · [Muse handoff](CHAPTER%20ONE%20-%20AD%2001%20-%20Muse%20Handoff.zip)
 
-**Buyer** — Amazon KDP publishers already drafting nonfiction in ChatGPT or Claude.
+**Audience** — Nonfiction authors drafting chapters in chat tools for Amazon KDP.
 
-**Angle** — A stack of generated chapters becomes manageable when the outline and editable manuscript live in one book project.
+**Premise** — Ben used a fresh chat for each chapter of his book. After a Sunday spent copying and pasting, he has a binder full of repeated advice and still owes Lindsey a manuscript. Lucas and Maya show him how BookAutoAI drafts from one outline and keeps the whole manuscript together for editing.
 
-**Cast and set** — Ben, Lindsey, Lucas, Maya, Auto, and Michele from the desk speaker. SET-01, Maya’s studio. Lindsey plays the visiting editor.
+**Cast and set** — Ben, Lindsey, Lucas, Maya, Auto, and Michele from the desk speaker. SET-01, Maya’s studio. Lindsey is Ben’s editor.
 
-**Runtime** — 32 seconds.
+**Runtime** — 47 seconds, 16:9.
 
 ## Script
 
-### 0:00–0:04 · A wide, then X insert
+### 01 · 0:00–0:04 · Binder lands
 
-Ben drops a binder onto the desk. Three consecutive pages are headed **CHAPTER ONE**. Lucas, Auto, and Maya look down in order as Michele starts reading from the speaker.
+Ben drops a thick binder on the desk and opens it for Lindsey. He’s tired enough to skip the preamble.
+
+**BEN** “I printed my book. It has three chapter ones.”
+
+### 02 · 0:04–0:06 · Another chapter one
+
+Ben turns the page. The next sheet also begins **CHAPTER ONE**. Michele reads it aloud from the desk speaker.
 
 **MICHELE** “Chapter one.”
 
-Ben flips the page.
+### 03 · 0:06–0:14 · The same advice
 
-**MICHELE** “Chapter one.”
+Lindsey scans both openings, then looks up at Ben.
 
-**Opening overlay** — AI drafts piling up?
+**LINDSEY** “These all start with the same advice.”
 
-### 0:04–0:11 · B, Lindsey and Ben
+**BEN** “I used a fresh ChatGPT chat for each chapter.”
 
-**LINDSEY** “How many chats did you use?”
+### 04 · 0:14–0:21 · Ben’s lost Sunday
 
-**BEN** “One per chapter. Two when I got nervous.”
+Lindsey reaches for a pencil to mark the repeated opening. Maya has a spare ready. Ben keeps talking over the cut.
 
-Lindsey reaches for the pencil behind Maya’s ear. Maya already has a second one ready.
+**BEN** “I spent all Sunday copying and pasting. I still don’t have a draft I can send you.”
 
-### 0:11–0:22 · X, book workspace
+### 05 · 0:21–0:28 · One outline
 
-Lucas turns the laptop around. Show one BookAutoAI nonfiction project with its outline and chapter list. Maya opens Chapter 7 and edits the heading in the manuscript.
+Lucas turns the laptop toward Maya and Ben. He starts with Ben’s book idea.
 
-**LUCAS** “Start from one outline in BookAutoAI. Build your draft and edit the chapters in the same project.”
+**LUCAS** “Start with your book idea in BookAutoAI. It helps you build one outline for the whole book.”
 
-**MAYA** “Chapter seven can stay chapter seven.”
+### 06 · 0:28–0:38 · One editable draft
 
-### 0:22–0:27 · B, reaction
+Show the outline and numbered draft chapters in a single BookAutoAI project. Maya opens Chapter 7 in the editor and revises its opening sentence. Hold on the edit while Ben takes it in.
 
-Ben returns to the actual first page.
+**MAYA** “It drafts the chapters from that outline. See? I can open chapter seven and edit it right here.”
+
+**BEN, off camera** “So I’ve got one draft to revise.”
+
+### 07 · 0:38–0:42 · That one can stay
+
+Ben turns back to the binder’s actual first page. Michele reads it in exactly the same tone. Ben glances at Lindsey.
 
 **MICHELE** “Chapter one.”
 
 **BEN** “That one can stay.”
 
-### 0:27–0:32 · End card
+### 08 · 0:42–0:47 · Free book plan
 
 **AUTO, voice-over** “Start your free book plan at BookAutoAI.com.”
 
@@ -56,8 +68,6 @@ Ben returns to the actual first page.
 
 ## Production notes
 
-Use the approved [cast sheets and voices](../README.md#cast-and-starter-premises) and follow [Scene Quality](../../Scene-Quality.md) for every shot.
+Use the [approved cast references](Storyboard.md#cast-and-voices) and [Scene Quality](../../Scene-Quality.md). Put the existing “AI drafts piling up?” overlay on the opening wide from 0:00 to 0:04. Let Ben’s admission play as genuine frustration. Keep Michele on the desk speaker and leave a beat for Ben’s final reply.
 
-Use the handwritten or printed repeats as the comedy prop. Michele reads the pages as an offscreen character. Capture the BookAutoAI editor from a real sample project for the demo. Start with binder thud and page flicks, bring the instrumental in under Lindsey’s question, and drop it for Michele’s last read. Close with a short bass-and-keys sting.
-
-**Intent and offer** — The existing episode prompt asks “Can I use AI to write a book?” This ad addresses the more specific assembly problem in the marketing brief. The landing page offers the free plan preview. [E01 storyboard](<../../Season 1/E01 - I'm an Author Now/Storyboard.md>) · [Marketing framework](../bookautoai-marketing.md) · [BookAutoAI for KDP](https://bookautoai.com/amazon-kdp-book-generator)
+Capture the outline, numbered chapters, and Chapter 7 sentence edit in a real BookAutoAI sample project. Use a draft about focus so the binder and product demo feel like the same book. Keep the CTA pointed to the [BookAutoAI KDP landing page](https://bookautoai.com/amazon-kdp-book-generator).

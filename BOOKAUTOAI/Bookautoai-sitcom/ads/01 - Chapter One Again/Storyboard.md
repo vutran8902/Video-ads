@@ -1,12 +1,12 @@
 # CHAPTER ONE · Ad 01 · Chapter One. Again.
 
-[Paper storyboard, shots 01–04](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa1/aND) · [Paper storyboard, shots 05–08](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa1/aNE) · [Storyboard PDF](Storyboard.pdf) · [Original script](Script.md)
+[Revised script](Script.md) · [Storyboard PDF](Storyboard.pdf)
 
-**Runtime** — 32 seconds, 16:9. Assemble the eight shots in order. Keep the ad’s original dialogue and the full five-second end card.
+**Runtime** — 47 seconds, 16:9. Assemble the eight shots in order and hold the end card for five seconds.
 
 **Set** — [SET-01 Maya studio](../../Season%201/Scenes/SET-01%20-%20Maya%20Studio%20Apartment). Anchor the studio with the amber lamp, walnut desk, sage sofa, and blue factory railing.
 
-**Opening overlay** — [Transparent 1920 × 1080 artwork](Opening%20Overlay.png), 0:00–0:04. Keep the repeated **CHAPTER ONE** headings and body copy attached to the turning binder pages.
+**Opening overlay** — [Transparent 1920 × 1080 artwork](Opening%20Overlay.png), 0:00–0:04. Apply the overlay once in the edit if the plate is clean.
 
 ## Cast and voices
 
@@ -21,152 +21,150 @@
 
 ## Shot list
 
-### 01 · Binder lands · 0:00–0:02
+### 01 · 0:00–0:04 · Binder lands
 
-**Camera** — A · Wide master. **Cast** — Lucas, Auto, Maya, Ben, Lindsey · Michele from speaker.
+**Camera** — A · Wide master. **Cast** — Ben, Lindsey, Lucas, Auto, Maya.
 
 [Frame reference](Storyboard%20Frames/01%20-%20Binder%20lands.jpg)
 
-Ben sets the charcoal binder down hard. Lucas looks to the desk first, Auto’s head follows, then Maya’s eyes. Lindsey watches Ben.
+**BEN** “I printed my book. It has three chapter ones.”
 
-**Motion** — Fixed camera. Start on Ben’s downward motion, keep the binder and hands in clear view, then hold on the reaction chain.
+**Action** — Ben lands the charcoal binder on the desk and opens it toward Lindsey. Lucas, Auto, and Maya look down as Ben describes what he found.
 
-**MICHELE** “Chapter one.”
+**Motion** — Start with the binder already descending. Keep the camera fixed and let Ben finish the line on the wide.
 
-**Sound** — Binder thud, then Michele through the desk speaker. Room tone underneath.
+**Sound** — Binder thud, then Ben over room tone.
 
-**Edit** — Start the approved overlay at 0:00. Keep it on through shot 02.
+**Edit** — Place “AI drafts piling up?” over the opening wide and clear it at the end of the shot.
 
-### 02 · Another chapter one · 0:02–0:04
+### 02 · 0:04–0:06 · Another chapter one
 
-**Camera** — X · Binder insert. **Cast** — Ben’s blue sleeve and hand · Michele from speaker.
+**Camera** — X · Binder insert. **Cast** — Ben’s hand and blue sleeve · Michele from the desk speaker.
 
 [Frame reference](Storyboard%20Frames/02%20-%20Another%20chapter%20one.jpg)
 
-Ben turns a page. The header on the next sheet is identical. The third repeated page sits ready beneath it.
-
-**Motion** — Lock the insert camera. Lift one page by its corner, turn it cleanly, and let it settle before the line.
-
 **MICHELE** “Chapter one.”
 
-**Sound** — Dry paper flick. Michele reads with the same pace and warmth as before.
+**Action** — Ben flips to the next sheet and reveals the same heading. The third page is ready beneath it.
 
-**Edit** — Keep the printed CHAPTER ONE heading and body copy on the moving paper. Clear the opening overlay at 0:04.
+**Motion** — Lock the insert camera. Turn one page cleanly and keep the heading readable as it settles.
 
-### 03 · How many chats? · 0:04–0:09
+**Sound** — Dry page flip, then Michele’s warm read from the desk speaker.
+
+**Edit** — Use a clean insert with the repeated headings fixed to the paper. Clear any baked-in opening overlay from this plate.
+
+### 03 · 0:06–0:14 · The same advice
 
 **Camera** — B · Lindsey and Ben two-shot. **Cast** — Lindsey, Ben.
 
 [Frame reference](Storyboard%20Frames/03%20-%20How%20many%20chats.jpg)
 
-Lindsey lifts one eyebrow. Ben answers as though his workflow should sound reasonable.
+**LINDSEY** “These all start with the same advice.”
 
-**Motion** — Stay at seated eye level. Hold on Lindsey for the question, then shift attention with Ben’s eyeline and expression.
+**BEN** “I used a fresh ChatGPT chat for each chapter.”
 
-**LINDSEY** “How many chats did you use?”
+**Action** — Lindsey looks from the first opening paragraph to the second. Ben answers her directly, expecting his method to sound reasonable.
 
-**BEN** “One per chapter.”
+**Motion** — Hold at seated eye level. Let Lindsey look up from the binder before she speaks.
 
-**Sound** — Bring the original ’90s sitcom instrumental in low under Lindsey. Let the conversation control the pace.
+**Sound** — Bring the original ’90s-style instrumental in low under the exchange.
 
-**Edit** — Ben’s next sentence continues across the cut.
+**Edit** — Cut to Lindsey reaching for a pencil as Ben continues.
 
-### 04 · The spare pencil · 0:09–0:11
+### 04 · 0:14–0:21 · Ben’s lost Sunday
 
 **Camera** — C · Maya and Lindsey two-shot. **Cast** — Maya, Lindsey · Ben off camera.
 
 [Frame reference](Storyboard%20Frames/04%20-%20The%20spare%20pencil.jpg)
 
-Lindsey starts toward the pencil behind Maya’s ear. Maya already has a second pencil out for her.
+**BEN** “I spent all Sunday copying and pasting. I still don’t have a draft I can send you.”
 
-**Motion** — Small hand movement only. Keep the two pencils distinct and both wrists clear. Cut on Maya’s deadpan look.
+**Action** — Lindsey reaches for the pencil behind Maya’s ear to mark the repeated advice. Maya already has a spare out for her. Lindsey pauses when she hears what Ben spent his Sunday doing.
 
-**BEN · continuing** “Two when I got nervous.”
+**Motion** — Keep the handoff small. Hold on Lindsey listening after she takes the pencil.
 
-**Sound** — Carry Ben’s voice across the cut. Keep the music low.
+**Sound** — Carry Ben’s voice over the cut, in the same position in the room. Play the line as an admission to his editor.
 
-**Edit** — Maya’s first pencil stays behind her ear.
+**Edit** — Keep Maya’s first pencil behind her ear. Cut to Lucas as Ben finishes.
 
-### 05 · One project · 0:11–0:16
+### 05 · 0:21–0:28 · One outline
 
-**Camera** — B · Desk three-shot. **Cast** — Lucas, Auto, Maya.
+**Camera** — B · Desk three-shot. **Cast** — Lucas, Auto, Maya · Ben on their eyeline.
 
 [Frame reference](Storyboard%20Frames/05%20-%20One%20project.jpg)
 
-Lucas turns the laptop toward Maya. Auto watches from between them. Maya lets the laptop stop before she reaches.
+**LUCAS** “Start with your book idea in BookAutoAI. It helps you build one outline for the whole book.”
 
-**Motion** — Rotate the laptop a quarter turn on the desk rather than lifting it. Hold the screen angle for the match cut.
+**Action** — Lucas swivels the laptop toward Maya and Ben. Auto follows the laptop with his eyes. Maya reaches for the trackpad once it settles.
 
-**LUCAS** “Start from one outline in BookAutoAI.”
+**Motion** — Rotate the laptop on the desk and hold the angle for the cut into the screen recording.
 
-**Sound** — Light laptop slide. Lucas begins the next sentence as the cut approaches.
+**Sound** — Light laptop slide under Lucas’s first sentence.
 
-**Edit** — Keep the laptop angled toward Maya. Show the product screen in shot 06.
+**Edit** — Cut to the sample project on the word “book” or just after it.
 
-### 06 · Chapter seven stays · 0:16–0:22
+### 06 · 0:28–0:38 · One editable draft
 
-**Camera** — X · Product capture. **Cast** — Lucas off camera · Maya’s line over the screen.
+**Camera** — X · Product capture. **Cast** — Maya and Ben, both off camera.
 
-[Frame reference](Storyboard%20Frames/06%20-%20Product%20capture%20reference.jpg)
+[Capture framing reference](Storyboard%20Frames/06%20-%20Product%20capture%20reference.jpg)
 
-Show a real BookAutoAI project with the outline and chapters together. Open Chapter 7 and revise its heading. Leave the revised heading readable.
+**MAYA** “It drafts the chapters from that outline. See? I can open chapter seven and edit it right here.”
 
-**Motion** — Capture at 16:9. Crop in enough to read the chapter selection and edit. Hide desktop notifications and hold on the result.
+**BEN, off camera** “So I’ve got one draft to revise.”
 
-**LUCAS · continuing** “Build your draft and edit the chapters in the same project.”
+**Action** — Show the outline and numbered draft chapters of a real BookAutoAI project about focus. As Maya says “chapter seven,” select it and replace its opening sentence with “Put one 25-minute focus block on tomorrow’s calendar.” Hold on the resulting edit during Ben’s line.
 
-**MAYA** “Chapter seven can stay chapter seven.”
+**Motion** — Crop the screen recording so the chapter navigation and the sentence Maya edits remain readable. Place the cursor before the action and record the edit at a legible pace.
 
-**Sound** — Continue Lucas’s sentence over the insert. Keep a single trackpad click under the chapter change.
+**Sound** — One quiet trackpad click on the chapter selection. Keep both voices forward in the mix.
 
-**Edit** — Use the supplied product wireframe for framing only. Replace it with a real sample project recording for the final animation edit.
+**Edit** — Use the supplied wireframe for framing. Record the current product in 16:9 with notifications hidden. Show the outline and the edit within the same sample project.
 
-### 07 · That one can stay · 0:22–0:27
+### 07 · 0:38–0:42 · That one can stay
 
-**Camera** — B · Ben reaction. **Cast** — Ben, Lindsey · Michele from speaker.
+**Camera** — B · Ben reaction. **Cast** — Ben, Lindsey · Michele from the desk speaker.
 
 [Frame reference](Storyboard%20Frames/07%20-%20That%20one%20can%20stay.jpg)
-
-Ben returns to the actual first page. Michele reads once more. Ben checks the page before letting himself smile.
-
-**Motion** — Let Ben’s eyes go page → speaker → page. Keep Lindsey’s reaction small. Hold a little silence after Ben.
 
 **MICHELE** “Chapter one.”
 
 **BEN** “That one can stay.”
 
-**Sound** — Drop the music for Michele and Ben. Leave room tone during the hold.
+**Action** — Ben returns to the actual first page. Michele reads it. Ben checks the page, then glances at Lindsey.
 
-**Edit** — Return to the printed first page. Its body copy begins “Start with one thing you can finish.”
+**Motion** — Give his answer a small pause after “Chapter one.” Keep Lindsey’s reaction subtle.
 
-### 08 · Free book plan · 0:27–0:32
+**Sound** — Drop the music for the exchange and leave a beat of room tone before the cut.
+
+**Edit** — Return to the printed first page. The opening line is “Start with one thing you can finish.”
+
+### 08 · 0:42–0:47 · Free book plan
 
 **Camera** — EDIT · End card. **Cast** — Auto voice-over.
 
-[Frame reference](Storyboard%20Frames/08%20-%20Free%20book%20plan.png)
+[End card](Storyboard%20Frames/08%20-%20Free%20book%20plan.png)
 
-Cut cleanly to the BookAutoAI end card. Keep the one CTA visible for the full five seconds.
+**AUTO, voice-over** “Start your free book plan at BookAutoAI.com.”
 
-**Motion** — Hold the card without a zoom. Reserve the final beat for the music sting.
+**Action** — Cut to the full BookAutoAI end card. Hold “Start Your Free Book Plan” and “No card required” for all five seconds.
 
-**AUTO · voice-over** “Start your free book plan at BookAutoAI.com.”
+**Motion** — Hold the card static.
 
-**Sound** — Auto’s approved voice. Short original bass-and-keys sting after the line.
+**Sound** — Auto’s approved voice, followed by a short original bass-and-keys sting.
 
-**Edit** — Use the same linked free-plan destination as the script.
+**Edit** — Use the [approved KDP landing page](https://bookautoai.com/amazon-kdp-book-generator) as the click destination.
 
 ## Printed binder copy
 
-Use the heading **CHAPTER ONE** once on each of the three opening pages. Keep the same type size and margins across all three. The first two pages are visible together in the insert. The ending returns to page one.
+Set the first three clip-in pages with the same **CHAPTER ONE** heading. The advice repeats in slightly different words. Match the existing frame references for the three openings.
 
-1. **Page one** — “Start with one thing you can finish.” Body copy: “Choose a task you can complete today. Make the first step small enough to do before you open another tab. When you finish, stop for a moment and notice what made the task easier.”
-2. **Page two** — “Give the task a clear stopping point.” Body copy: “Decide what done looks like before you begin. Write the next step down so you can come back to it.”
-3. **Page three** — “Pick a time to begin and write it down.”
+1. **Page one** — “Start with one thing you can finish.” Follow with “Choose a task you can complete today. Make the first step small enough to do before you open another tab.”
+2. **Page two** — “Give the task a clear stopping point.” Follow with “Decide what done looks like before you begin.”
+3. **Page three** — “Pick a time to begin and write it down.” Follow with “Choose one small task you can finish before you move on.”
 
 ## Generate and animate
 
-Use the SET-01 plates and the approved sheets above as visual inputs. Generate a single clean 16:9 live-action keyframe per shot in the style of a 1990s American multicamera sitcom. Keep the tungsten practicals, warm skin, anchored props, restrained reactions, and modern laptop. Stage the cast on the marks in the storyboard with the camera on the same side of the eyeline. Match Lucas’s navy short-sleeve BookAutoAI.com shirt, Maya’s mustard blouse and round frames, Ben’s blue hoodie and backward navy cap, and Lindsey’s oatmeal knit and tortoiseshell glasses. Auto is the full-size charcoal practical suit with two white eyes, six studs on the chest, antenna, and mustard scarf.
+Use the SET-01 plates and approved cast sheets for continuity. Direct the performances like a live-action 1990s multicamera sitcom with warm practical lighting, anchored cameras, and present-day props. Match Lucas’s navy BookAutoAI.com shirt, Maya’s mustard blouse and round frames, Ben’s blue hoodie and backward cap, Lindsey’s oatmeal knit and tortoiseshell glasses, and Auto’s charcoal suit with two white eyes, six chest studs, an antenna, and a mustard scarf.
 
-Generate each clean plate using its camera and action notes, then use the corresponding motion note for image-to-video. Keep each line tied to the matched voice sample. Recheck the binder’s rings, the page turn, the two pencils, and the speaker position. Apply the [shot quality review](../../Scene-Quality.md) to the stills and the animated cuts.
-
-Use the product capture reference to frame shot 06. Record the actual outline, Chapter 7 selection, and heading edit in one BookAutoAI sample project before the final cut. Keep the CTA at the [approved KDP landing page](https://bookautoai.com/amazon-kdp-book-generator).
+Use the frame references for shots 01–05 and 07. Match every speaking line to the corresponding cast voice and shot timing. Keep the binder rings and printed text fixed as the page turns, both pencils accounted for, and Michele’s voice placed at the desk speaker. Finish shot 06 with the real product capture and use frame 08 as supplied. Apply the [shot quality review](../../Scene-Quality.md) before export.
