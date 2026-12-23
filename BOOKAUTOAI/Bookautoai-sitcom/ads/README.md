@@ -19,7 +19,7 @@ These ads introduce a publishing opportunity or a problem the viewer already rec
 - 17 · The Store That Fits in a Drawer · [Script](TOF/17%20-%20The%20Store%20That%20Fits%20in%20a%20Drawer/Script.md)
 - 18 · Turn the Question You Always Get Into a Book · [Script](TOF/18%20-%20Turn%20the%20Question%20You%20Always%20Get%20Into%20a%20Book/Script.md) · [Storyboard](TOF/18%20-%20Turn%20the%20Question%20You%20Always%20Get%20Into%20a%20Book/Storyboard.md) · [Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/PaB)
 - 20 · Sell the Guide Between Appointments · [Script](TOF/20%20-%20Sell%20the%20Guide%20Between%20Appointments/Script.md)
-- 21 · My Book Doesn’t Need a Ring Light · [Script](TOF/21%20-%20My%20Book%20Doesnt%20Need%20a%20Ring%20Light/Script.md)
+- 21 · My Book Doesn’t Need a Ring Light · [Script](TOF/21%20-%20My%20Book%20Doesnt%20Need%20a%20Ring%20Light/Script.md) · [Storyboard](TOF/21%20-%20My%20Book%20Doesnt%20Need%20a%20Ring%20Light/Storyboard.md) · [Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/PaC)
 - 22 · The Box That Never Arrived · [Script](TOF/22%20-%20The%20Box%20That%20Never%20Arrived/Script.md)
 - 23 · My Calendar Has a Hole in It · [Script](TOF/23%20-%20My%20Calendar%20Has%20a%20Hole%20in%20It/Script.md)
 - 24 · I’m Retiring. The Answer Isn’t. · [Script](TOF/24%20-%20Im%20Retiring%20The%20Answer%20Isnt/Script.md)
