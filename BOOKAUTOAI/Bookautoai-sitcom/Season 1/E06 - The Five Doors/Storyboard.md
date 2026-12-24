@@ -1,288 +1,313 @@
 # CHAPTER ONE · S1E06 · The Five Doors
 
-[Editable Paper storyboard](https://app.paper.design/file/01MAC41P8PT796WC37YNDBA2Q7/Pa1)
+[Revised storyboard in Paper](https://app.paper.design/file/01MAC41P8PT796WC37YNDBA2Q7/Pa2) · [Storyboard PDF](Storyboard.pdf) · [Timed script](Script.md)
 
-Live-action 16:9 multicamera. 175 spoken words. The supplied scene starts stay in place. The final reaction and title card take the board to 95 seconds.
+**Runtime** — 01:37 through the title card. 160 spoken words. Live-action, 16:9, multicamera.
 
-**Set references** — [SET-05](../Scenes/SET-05%20-%20Hallway%20of%20Five%20Doors) · [SET-03](../Scenes/SET-03%20-%20BookAutoAI%20Factory%20Floor).
+**Set references** — [SET-05 hallway](../Scenes/SET-05%20-%20Hallway%20of%20Five%20Doors) · [SET-03 factory](../Scenes/SET-03%20-%20BookAutoAI%20Factory%20Floor).
 
-**On-camera cast** — [Lucas](../../../Character/Lucas%20Billie/Lucas%20Billie%20-%20Sitcom%20Character%20Sheet%20-%20BookAutoAI%20-%208K%20-%20V3.png) · [Maya](../../../Character/Maya/Maya%20-%208K%20Character%20Sheet.png) · [Ben](../../../Character/Ben/Ben%20-%20Sitcom%20Character%20Sheet%20-%208K.png) · [Auto](../../../Character/BookAutoAI/BookAutoAI%20-%20Full-Size%20Robot%20Suit%20-%208K.png) · [Rosa](../../../Character/Rosa/Rosa%20-%20Sitcom%20Character%20Sheet%20-%208K.png) · [Porter](../../../Character/Porter/Porter%20-%20Sitcom%20Character%20Sheet%20-%208K.png). Michele is heard from the smart speaker.
+**On-camera references** — [Lucas](../../../Character/Lucas%20Billie/Lucas%20Billie%20-%20Sitcom%20Character%20Sheet%20-%20BookAutoAI%20-%208K%20-%20V3.png) · [Maya](../../../Character/Maya/Maya%20-%208K%20Character%20Sheet.png) · [Ben](../../../Character/Ben/Ben%20-%20Sitcom%20Character%20Sheet%20-%208K.png) · [Auto](../../../Character/BookAutoAI/BookAutoAI%20-%20Full-Size%20Robot%20Suit%20-%208K.png) · [Rosa](../../../Character/Rosa/Rosa%20-%20Sitcom%20Character%20Sheet%20-%208K.png) · [Porter](../../../Character/Porter/Porter%20-%20Sitcom%20Character%20Sheet%20-%208K.png). Michele is heard from the smart speaker.
 
 **Voice references** — [Lucas](../../../Character/Lucas%20Billie/Voice/Lucas%20Billie%20-%20Voice%20Sample.mp3) · [Maya](../../../Character/Maya/Voice/Maya%20-%20Voice%20Sample.mp3) · [Ben](../../../Character/Ben/Voice/Ben%20-%20Voice%20Sample.mp3) · [Auto](../../../Character/BookAutoAI/Voice/BookAutoAI%20-%20Voice%20Sample.mp3) · [Rosa](../../../Character/Rosa/Voice/Rosa%20-%20Voice%20Sample.mp3) · [Porter](../../../Character/Porter/Voice/Porter%20-%20Voice%20Sample.mp3) · [Michele](../../../Character/Michele/Voice/Michele%20-%20Voice%20Sample.mp3).
 
-## Direction
+## Direction and continuity
 
-Open with Lucas left, Maya right and Auto between them in the first three seconds. Lucas wears the navy BookAutoAI.com shirt. Auto keeps his original solid charcoal head, two white physical disk eyes, mustard scarf and small mustard hardhat.
+- **In** — Ten planned chapters, chapter two underway, 24 recipes for Rosa, and Auto’s small mustard hardhat.
+- **Out** — Ben starts the metadata ledger and adds the chapter-three heading. Rosa’s cookbook files wait for a later draft. Door Six stays locked and unexplained. No title goes live.
+- **Opening marks** — Lucas left in his navy BookAutoAI.com T-shirt, Maya right in mustard, Auto between them in his original charcoal suit, scarf and small mustard hardhat. Keep Auto’s eyes readable, with six ivory studs on his chest only.
+- **Hallway** — The five working doors run cream, blue, sage, cream and mustard. Match the set plate. Plaques read KDP, KOBO, D2D, INGRAM and APPLE in order. Porter has one ring with five labeled keys. Keep incidental keys out of the final scene. The unmarked sixth door sits on the dark side return.
+- **Props** — One red cloth ribbon across the hallway doors through shot 02. Auto clears it offscreen as the cast moves to the desk. The short offcut beside the invitation returns in the tag. Ben’s manuscript, his invitation, and the intake ledger are separate props. Keep facing books covered and visible document writing legible. Any laptop added to production is a MacBook.
+- **Sound** — Begin on the hallway and ribbon. Use a light, original ’90s sitcom-style instrumental under the bustle only. Pull it down for the stamp, category reply, author handoff, sixth door hold, and final phone shutter. Leave dialogue and reaction holds clear. No laugh track.
+- **Workflow** — The rail, cards, and guarded publish lever are theatrical. The sample run stops at review. In the real browser workflow each platform is handled separately. An author reviews the saved drafts and decides when to publish. [BookUploadPro workflow](https://blog.bookuploadpro.com/upload-tool-review-and-drafts/)
 
-The hallway master’s five operational doors run cream, blue, sage, cream and mustard. Label them KDP, KOBO, D2D, INGRAM and APPLE in edit. Use Porter's one ring with five keys and clear unrelated keys from wall racks. Keep the painted flat doors scenic. The sixth is a separate locked, shadowed door with no platform label.
+## A · Cold open · 00:00–00:18
 
-The draft guard redirects Ben’s hand to the ledger before he touches Publish. The store forms stop at drafts and the platforms still apply their own rules and approval.
+A ribbon and two chapters.
 
-## Continuity in
+### 01 · The ribbon cutting · 00:00–00:06
 
-- Ben has planned ten tight chapters and begun chapter two. Rosa has 24 recipes. Auto wears the protective helmet.
+![The ribbon cutting](Storyboard%20Frames/Revised/01%20-%20The%20ribbon%20cutting.jpg)
 
-## Continuity out
+**Camera** — SET-05 / A · Hallway master
 
-- Ben starts the metadata ledger and knows he reviews every draft. He writes the chapter-three heading on his own manuscript.
+**Cast** — Lucas, Auto, Maya, Ben
 
-- Rosa’s cookbook files are ready for a later draft. Door Six remains locked and unexplained. No one presses Publish.
+Lucas left, Maya right, helmeted Auto between them. Behind them, one red ribbon crosses all five practical doors. Ben raises the closed ceremonial scissors like a mayor at an opening. Hold the odd picture long enough to read it in the first three seconds.
 
-## A · Cold open · 00:00–00:15
+- **BEN** “Nobody touch the ribbon. We’re opening in five stores.”
 
-**SET-05 · Hallway**
+**Sound** — A small fabric tug and the hallway room tone. Let the reveal play before the underscore.
 
-Open on Lucas left, helmeted Auto center and Maya right. Keep all five practical doors in the master. Ben runs in knocking. Porter stamps a loose page.
+**Post** — Door plaques left to right read KDP, KOBO, D2D, INGRAM, APPLE.
 
-### 01 · Knock on all five · 00:00–00:05
+### 02 · Opening in phases · 00:06–00:12
 
-**SET-05 / A · Wide master**
+![Opening in phases](Storyboard%20Frames/Revised/02%20-%20Opening%20in%20phases.jpg)
 
-Lucas left, Maya right, Auto center in his small mustard hardhat. Ben runs from door to door knocking across the five practical doors.
+**Camera** — SET-05 / C · Maya and Ben
 
-**Sound** — Five short knocks across the run.
+**Cast** — Auto, Maya, Ben
 
-**Post** — Door labels go in post. From left to right, KDP / KOBO / D2D / INGRAM / APPLE.
+Maya checks the written draft pages. Ben opens both hands as if announcing a rollout. Auto looks from the pages to the doors.
 
-[Storyboard frame](Storyboard%20Frames/01%20Knock%20on%20all%20five.jpg)
+- **MAYA** “How many chapters do you have?”
+- **BEN** “Two. We’re opening in phases.”
 
-- BEN — “Publish me everywhere. Today.”
+**Sound** — Half-beat on Maya after “phases.”
 
-### 02 · Draft stamp · 00:05–00:10
+### 03 · Draft invitation · 00:12–00:18
 
-**SET-05 / B · Porter enters**
+![Draft invitation](Storyboard%20Frames/Revised/03%20-%20Draft%20invitation.jpg)
 
-Porter steps out of the KDP door, crosses to his desk, and stamps Ben’s loose sheet. The door swings shut again.
+**Camera** — SET-05 / B · Porter’s desk
 
-**Sound** — One dry stamp thump before Porter speaks.
+**Cast** — Porter, Ben
 
-**Post** — Composite DRAFT on the sheet.
+Porter hits Ben’s GRAND OPENING invitation with one red DRAFT stamp. Ben reaches toward the paper and stops when he reads it.
 
-[Storyboard frame](Storyboard%20Frames/02%20Draft%20stamp.jpg)
+- **BEN** “That’s an invitation.”
+- **PORTER** “It’s an invitation to wait.”
 
-- PORTER — “Everywhere is not an address, Benjamin.”
+**Sound** — One dry stamp before Ben’s line. Leave Porter’s reply clear.
 
-### 03 · Wide release · 00:10–00:15
+**Post** — DRAFT belongs on the printed invitation. It’s a joke prop, separate from any listing draft.
 
-**SET-05 / C · Maya and Ben**
+## B · Escalation · 00:18–00:34
 
-Maya holds up two manuscript pages. Ben answers like he’s announcing a release strategy.
+Rosa’s organized files give Ben an idea he should have thought through.
 
-**Sound** — Hold for Ben’s dead-serious delivery.
+### 04 · The family is watching · 00:18–00:26
 
-[Storyboard frame](Storyboard%20Frames/03%20Wide%20release.jpg)
+![The family is watching](Storyboard%20Frames/Revised/04%20-%20The%20family%20is%20watching.jpg)
 
-- MAYA — “Your book has two chapters.”
-- BEN — “Wide release. Narrow book.”
+**Camera** — SET-05 / B · Intake ledger
 
-## B · Escalation · 00:15–00:35
+**Cast** — Porter, Ben
 
-**SET-05 · Doors and desk**
+Ben leans in with his written chapters inside a folder. Porter calmly turns the ledger to the author side. Ben drops his public voice for the family admission.
 
-Locked handles carry the physical gag. The weight of Porter's five-key ring catches Auto off guard. Rosa's tidy stack earns Porter's respect.
+- **BEN** “I told the family to watch. My uncle put it on the TV.”
+- **PORTER** “Excellent. He can watch you do the paperwork.”
 
-### 04 · Too many keys · 00:15–00:20
+**Sound** — A brief page turn leaves the exchange intact.
 
-**SET-05 / X · Handle and key ring**
+### 05 · Copy the boxes · 00:26–00:34
 
-Ben tries locked handles. Auto follows with a single ring holding five oversized brass keys. Their weight tips Auto into a controlled tumble.
+![Copy the boxes](Storyboard%20Frames/Revised/05%20-%20Copy%20the%20boxes.jpg)
 
-**Sound** — Latch rattles, then a metallic clatter under Ben’s final words.
+**Camera** — SET-05 / B · Rosa and Porter
 
-[Storyboard frame](Storyboard%20Frames/04%20Too%20many%20keys.jpg)
+**Cast** — Porter, Rosa. Ben offscreen.
 
-- BEN — “KDP, Kobo, Apple, all of them. Global vision.”
+Rosa sets her organized cookbook packet on the desk. Porter looks up, genuinely impressed. Ben eyes it from offscreen. Her spoon gives one precise cue to the headings.
 
-### 05 · Meta what · 00:20–00:29
+- **ROSA** “Twenty-four recipes. Everything’s labeled.”
+- **BEN** “Can I copy your form?”
+- **ROSA** “The boxes, Benjamin.”
 
-**SET-05 / B · Ledger desk**
+**Sound** — Paper settles. Hold on Rosa’s spoon point.
 
-Porter opens his ledger. Ben clutches his slim folder while Porter calmly counts off the fields.
+**Post** — The form headings are title, description, categories, keywords, price, files and rights. Rosa’s example category stays on her paper until Ben copies it.
 
-**Sound** — Keep the exchange brisk. Leave room for the last beat.
+## C · Ledger conveyor · 00:34–01:02
 
-**Post** — Field names go on the ledger or as tracked overlays.
+Lucas runs the sample. Maya catches the copied category. Porter hands the final decision back to Ben.
 
-[Storyboard frame](Storyboard%20Frames/05%20Meta%20what.jpg)
+### 06 · One set of details · 00:34–00:42
 
-- PORTER — “Metadata?”
-- BEN — “Meta what?”
-- PORTER — “Title, description, categories, keywords, price, files, rights.”
-- BEN — “I have title-ish.”
+![One set of details](Storyboard%20Frames/Revised/06%20-%20One%20set%20of%20details.jpg)
 
-### 06 · Beautiful paperwork · 00:29–00:35
+**Camera** — SET-03 / B · Factory demonstration
 
-**SET-05 / B · Rosa and Porter**
+**Cast** — Lucas
 
-Rosa sets down her cookbook files and points with her wooden spoon. Porter straightens up and gives her his full attention.
+Lucas pulls the factory’s demonstration lever. Stay with the factory conveyor as five sample cards travel forward. Carry the mechanical rattle into the hallway shot that follows. The machinery is a practical story prop.
 
-**Sound** — One soft paper-set. Porter’s compliment is sincere.
+- **LUCAS** “Enter the details once. Porter fills each store’s form in your browser, one at a time.”
 
-[Storyboard frame](Storyboard%20Frames/06%20Beautiful%20paperwork.jpg)
+**Sound** — Lever clunk. The card rattle carries the cut.
 
-- ROSA — “I have twenty-four recipes and spoon. Which door is soup?”
-- PORTER — “Madam, your paperwork is beautiful.”
+**Post** — A small SAMPLE card establishes that the conveyor run is a rehearsal. No live retailer UI appears.
 
-## C · Ledger conveyor · 00:35–01:00
+### 07 · So is soup · 00:42–00:49
 
-**SET-03 → SET-05 · Factory to hallway**
+![So is soup](Storyboard%20Frames/Revised/07%20-%20So%20is%20soup.jpg)
 
-Match cut from the factory lever to the hallway card rail. The five receiving slots represent store drafts. Ben spots a locked door on a separate return wall.
+**Camera** — SET-05 / C · Catch at the rail
 
-### 07 · Entered once · 00:35–00:42
+**Cast** — Maya. Ben offscreen.
 
-**SET-03 / A → SET-05 / X · Lever to rail**
+Maya catches the card before it reaches the end of the rail. Ben has carried Rosa’s category onto his productivity-book sample. She reads it, then looks at Ben. Keep the card visible through her reply.
 
-Lucas pulls the factory lever. Match a cream metadata card on the conveyor to the hallway’s practical rail feeding five door slots.
+- **MAYA** “Soups and stews?”
+- **BEN** “It’s for busy people.”
+- **MAYA** “So is soup.”
 
-**Sound** — Lever clunk into a steady card-rail rattle.
+**Sound** — Let the rail rattle die before Maya’s last line.
 
-**Post** — Composite a different requested field at each slot. Draft status is the endpoint.
+**Post** — The fictional category card reads SOUPS & STEWS. It represents a rehearsal field.
 
-[Storyboard frame](Storyboard%20Frames/07%20Entered%20once.jpg)
+### 08 · Your finger is early · 00:49–00:56
 
-- LUCAS — “System enters metadata once, fills each store form in your browser, saves draft.”
+![Your finger is early](Storyboard%20Frames/Revised/08%20-%20Your%20finger%20is%20early.jpg)
 
-### 08 · Wrong category · 00:42–00:48
+**Camera** — SET-05 / B · Author handoff
 
-**SET-05 / C · Maya at the rail**
+**Cast** — Porter, Auto, Ben
 
-Maya catches the one wrong category card before it reaches its slot and holds it up for review.
+Ben’s hand hovers over the theatrical control. Porter slides the ledger into Ben’s line of sight. Auto turns only his pupils toward the hovering finger. Ben withdraws it himself.
 
-**Sound** — Let the motor settle under Maya.
+- **BEN** “So we’re live?”
+- **PORTER** “Drafts. Your book, your button.”
+- **AUTO** “Your finger is early.”
 
-**Post** — Mark the selected card CATEGORY in edit.
+**Sound** — Dry room tone on Auto’s line.
 
-[Storyboard frame](Storyboard%20Frames/08%20Wrong%20category.jpg)
+**Post** — Add a clean PUBLISH plaque to the prop if the control is visible. The control remains untouched.
 
-- MAYA — “Author reviews every draft. Wide means more readers, also more places to be wrong.”
+### 09 · Off the tour · 00:56–01:02
 
-### 09 · Draft first · 00:48–00:54
+![Off the tour](Storyboard%20Frames/Revised/09%20-%20Off%20the%20tour.jpg)
 
-**SET-05 / B · The guarded lever**
+**Camera** — SET-05 / C · Side return
 
-Ben reaches for the publish control. Porter calmly redirects his hand toward the open ledger. Auto stands guard. The control is untouched.
+**Cast** — Auto, Ben, Porter
 
-**Sound** — A small rustle as Ben’s hand goes back to the ledger.
+Ben spots the sixth door on the shadowed return, apart from the five labeled doors. Porter closes the ledger or clipboard without turning to look. Hold for Ben to decide to drop it.
 
-**Post** — Add PUBLISH to the prop in post.
+- **BEN** “What about that one?”
+- **PORTER** “That one isn’t on the tour.”
 
-[Storyboard frame](Storyboard%20Frames/09%20Draft%20first.jpg)
+**Sound** — Ledger shut. One beat of silence.
 
-- PORTER — “Draft first. Author reviews. Then we talk.”
-- AUTO — “Publish button guarded. Ben contained.”
+**Post** — The locked sixth door has no platform plaque.
 
-### 10 · Door six · 00:54–01:00
+## D · Resolution · 01:02–01:23
 
-**SET-05 / C · Shadowed return**
+Ben fixes the ledger, then makes actual progress on his manuscript.
 
-Ben notices one additional locked door in shadow on the side return. All freeze. Porter closes the ledger without looking at the door.
+### 10 · One book, several stores · 01:02–01:11
 
-**Sound** — Let the rail fall quiet. Hold on the ledger closing.
+![One book, several stores](Storyboard%20Frames/Revised/10%20-%20One%20book,%20several%20stores.jpg)
 
-[Storyboard frame](Storyboard%20Frames/10%20Door%20six.jpg)
+**Camera** — SET-05 / C · Slate and desk
 
-- BEN — “What's behind door six?”
-- PORTER — “We do not discuss door six.”
+**Cast** — Maya, Ben
 
-## D · Resolution · 01:00–01:20
+Maya points from the chalkboard to Ben’s copied category and hands him the pencil. Ben crosses out the copied category in his actual intake ledger. His manuscript stays separate.
 
-**SET-05 · Portable chalkboard**
+- **MAYA** “Wide means selling one finished book through more than one store. Review each draft before you publish.”
 
-Give author review its own beat. Ben fills the first lines of the ledger. Rosa's files are ready for a later draft. Ben starts the chapter-three heading on a separate sheet.
+**Sound** — Quiet pencil scratch after the sentence.
 
-### 11 · Many rooms · 01:00–01:08
+**Post** — Chalkboard in the edit reads FINISH BOOK → PREPARE FILES + DETAILS → STORE DRAFTS → AUTHOR REVIEW.
 
-**SET-05 / C · Portable chalkboard**
+### 11 · The soup keeps · 01:11–01:18
 
-Maya uses the board beside the desk while Ben starts his ledger. Keep his two-chapter manuscript and blank fields in view.
+![The soup keeps](Storyboard%20Frames/Revised/11%20-%20The%20soup%20keeps.jpg)
 
-**Sound** — Chalk on slate, then Ben’s pencil.
+**Camera** — SET-05 / B · Rosa’s proof stack
 
-**Post** — Optional board text in edit reads ONE BOOK → METADATA → DRAFTS → REVIEW.
+**Cast** — Lucas, Rosa
 
-[Storyboard frame](Storyboard%20Frames/11%20Many%20rooms.jpg)
+Lucas gives the platform caveat from the desk. Rosa gathers her labeled cookbook files and gives Ben the room to work. The cookbook packet is ready for a later draft.
 
-- MAYA — “Publishing wide is one book, prepared carefully, welcomed in many rooms.”
-- BEN — “So finish book, metadata once, drafts everywhere, I review.”
+- **LUCAS** “Check each platform’s rules before you submit.”
+- **ROSA** “The soup keeps.”
 
-### 12 · Platform rules · 01:08–01:16
+**Sound** — Hold for Rosa’s calm reply.
 
-**SET-05 / B · Lucas and Rosa**
+### 12 · Chapter three opens · 01:18–01:23
 
-Lucas adds the platform caveat. Rosa stacks her files neatly beside Ben’s ledger, ready for a later draft.
+![Chapter three opens](Storyboard%20Frames/Revised/12%20-%20Chapter%20three%20opens.jpg)
 
-**Sound** — Give Rosa a clean final beat.
+**Camera** — SET-05 / X · Manuscript insert
 
-[Storyboard frame](Storyboard%20Frames/12%20Platform%20rules.jpg)
+**Cast** — Ben’s writing hand
 
-- LUCAS — “Exactly five doors here, platform rules and approval still apply. Porter never presses publish for you.”
-- ROSA — “My soup can wait for proper door.”
+Ben moves from the intake ledger to a separate manuscript sheet and completes the CHAPTER THREE heading. Give the handwritten heading a clean hold.
 
-### 13 · Local paperwork · 01:16–01:20
+- **BEN** “I can open chapter three.”
 
-**SET-05 / X · Pencil insert**
+**Sound** — Pencil on paper. Let the scratch lead into the wide.
 
-With the first metadata lines started, Ben turns to a separate manuscript sheet and starts the chapter-three heading.
+**Post** — The closed BOOK INTAKE ledger sits above the manuscript. The heading is the only new manuscript text.
 
-**Sound** — Pencil scratch leads into the wide.
+## E · End tag · 01:23–01:37
 
-**Post** — Composite CHAPTER THREE on the manuscript page.
+The grand opening moves from the hallway to one sheet of paper.
 
-[Storyboard frame](Storyboard%20Frames/13%20Local%20paperwork.jpg)
+### 13 · A smaller venue · 01:23–01:28
 
-- BEN — “Global vision, local paperwork.”
+![A smaller venue](Storyboard%20Frames/Revised/13%20-%20A%20smaller%20venue.jpg)
 
-## E · End tag · 01:20–01:35
+**Camera** — SET-05 / A · Hallway master
 
-**SET-05 · Hallway wide**
+**Cast** — Ben, Lucas, Auto, Maya, Porter, Rosa. Michele from speaker.
 
-Michele speaks from the smart speaker. Ben guesses what's behind Door Six. Hold after Auto's reply, cut to black, then show the two-second card.
+Return to the wide. Ben is at the desk. Hold the room while Michele speaks from the smart speaker. Rosa moves toward the desk with her phone as the next shot begins.
 
-### 14 · Porter opened none · 01:20–01:27
+- **MICHELE** “The grand opening has moved to a smaller venue.”
 
-**SET-05 / A · Hallway wide**
+**Sound** — Warm documentary read from the speaker. Drop the bed before the tag.
 
-Lucas left, Maya right, helmeted Auto between them. Ben center at his ledger. Porter guards the doors, Rosa goes to the exit. Frame the speaker on the corner table.
+### 14 · I’m the press · 01:28–01:35
 
-**Sound** — Michele’s dry documentary delivery comes from the speaker.
+![I’m the press](Storyboard%20Frames/Revised/14%20-%20I%E2%80%99m%20the%20press.jpg)
 
-[Storyboard frame](Storyboard%20Frames/14%20Porter%20opened%20none.jpg)
+**Camera** — SET-05 / B · Ben and Rosa
 
-- MICHELE — “Benjamin knocked on every door. Porter opened none. Progress.”
-- BEN — “Door six is audiobook, right?”
+**Cast** — Ben, Rosa
 
-### 15 · Curiosity detected · 01:27–01:33
+Reveal a short piece of the red ribbon between two pencil cups across the CHAPTER THREE sheet. Rosa raises her phone like an official photographer. Ben sits up just a little too straight. Hold for her picture.
 
-**SET-05 / C → A · Reaction and hold**
+- **BEN** “Is the press still coming?”
+- **ROSA** “I’m the press. Sit up.”
 
-Porter repeats his line while the sixth stays locked. Auto turns toward Ben to diagnose the curiosity. Hold the family, then cut black.
+**Sound** — One phone shutter on the final look, then cut.
 
-**Sound** — Let the final word land before the cut.
+### 15 · CHAPTER ONE · 01:35–01:37
 
-[Storyboard frame](Storyboard%20Frames/15%20Curiosity%20detected.jpg)
+![CHAPTER ONE](CHAPTER%20ONE%20-%20End%20Card.png)
 
-- PORTER — “We do not discuss door six.”
-- AUTO — “Curiosity detected. Qualifications improving.”
+**Camera** — Edit · Series title card
 
-### 16 · CHAPTER ONE · 01:33–01:35
+**Cast** — Title card
 
-**EDIT · End card**
+Hold the series title for two seconds.
 
-Series title, with the episode line “Global vision, local paperwork.”
-
-**Sound** — Short musical sting.
-
-[End card](CHAPTER%20ONE%20-%20End%20Card.png)
+**Sound** — Optional short original sitcom sting. Keep the title silent if the cue isn’t available.
 
 ## Release
 
-The search question belongs in release copy. Keep the invitation in the caption.
+**YouTube title** — How Do I Publish a Book Wide? | CHAPTER ONE S1E06
 
-**Thumbnail** — EVERYWHERE?
+**Description** — How do I publish a book wide?
 
-**Description** — How do I publish a book wide? Ben tries all five doors before he’s finished writing.
+Finish one book, prepare its files and metadata, choose your sales channels, and review each store draft before submitting.
 
-**Pinned comment** — Amazon only or wide?
+**Pinned comment** — Where would you publish first, and what would you double-check before submitting?
 
-**Caption** — Start your publishing drafts with BookUploadPro.
+**Caption** — Prepare and review your store drafts with BookUploadPro.
+
+**Thumbnail** — EVERYWHERE? Use the ribbon-cutting master with Lucas left, Maya right and helmeted Auto between them. Keep Ben visible with his closed ceremonial scissors.
+
+## Frame review
+
+| Shot | Checked in the reference |
+| --- | --- |
+| 01 | Approved opening marks, five practical doors, ribbon and scissors. Add the door plaques in post. |
+| 02 | Maya’s glasses, Ben’s cap and hoodie, Auto’s helmet, visible type on both draft pages. |
+| 03 | Porter and Ben, visible stamp grip, readable invitation and DRAFT imprint. |
+| 04 | Porter and Ben, populated BOOK INTAKE ledger, and separate folder in Ben’s hand. |
+| 05 | Rosa and Porter, spoon grip, labeled recipe packet and populated ledger. |
+| 06 | Lucas’s approved navy shirt, hand on the lever, and labeled sample cards. |
+| 07 | Maya’s likeness, card grip, readable SOUPS & STEWS. |
+| 08 | Ben’s hand clear of the lever, Porter’s handoff, Auto’s two eyes and six chest studs. |
+| 09 | Ben, Auto and Porter, with the locked, unmarked door on the side return. |
+| 10 | Maya and Ben, readable chalkboard, manuscript separate from intake paperwork. |
+| 11 | Lucas and Rosa, labeled recipe packet in place of the old book stack. |
+| 12 | Ben’s writing hand, closed intake ledger and legible CHAPTER THREE heading. |
+| 13 | Hallway marks, Rosa arriving at Ben’s desk, and clear staging for Michele offscreen. |
+| 14 | Ben and Rosa, phone grip, two pencil cups, and a separate page below the short ribbon. |
+| 15 and thumbnail | Updated title card, readable EVERYWHERE? artwork, and the opening cast in frame. |
