@@ -1,8 +1,8 @@
 # 11 · What Do I Actually Get?
 
-**Buyer objection** — “When I’m done, do I get files I can use or another Word document I have to figure out?”
+**Buyer objection** — “When I pay, what files do I actually get?”
 
-**Proof** — Open the exported EPUB on a reader and inspect the paperback interior PDF and its matching cover. Put a physical print proof beside the screen.
+**Proof** — Open the same chapter in an EPUB and a paperback interior PDF. Show the separate cover PDF and the matching physical proof.
 
 **Cast and set** — Porter, Ben, Maya, and Michele on voice-over. SET-04, the Export Station.
 
@@ -10,40 +10,76 @@
 
 ## Script
 
-### 0:00–0:06 · Book delivery
+### 01 · 0:00–0:06 · Which one goes on the train?
 
-Porter receives a tray marked **EBOOK** and **PAPERBACK**. Ben sets one sheet marked **WORD DRAFT** between the two slots.
+A tray knock opens the ad. Ben sets a typed Word draft between the EBOOK and PAPERBACK trays. Porter looks down at the sheet.
 
 **PORTER** “Which one am I supposed to read on the train?”
 
-### 0:06–0:14 · The two editions
+**Edit** — Keep the tray labels and the single Word draft readable in the first three seconds.
 
-Ben looks at the tray, then at Maya.
+### 02 · 0:06–0:13 · Open both
 
-**BEN** “When I pay for the publishing tools, what files do I actually get?”
+Ben glances at the Word draft. Maya opens the silver MacBook and turns it slightly toward him.
+
+**BEN** “When I pay, what files do I actually get?”
 
 **MAYA** “Let’s open both.”
 
-### 0:14–0:33 · Put the files on camera
+**Edit** — Cut from Maya opening the MacBook to the real BookAutoAI screen.
 
-Show a real BookAutoAI export for *A First Apartment That Works*. Open the EPUB, tap a chapter in its table of contents, and show the corresponding page. Open the paperback interior PDF to that same chapter and show the matching cover file. Maya lifts a printed proof made from the files to compare the page.
+### 03 · 0:13–0:17 · Start with one manuscript
 
-**MICHELE, voice-over** “BookAutoAI’s paid publishing tools let you export an EPUB for ebook readers and a paperback PDF for print. Review each edition and the cover before submitting through your publishing account.”
+In the EPUB Converter, choose the finished project A First Apartment That Works. Hold the project title long enough to read.
 
-**On screen** — EPUB · Paperback interior PDF · Cover files
+**MICHELE · V.O.** “Start with one finished manuscript.”
 
-### 0:33–0:38 · Light reading
+**Edit** — Use the saved BookAutoAI screen reference for framing and record the title selection in the actual product.
 
-Porter weighs the printed proof in one hand and picks up the e-reader with the other.
+### 04 · 0:17–0:22 · Open the EPUB
+
+Open the exported EPUB in a reader. Tap Chapter 2 from the linked contents and land on Set up one room at a time.
+
+**MICHELE · V.O.** “Open the EPUB and jump to a chapter.”
+
+**Edit** — Keep the chapter heading steady. The same heading carries the next cut.
+
+### 05 · 0:22–0:27 · Open the paperback interior PDF
+
+Open the paperback interior PDF to the same Chapter 2. Show the numbered page, margins, and full page edge.
+
+**MICHELE · V.O.** “Then check that same chapter in your paperback interior PDF.”
+
+**Edit** — Match the chapter title and opening paragraph to the EPUB. Hold on the print layout.
+
+### 06 · 0:27–0:33 · Check the separate cover PDF
+
+Review the separate cover PDF as a single spread in the Paperback Wrapper preview. Hold on back, spine, and matching front.
+
+**MICHELE · V.O.** “Review the separate cover PDF before you upload through your publishing account.”
+
+**Edit** — This is the flattened cover spread. The previous shot shows the interior. Use the same trim and final page count when recording.
+
+### 07 · 0:33–0:38 · The train gets the light one
+
+A printed proof sits on the workbench with the matching cover facing camera. Porter looks from the proof to the e-reader and takes the e-reader.
 
 **PORTER** “The train gets the light one.”
 
-### 0:38–0:43 · End card
+**Edit** — Give his decision a quiet beat. Hold on the matching physical proof.
 
-**MICHELE, voice-over** “Explore the publishing tools at BookAutoAI.com.”
+### 08 · 0:38–0:43 · Explore publishing tools
 
-**On screen** — **BookAutoAI** / **Explore Publishing Tools**
+Hold BookAutoAI, the CTA and website for five seconds.
+
+**MICHELE · V.O.** “Explore the publishing tools at BookAutoAI.com.”
+
+**Edit** — Keep the call to action and URL on screen through the last frame.
 
 ## Production notes
 
-Use the approved [cast sheets and voices](../../README.md#cast-and-starter-premises) and [Scene Quality](../../../Scene-Quality.md). Use one title and chapter across the exported ebook and paperback proof. Record actual file opens. The paperback proof is made from the exported files for the shoot. Use the tray knock and paper flip as practical sounds, then hold Porter’s decision for a quiet beat. [BookAutoAI publishing tools](https://bookautoai.com/)
+Use the approved [cast sheets and voices](../../README.md#cast-and-starter-premises) and [Scene Quality](../../../Scene-Quality.md). Keep Porter left, Maya center, and Ben right. The laptop is a silver Apple MacBook. One title, chapter, passage, and cover carry through the cuts.
+
+Use the exported files from the BookAutoAI demo project for the published ad. Review the EPUB contents and chapter in an ebook reader, then review that chapter in the interior PDF. Check the paperback wrap against the chosen trim and final page count. The retailer upload happens in the publisher’s account. Confirm the current access and credit requirements for each tool before recording. [BookAutoAI EPUB Converter](https://bookautoai.com/epub-converter) · [BookAutoAI paperback cover setup](https://bookautoai.com/kdp-cover-calculator)
+
+Open on the tray knock and a paper slide. Leave a beat for the question. Use quiet clicks under the screen demo and a paper flip into the printed proof. If using a music bed in production, bring in original light ’90s-style sitcom music at the first screen insert and drop it before Porter’s last line.
