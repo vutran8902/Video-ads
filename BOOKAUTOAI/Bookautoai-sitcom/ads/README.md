@@ -36,7 +36,7 @@ These ads demonstrate a specific publishing task or answer an objection someone 
 - 07 · Can You Gift-Wrap a Link? · [Script](BOF/07%20-%20Can%20You%20Gift-Wrap%20a%20Link/Script.md) · [Storyboard](BOF/07%20-%20Can%20You%20Gift-Wrap%20a%20Link/Storyboard.md) · [Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa7)
 - 10 · I Already Wrote That · [Script](BOF/10%20-%20I%20Already%20Wrote%20That/Script.md) · [Storyboard](BOF/10%20-%20I%20Already%20Wrote%20That/Storyboard.md) · [Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa8)
 - 11 · What Do I Actually Get? · [Script](BOF/11%20-%20What%20Do%20I%20Actually%20Get/Script.md) · [Storyboard](BOF/11%20-%20What%20Do%20I%20Actually%20Get/Storyboard.md) · [Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/PcH)
-- 12 · Try My Actual Idea · [Script](BOF/12%20-%20Try%20My%20Actual%20Idea/Script.md)
+- 12 · Try My Actual Idea · [Script](BOF/12%20-%20Try%20My%20Actual%20Idea/Script.md) · [Storyboard](BOF/12%20-%20Try%20My%20Actual%20Idea/Storyboard.md) · [Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/PcI)
 
 ## Cast and starter premises
 
