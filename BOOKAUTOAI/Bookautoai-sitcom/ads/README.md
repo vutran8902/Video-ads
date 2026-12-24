@@ -37,6 +37,7 @@ These ads demonstrate a specific publishing task or answer an objection someone 
 - 10 · I Already Wrote That · [Script](BOF/10%20-%20I%20Already%20Wrote%20That/Script.md) · [Storyboard](BOF/10%20-%20I%20Already%20Wrote%20That/Storyboard.md) · [Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/Pa8)
 - 11 · What Do I Actually Get? · [Script](BOF/11%20-%20What%20Do%20I%20Actually%20Get/Script.md) · [Storyboard](BOF/11%20-%20What%20Do%20I%20Actually%20Get/Storyboard.md) · [Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/PcH)
 - 12 · Try My Actual Idea · [Script](BOF/12%20-%20Try%20My%20Actual%20Idea/Script.md) · [Storyboard](BOF/12%20-%20Try%20My%20Actual%20Idea/Storyboard.md) · [Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/PcI)
+- 30 · Same Instructor, Every Page · [Script](BOF/30%20-%20Same%20Instructor%20Every%20Page/Script.md) · [Storyboard](BOF/30%20-%20Same%20Instructor%20Every%20Page/Storyboard.md) · [Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/PcJ)
 
 ## Cast and starter premises
 

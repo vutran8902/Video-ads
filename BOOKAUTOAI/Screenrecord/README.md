@@ -44,7 +44,7 @@ Use the numbered studio steps for the main workflow. The landing page, bulk buil
 
 ## Illustrative Nonfiction
 
-The numbered screens are prepared UI wireframes for the Chair Tai Chi for Seniors walkthrough. The three files prefixed **Reference** are live captures. Recording cues from the wireframes are below.
+The numbered screens are prepared UI wireframes for the Chair Tai Chi for Seniors walkthrough. The files prefixed **Reference** are live captures. Recording cues from the wireframes are below.
 
 [Source in Paper](https://app.paper.design/file/01M8RDTWCZYHKQXZAWA7V94254/PaH)
 
@@ -54,6 +54,8 @@ The numbered screens are prepared UI wireframes for the Chair Tai Chi for Senior
 - [02 - Select Chair Tai Chi for Seniors](Illustrative%20Nonfiction/02%20-%20Select%20Chair%20Tai%20Chi%20for%20Seniors.png)
 - [03 - Choose the beginner template](Illustrative%20Nonfiction/03%20-%20Choose%20the%20beginner%20template.png)
 - [Reference 03 - Illustrated guide - Sample pages](Illustrative%20Nonfiction/Reference%2003%20-%20Illustrated%20guide%20-%20Sample%20pages.png)
+- [Reference 04 - Chair Tai Chi for Seniors - Book preview pages 6–7](Illustrative%20Nonfiction/Reference%2004%20-%20Chair%20Tai%20Chi%20for%20Seniors%20-%20Book%20preview%20pages%206-7.png) — In-app two-page preview in Images & layout, with the black-and-white instructor illustrations.
+- [Reference 05 - Chair Tai Chi for Seniors - Foundations pages 28–29](Illustrative%20Nonfiction/Reference%2005%20-%20Chair%20Tai%20Chi%20for%20Seniors%20-%20Foundations%20pages%2028-29.png) — In-app Foundations spread with three instructor poses and the “Smooth Arm Paths” lesson.
 - [04 - Enter book details](Illustrative%20Nonfiction/04%20-%20Enter%20book%20details.png)
 - [05a - Generate the full book plan](Illustrative%20Nonfiction/05a%20-%20Generate%20the%20full%20book%20plan.png)
 - [05b - Review and approve the plan](Illustrative%20Nonfiction/05b%20-%20Review%20and%20approve%20the%20plan.png)
