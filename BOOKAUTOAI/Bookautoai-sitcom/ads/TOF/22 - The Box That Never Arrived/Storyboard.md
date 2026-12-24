@@ -51,7 +51,7 @@ At the export counter, Lucas holds up the same proof of The Small-Space Workshop
 
 ### 03 · 0:11–0:17 · Review the manuscript
 
-[BookAutoAI manuscript editor wireframe](../../../../The%20Publisher's%20Competitive%20Advantage/01%20References/Product%20Wireframes/10-manuscript-editor.png)
+[Manuscript review frame](Storyboard%20Frames/03%20-%20Review%20the%20manuscript.png) · [BookAutoAI manuscript editor wireframe](../../../../The%20Publisher's%20Competitive%20Advantage/01%20References/Product%20Wireframes/10-manuscript-editor.png)
 
 **Camera** — X · BookAutoAI manuscript. **Cast** — Michele · Voice-over.
 
@@ -64,6 +64,8 @@ Open chapter one of The Small-Space Workshop in the manuscript editor. Hold on B
 **Edit** — Chapter 1 · Measure the corner.
 
 ### 04 · 0:17–0:22 · Prepare the interior PDF
+
+[Paperback interior frame](Storyboard%20Frames/04%20-%20Prepare%20the%20interior%20PDF.png)
 
 **Camera** — X · Paperback interior insert. **Cast** — Michele · Voice-over.
 
@@ -90,6 +92,8 @@ Show BookAutoAI’s Paperback Wrapper and the matching front, spine, and back. C
 **Edit** — Overlay · Publishing tools included with paid plans.
 
 ### 06 · 0:28–0:34 · Print after the order
+
+[Print-on-demand diagram](Storyboard%20Frames/06%20-%20Print%20after%20the%20order.png)
 
 **Camera** — EDIT · Print-on-demand diagram. **Cast** — Michele · Voice-over.
 
