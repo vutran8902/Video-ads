@@ -5,7 +5,7 @@
 - Rosa, 72, the grandmother. Silver bun, apron, wooden spoon she points with. Her recipes live in everyone's phone. Measures nothing, "a handful" is a unit. Catchphrase: "From camera roll to cookbook."
 - Auto, the robot = BookAutoAI. Small round gray robot, black oval face, mustard scarf so viewers know him from the background robots. Eager, literal, zero ego. Builds plan, manuscript, cover, files, then holds each piece up for Maya's approval. If Ben asks for a novel, Auto shakes his head and points at the nonfiction shelf.
 - Porter, the uploader = BookUploadPro. Doorman with a clipboard and five keys only: KDP, KOBO, D2D, INGRAM, APPLE. Stamps DRAFT on everything, refuses to press publish. "Entered once." "Draft saved. Your move, author."
-- Michele, the voice = HumanizeAudio. Warm sound-wave character in headphones, heard from the speaker, the radio, once from the fridge. Reads exactly what is written, including Ben's margin notes, until Maya learns to review first. Title drop: "Chapter One."
+- Michele, the voice = HumanizeAudio. Warm narrator heard from the speaker, radio, and once from the fridge. She reads the intended sample with natural phrasing. Ben’s print instructions can sound perfectly clear and still leave a listener asking where the page went. Signature title drop “Chapter One.”
 - The Apartment is the antagonist. Doors that open only with the right file, a clock that ticks louder near deadlines, cost envelopes sliding under the door. The villain is always the hidden work, never a person or competitor.
 
 ## The set, one apartment, five zones

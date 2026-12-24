@@ -1,292 +1,182 @@
 # CHAPTER ONE · S1E06 · The Audiobook Disaster
 
-[Editable Paper storyboard](https://app.paper.design/file/01MAC521MB53BPYCFYK9BNY6Y3/Pa1)
+[Editable Paper storyboard](https://app.paper.design/file/01MAC521MB53BPYCFYK9BNY6Y3/Pa2) · [Timed script](Script.md) · [Storyboard PDF](Storyboard.pdf) · [Release copy](Release%20Copy.md)
 
-Live-action 16:9 multicamera. 216 spoken words. The supplied scene starts stay in place. The family hold and title card take the board to 96 seconds. Conform to the recorded read.
+**Runtime** — 1:36 through the title card. 151 spoken words. Live-action, 16:9.
 
-**Set references** — [SET-01](../Scenes/SET-01%20-%20Maya%20Studio%20Apartment) · [SET-06](../Scenes/SET-06%20-%20Closet%20Recording%20Studio) · [SET-05](../Scenes/SET-05%20-%20Hallway%20of%20Five%20Doors).
+**Logline** — Ben stages an audiobook premiere for two chapters. When the sample asks listeners to look at a printed box, Rosa opens the real one and makes Ben try again.
 
-**On-camera cast** — [Lucas](../../../Character/Lucas%20Billie/Lucas%20Billie%20-%20Sitcom%20Character%20Sheet%20-%20BookAutoAI%20-%208K%20-%20V3.png) · [Maya](../../../Character/Maya/Maya%20-%208K%20Character%20Sheet.png) · [Ben](../../../Character/Ben/Ben%20-%20Sitcom%20Character%20Sheet%20-%208K.png) · [Auto](../../../Character/BookAutoAI/BookAutoAI%20-%20Full-Size%20Robot%20Suit%20-%208K.png) · [Rosa](../../../Character/Rosa/Rosa%20-%20Sitcom%20Character%20Sheet%20-%208K.png) · [Porter](../../../Character/Porter/Porter%20-%20Sitcom%20Character%20Sheet%20-%208K.png). Michele is heard through the speaker and headphones.
+**Sets** — [SET-01 Maya’s studio](../Scenes/SET-01%20-%20Maya%20Studio%20Apartment) · [SET-06 closet recording studio](../Scenes/SET-06%20-%20Closet%20Recording%20Studio).
 
-**Voice references** — [Lucas](../../../Character/Lucas%20Billie/Voice/Lucas%20Billie%20-%20Voice%20Sample.mp3) · [Maya](../../../Character/Maya/Voice/Maya%20-%20Voice%20Sample.mp3) · [Ben](../../../Character/Ben/Voice/Ben%20-%20Voice%20Sample.mp3) · [Auto](../../../Character/BookAutoAI/Voice/BookAutoAI%20-%20Voice%20Sample.mp3) · [Rosa](../../../Character/Rosa/Voice/Rosa%20-%20Voice%20Sample.mp3) · [Porter](../../../Character/Porter/Voice/Porter%20-%20Voice%20Sample.mp3) · [Michele](../../../Character/Michele/Voice/Michele%20-%20Voice%20Sample.mp3).
+**Cast sheets** — [Lucas](../../../Character/Lucas%20Billie/Lucas%20Billie%20-%20Sitcom%20Character%20Sheet%20-%20BookAutoAI%20-%208K%20-%20V3.png) · [Maya](../../../Character/Maya/Maya%20-%208K%20Character%20Sheet.png) · [Ben](../../../Character/Ben/Ben%20-%20Sitcom%20Character%20Sheet%20-%208K.png) · [Auto](../../../Character/BookAutoAI/BookAutoAI%20-%20Full-Size%20Robot%20Suit%20-%208K.png) · [Rosa](../../../Character/Rosa/Rosa%20-%20Sitcom%20Character%20Sheet%20-%208K.png).
 
-## Direction
+**Voice references** — [Lucas](../../../Character/Lucas%20Billie/Voice/Lucas%20Billie%20-%20Voice%20Sample.mp3) · [Maya](../../../Character/Maya/Voice/Maya%20-%20Voice%20Sample.mp3) · [Ben](../../../Character/Ben/Voice/Ben%20-%20Voice%20Sample.mp3) · [Auto](../../../Character/BookAutoAI/Voice/BookAutoAI%20-%20Voice%20Sample.mp3) · [Rosa](../../../Character/Rosa/Voice/Rosa%20-%20Voice%20Sample.mp3) · [Michele](../../../Character/Michele/Voice/Michele%20-%20Voice%20Sample.mp3). Auto’s reactions are silent. Michele’s samples come through the speaker.
 
-Open with Lucas left, Maya right and Auto between them in the first three seconds. Lucas wears the navy BookAutoAI.com shirt. Auto keeps his rounded-square opaque charcoal head, two eye discs, six ivory chest buttons and mustard scarf. His hardhat is off to make room for the headphones later.
+## Direction and continuity
 
-Auto keeps two white discs with black pupils throughout. He feigns sleep by holding perfectly still, flicks a sideways glance when Ben turns away, freezes for the reply, and lifts his head on Rosa’s sample. The same black over-ear headphones pass from Ben to Rosa and then to Auto.
+Paste one excerpt at a time into Sample Studio. [Ben’s print excerpt](Narration%20Samples/Ben%20-%20Print%20excerpt.txt) · [Ben’s audio excerpt](Narration%20Samples/Ben%20-%20Audio%20excerpt.txt) · [Rosa’s recipe excerpt](Narration%20Samples/Rosa%20-%20Recipe%20excerpt.txt).
 
-Michele reads the supplied text exactly, including bracket and to-do notes. For the clean sample, hear only Rosa’s recipe. Keep the locked sixth door in shadow at the hallway return. Porter stays at the ledger.
+**Continuity in** — Ben has a ten-chapter plan and chapter two underway. Rosa has 24 recipes. Auto takes off the protective helmet and pretends to switch off so he can sit out the premiere.
 
-## Continuity in
+**Continuity out** — Ben has rewritten a sample to work by ear and written the first line of chapter three. Rosa has 24 recipes and has approved one recipe sample. Auto remains in his switched-off pose. Both manuscripts are still in progress. Full audiobook production is still ahead.
 
-- Ben has two chapters and the chapter-three heading. Rosa has 24 recipes and cookbook files waiting for a later draft. Door Six is still locked, and nothing has been published.
+- Use Lucas left, Auto center, and Maya right from the first frame. Auto’s two white eye discs stay visible when he pretends to be off.
+- Use one powder-blue box, a small charcoal speaker, and black headphones. The MacBook screen faces the characters. Add any required manuscript text in post using the timed script.
+- Open on room tone. Give the samples and the box the foreground. Keep the reaction holds. A final sting is optional if the production has an approved original cue.
+- The two Ben samples use the same narrator and different prose. Sample A reads a complete sentence Ben intentionally wrote for print. Sample B reads Ben’s new wording after he rewrites it for listeners. Quotation marks and parentheses function as ordinary punctuation. Michele is the sitcom’s speaking voice for the samples. Use Sample Studio for a short excerpt. For a full audiobook, HumanizeAudio can import DOCX or EPUB, let the author review each chapter and repair individual passages, and deliver files the author can download. The author handles store submission. This episode stops at narration samples.
 
-## Continuity out
+## S1E06-A · The premiere · 00:00–00:18
 
-- Ben understands the clean-text, sample, listen, repair and approval workflow. He deletes his margin notes and writes the first real line beneath his chapter-three heading.
+Ben shows the family a short narration sample and treats it like opening night.
 
-- Rosa approves one recipe sample. Auto gives away the switched-off act and ends in the headphones. Door Six remains unexplained. Full audiobook production has yet to begin and the book wall stays empty.
+### 01 · World premiere · 00:00–00:09
 
-## A · Cold open · 00:00–00:15
+![World premiere](Storyboard%20Frames/01%20-%20World%20premiere.jpg)
 
-**SET-01 / SET-06 · Apartment and booth entrance**
+**Camera** — SET-01 / A. **Cast** — Lucas, Auto, Maya, Ben.
 
-Start on Lucas left, Maya right and Auto centered, frozen in his switched-off pose. Michele starts reading before Ben bursts in holding the headphones.
+Lucas left, Auto center and Maya right from frame one. Ben presents black over-ear headphones beside a borrowed blue box as if unveiling a world premiere. Auto has left his helmet off for the headphones and plays switched off through stillness.
 
-### 01 · Chapter two, bracket · 00:00–00:07
+- **BEN** “Welcome to my audiobook premiere.”
+- **MAYA** “You’re on chapter two.”
+- **BEN** “Nobody likes a spoiler.”
 
-**SET-01 / A · Opening master**
+**Sound** — One small case thump. Hold Maya’s look.
 
-Lucas left, Maya right at the desk, Auto centered and perfectly still, both white eye discs facing forward. Start the speaker reading immediately. Let Ben’s arrival with headphones carry across the cut.
+### 02 · The first sample · 00:09–00:18
 
-**Sound** — Warm, clean documentary delivery from the booth speaker. Treat both spoken brackets as part of the line.
+![The first sample](Storyboard%20Frames/02%20-%20The%20first%20sample.jpg)
 
-[Storyboard frame](Storyboard%20Frames/01%20Chapter%20two%2C%20bracket.jpg)
+**Camera** — SET-01 / B. **Cast** — Lucas, Auto, Maya. Michele from speaker.
 
-- MICHELE — “Chapter two. Bracket. Make this sound smarter. Bracket. Tell Maya she is wrong, but nicely.”
+Lucas plays the short HumanizeAudio Sample Studio test from his silver MacBook. The camera sees the Apple lid and the little speaker. Michele reads Ben’s actual, correctly narrated body copy. Maya turns toward the blue box.
 
-### 02 · You wrote it · 00:07–00:15
+- **LUCAS** “Here’s your Sample Studio preview.”
+- **MICHELE · SAMPLE A** “Before you begin, circle a task in the blue box.”
 
-**SET-01 / C · Desk and booth entrance**
+**Sound** — Speaker-local narration. Give the word ‘box’ a clean landing.
 
-Ben bursts in holding the headphones, hearing his private note out loud. Maya shows him his draft. Lucas delivers his reply from frame left.
+## S1E06-B · The blue box · 00:18–00:38
 
-**Sound** — Ben cuts in as soon as the speaker finishes.
+Rosa opens the only blue box she can find.
 
-[Storyboard frame](Storyboard%20Frames/02%20You%20wrote%20it.jpg)
+### 03 · Mine came empty · 00:18–00:28
 
-- BEN — “Why did you read that part out loud?”
-- MAYA — “You wrote it in the book, Ben.”
-- LUCAS — “The system read exactly what you gave it.”
+![Mine came empty](Storyboard%20Frames/03%20-%20Mine%20came%20empty.jpg)
 
-## B · Escalation · 00:15–00:35
+**Camera** — SET-01 / C. **Cast** — Rosa, Ben.
 
-**SET-01 · Maya’s desk**
+Rosa opens the powder-blue cardboard box at the desk. It’s empty. Hold the box interior a beat before Ben answers. Rosa sets the lid aside.
 
-Ben pitches an exclusive launch. Auto sneaks one sideways glance when Ben looks away, then freezes before Ben asks for help.
+- **ROSA** “Mine came empty.”
+- **BEN** “The blue box on the page.”
+- **ROSA** “Where’s the page in these headphones?”
 
-### 03 · Very exclusive · 00:15–00:22
+**Sound** — Practical lid tap. Play Rosa’s question sincerely.
 
-**SET-01 / B · Ben pitches the launch**
+### 04 · Will she bring the page? · 00:28–00:38
 
-Ben waves two chapters and one loose chapter-three heading. Maya counts them at a glance. Ben makes scarcity his selling point.
+![Will she bring the page?](Storyboard%20Frames/04%20-%20Will%20she%20bring%20the%20page.jpg)
 
-**Sound** — A little paper flap under Ben’s pitch.
+**Camera** — SET-01 / C. **Cast** — Maya, Ben. Lucas and Rosa off camera.
 
-**Post** — Add a clean CHAPTER THREE heading on the loose sheet in post.
+Maya pulls the printed checklist out of Ben’s eye line. Ben turns to Lucas for a technical fix. Hold on Maya as Rosa answers Lucas from off camera.
 
-[Storyboard frame](Storyboard%20Frames/03%20Very%20exclusive.jpg)
+- **LUCAS** “Want to try another narrator?”
+- **ROSA** “Will she bring the page?”
+- **MAYA** “Try it without the picture.”
 
-- BEN — “Fine. Skip to the audiobook launch.”
-- MAYA — “You have two chapters and a heading.”
-- BEN — “Limited edition. Very exclusive.”
+**Sound** — Paper slide before Maya. Pause for the answer.
 
-### 04 · A sideways glance · 00:22–00:27
+## S1E06-C · The listening test · 00:38–01:00
 
-**SET-01 / X · Auto’s eye**
+Ben rewrites the line to work by ear. Rosa gives him an answer he wasn’t expecting.
 
-When Ben looks away, both of Auto’s pupils dart toward him for a moment. Keep both eye discs white and the rest of Auto’s body frozen.
+### 05 · What am I asking her to do? · 00:38–00:49
 
-**Sound** — Michele reads the two to-do notes with the same measured voice.
+![What am I asking her to do?](Storyboard%20Frames/05%20-%20What%20am%20I%20asking%20her%20to%20do.jpg)
 
-[Storyboard frame](Storyboard%20Frames/04%20A%20sideways%20glance.jpg)
+**Camera** — SET-06 / A. **Cast** — Maya, Ben, Rosa.
 
-- MICHELE — “To-do. Actually finish book. To-do. Learn what productivity means.”
+Reveal the closet listening station. Maya turns the same silver MacBook screen toward herself. Rosa listens without the manuscript. Ben looks at the printed checkbox, then writes a version that can stand on its own. He keeps the same narrator and makes another short sample.
 
-### 05 · Even the voice knows · 00:27–00:31
+- **BEN** “Okay. What am I actually asking her to do?”
+- **MAYA** “Pick one thing she’s been putting off. Tell her that.”
 
-**SET-01 / B · Rosa’s entrance**
+**Sound** — Chair settle, then pencil. Leave room for Ben to think.
 
-Rosa enters carrying her stack of 24 recipes. She eyes Ben’s pages. Ben turns back to Auto and drags him into it.
+### 06 · Rosa’s task · 00:49–01:00
 
-**Sound** — Rosa comes in cleanly on the speaker’s last beat.
+![Rosa’s task](Storyboard%20Frames/06%20-%20Rosa%E2%80%99s%20task.jpg)
 
-[Storyboard frame](Storyboard%20Frames/05%20Even%20the%20voice%20knows.jpg)
+**Camera** — SET-06 / C. **Cast** — Rosa, Ben. Michele from speaker.
 
-- ROSA — “Even the voice knows.”
-- BEN — “Auto, tell them I'm ready.”
+Play the revised sample from the same speaker. Rosa answers immediately. Ben stops his pencil when he realizes her answer is about him.
 
-### 06 · Unavailable · 00:31–00:35
+- **MICHELE · SAMPLE B** “Think of one task you’ve been putting off. Say it out loud.”
+- **ROSA** “Finish chapter three.”
+- **BEN** “I meant your task.”
+- **ROSA** “I heard you.”
 
-**SET-01 / C · Auto and Ben**
+**Sound** — Use the same warm voice and delivery for both Ben samples. Hold Ben’s reaction.
 
-Auto returns to his stiff forward stare and keeps both white eye discs. Ben waits for an answer. Auto delivers it without moving his head.
+## S1E06-D · One passage at a time · 01:00–01:24
 
-**Sound** — Hold a beat of silence. Auto’s tiny reply barely breaks the room tone.
+Rosa approves one recipe sample. Ben begins writing chapter three.
 
-[Storyboard frame](Storyboard%20Frames/06%20Unavailable.jpg)
+### 07 · Rosa approves a sample · 01:00–01:15
 
-- AUTO — “Unavailable.”
+![Rosa approves a sample](Storyboard%20Frames/07%20-%20Rosa%20approves%20a%20sample.jpg)
 
-## C · Closet studio reveal · 00:35–01:00
+**Camera** — SET-06 / B. **Cast** — Lucas, Maya, Rosa. Michele from speaker.
 
-**SET-06 · Recording booth and page rail**
+Rosa tries one written sentence from her cookbook through the same sample workflow. She moves her pencil to a check beside the printed excerpt. Lucas explains how they will review the full book once there is one. Keep the MacBook screen facing away from camera.
 
-Treat the booth like a tiny radio theater. Lucas starts the rail, Maya stops it for review, and Rosa hears one clean recipe sample.
+- **MICHELE · ROSA’S SAMPLE** “Stir until the onions turn pale gold.”
+- **ROSA** “That one can stay.”
+- **LUCAS** “When the book is ready, review the audio chapter by chapter. You can fix one passage at a time.”
 
-### 07 · Closet studio reveal · 00:35–00:42
+**Sound** — Onions line is a brief fictional recipe excerpt. No cooking demonstration. One pencil tick.
 
-**SET-06 / A · Practical reveal**
+### 08 · Start with one line · 01:15–01:24
 
-Lucas pulls the main lever. The open booth lights up on a suspended microphone, a headphone stand, and a chapter-card rail. The narration booth stays empty.
+![Start with one line](Storyboard%20Frames/08%20-%20Start%20with%20one%20line.jpg)
 
-**Sound** — A lever clunk, warm practicals come up, then the quiet rattle of the rail.
+**Camera** — SET-01 / X. **Cast** — Ben’s writing hand. Ben and Maya off camera.
 
-[Storyboard frame](Storyboard%20Frames/07%20Closet%20studio%20reveal.jpg)
+Back upstairs, Ben writes the first full sentence beneath CHAPTER THREE. The powder-blue box and original headphones sit nearby. The text reads, ‘Start with the thing you keep moving to tomorrow.’
 
-- LUCAS — “System: clean manuscript in, sample first, listen, repair the passages, then produce the full audio.”
+- **BEN** “One line counts, right?”
+- **MAYA** “It does if you write the next one.”
 
-### 08 · Separate the notes · 00:42–00:50
+**Sound** — Keep the pencil scratch and let the family moment breathe.
 
-**SET-06 / X · Red notes and Approval Lever**
+## S1E06-E · The blue box comes back · 01:24–01:36
 
-Pages advance. A small pool of red light catches the margin notes as they are sorted from the clean narration pages. Maya stops the rail with the separate sage Approval Lever.
+Rosa repurposes the box and leaves Ben with a place to write.
 
-**Sound** — Mechanical feed under the first clause, stop the motor on Maya’s pull.
+### 09 · The blue box comes back · 01:24–01:34
 
-**Post** — Composite a tracked red highlight on the flagged notes.
+![The blue box comes back](Storyboard%20Frames/09%20-%20The%20blue%20box%20comes%20back.jpg)
 
-[Storyboard frame](Storyboard%20Frames/08%20Separate%20the%20notes.jpg)
+**Camera** — SET-01 / A. **Cast** — Rosa, Auto, Ben.
 
-- MAYA — “And the author cleans the notes before the narrator meets them. A voice cannot fix a book that is still arguing with itself.”
+Rosa turns the empty box upside down, places Ben’s page on top and slides his new miniature writing desk toward him. Auto wears the same black headphones and looks switched off except for a quick sideways glance. Ben starts to object, looks at Rosa and writes instead.
 
-### 09 · A little bit · 00:50–00:56
+- **ROSA** “There’s your blue box. Now put a chapter in it.”
 
-**SET-06 / C · Rosa listens**
+**Sound** — One hollow box thump. End on the silent look and the pencil.
 
-Rosa wears the studio headphones and listens to an approved recipe passage. Keep the booth empty and reveal her pride in a small smile.
+### 10 · CHAPTER ONE · 01:34–01:36
 
-**Sound** — Michele stays warm and precise. Let the recipe sample read as playback in Rosa’s headphones.
+![CHAPTER ONE](CHAPTER%20ONE%20-%20End%20Card.png)
 
-[Storyboard frame](Storyboard%20Frames/09%20A%20little%20bit.jpg)
+**Camera** — EDIT. **Cast** — End card.
 
-- MICHELE — “Add a little bit of salt.”
-- ROSA — “Good voice. She respects the little bit.”
+Cut on the pencil and hold the series card for two seconds.
 
-### 10 · Sample approved · 00:56–01:00
+**Sound** — Quiet tail. If the production already has an approved original cue, a brief sting can go here.
 
-**SET-06 / B · Auto’s reaction**
+## Visual and audio quality
 
-Auto lifts his head despite himself and looks from the listening station to Rosa. Both white eye discs clearly face her. The approval belongs to her recipe sample.
-
-**Sound** — A subtle neck-motor click, then the dry report.
-
-[Storyboard frame](Storyboard%20Frames/10%20Sample%20approved.jpg)
-
-- AUTO — “Sample approved. Ben not approved.”
-
-## D · Resolution · 01:00–01:20
-
-**SET-01 · Chalkboard and desk**
-
-Keep the passes clean and quick. Show Ben deleting notes, one page at a time, before he writes chapter three’s first real line.
-
-### 11 · In the performance · 01:00–01:08
-
-**SET-01 / C · Maya at the chalkboard**
-
-Ben starts removing notes on the laptop during Maya’s chalkboard line. He repeats the workflow back to her as the next action starts.
-
-**Sound** — Let the deletion taps carry under Maya and bridge the edit.
-
-**Post** — Add CLEAN MANUSCRIPT → SAMPLE → LISTEN → REPAIR → APPROVE in post.
-
-[Storyboard frame](Storyboard%20Frames/11%20In%20the%20performance.jpg)
-
-- MAYA — “An audiobook is your manuscript, performed. If it is in the text, it is in the performance.”
-- BEN — “So finish the book, clean the notes, sample, listen, approve.”
-
-### 12 · The distribution caveat · 01:08–01:17
-
-**SET-01 / B · Lucas at the caveat mark**
-
-Lucas speaks while Ben finishes deleting the margin notes. Ben’s clean two chapters make a short stack beside Rosa’s larger recipe stack. Keep the line intact.
-
-**Sound** — Keep the clause about platform acceptance clear, with enough breath before the last phrase.
-
-**Post** — On Ben’s laptop, show note deletions and the unchanged body text in post.
-
-[Storyboard frame](Storyboard%20Frames/12%20The%20distribution%20caveat.jpg)
-
-- LUCAS — “Exactly. We produce the audio files for your own distribution. Where AI narration is accepted is each platform's call, and nobody here promises Audible.”
-
-### 13 · Finish before launching · 01:17–01:20
-
-**SET-01 / X · First new line**
-
-Ben writes the first real line beneath the existing chapter-three heading. Rosa’s spoon points toward the line and she gives him one more instruction.
-
-**Sound** — Audible pencil scratch. Rosa lands her line offscreen.
-
-**Post** — Composite CHAPTER THREE and Step one. Finish before launching. on the page.
-
-[Storyboard frame](Storyboard%20Frames/13%20Finish%20before%20launching.jpg)
-
-- BEN — “Step one. Finish before launching.”
-- ROSA — “Write that bigger.”
-
-## E · End tag · 01:20–01:36
-
-**SET-01 → SET-05 · Apartment and hallway**
-
-The headphones pass to Auto. Rosa exits toward the kitchen humming. Ben glances toward Door Six, and the tag returns to the family before the card.
-
-### 14 · The book became quieter · 01:20–01:25
-
-**SET-01 / A · Home wide**
-
-Lucas left, Maya right, Ben writing center. Auto between them, fully awake in the same headphones. Rosa takes her recipe pages toward the kitchen and hums. Ben glances through the hallway.
-
-**Sound** — Quiet home room tone and Rosa's hummed exit.
-
-[Storyboard frame](Storyboard%20Frames/14%20The%20book%20became%20quieter.jpg)
-
-- BEN — “So the audiobook is not behind door six?”
-
-### 15 · We do not discuss door six · 01:25–01:28
-
-**SET-05 / C · Hallway reverse**
-
-Porter stays seated at his open ledger, with the shadowed sixth door visibly locked beyond him. He answers Ben without looking up.
-
-**Sound** — Porter gives the warning one more time, exactly as before.
-
-[Storyboard frame](Storyboard%20Frames/15%20We%20do%20not%20discuss%20door%20six.jpg)
-
-- PORTER — “We do not discuss door six.”
-
-### 16 · Author detected quietly · 01:28–01:34
-
-**SET-01 / C → A · Family reaction and hold**
-
-Back on Auto in the headphones, both eyes white. Ben keeps writing in his soft blue hoodie and backward navy cap. Michele sums up over the speaker, Auto softly confirms, and we hold the family before cutting to black.
-
-**Sound** — Intimate speaker read. Leave a small hold after “Quietly.”
-
-[Storyboard frame](Storyboard%20Frames/16%20Author%20detected%20quietly.jpg)
-
-- MICHELE — “Benjamin cleaned his notes. The book became quieter, and better.”
-- AUTO — “Author detected. Quietly.”
-
-### 17 · CHAPTER ONE · 01:34–01:36
-
-**EDIT · End card**
-
-Series title with the requested series tagline.
-
-**Sound** — Short final music sting.
-
-[End card](CHAPTER%20ONE%20-%20End%20Card.png)
-
-## Release
-
-The search question belongs in release copy. Keep the invitation in the caption.
-
-**Thumbnail** — SHE READ THE NOTES
-
-**Description** — Ben wanted an audiobook launch. Michele read his editing notes instead. How an audiobook is actually made: clean manuscript, sample, listen, repair, approve.
-
-**Pinned comment** — What is the worst note you ever left in your own manuscript?
-
-**Caption** — Try a narration sample with HumanizeAudio.
+Check the approved likenesses against the [scene quality rules](../../Scene-Quality.md). Keep the blue box recognizable through the empty-box reveal and the final writing-desk gag. Inspect the visible hands, speaker placement, cast marks, and manuscript props. The pronunciation and delivery are steady across both Ben takes. The wording is what changes.

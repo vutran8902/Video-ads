@@ -24,7 +24,7 @@ Match Ben’s clean, natural complexion, blue hoodie and backward cap. He layers
 
 ## Continuity in
 
-Ben has cleared the margin notes and started chapter three. Rosa has 24 recipes and has approved one narration sample. Auto still pretends to be switched off.
+Ben has adapted a passage for audio and started chapter three. Rosa has 24 recipes and has approved one narration sample. Auto still pretends to be switched off.
 
 ## Continuity out
 

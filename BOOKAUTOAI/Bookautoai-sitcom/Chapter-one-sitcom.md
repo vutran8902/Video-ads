@@ -2,6 +2,10 @@
 
 Read this entire document before creating any scene, dialogue, image, or episode. This is the show. Do not invent a different one.
 
+Use the [script-writing rules](../Script%20Story/Script-Writing.md) for comedy beats, callbacks, contemporary references, and the dialogue pass.
+
+Read every [product brief](../Brands) before writing a script. Check product actions, dialogue, and release copy against the briefs.
+
 **Tagline:** The technology works. The humans are the problem.
 
 ## 1. What the show is
@@ -54,7 +58,7 @@ Sage uniform jacket, cream cap, clipboard ledger, five keys labeled KDP, KOBO, D
 
 ### Michele, HumanizeAudio voice, the observer
 
-Voice only, through smart speaker and studio monitors, teal waveform screen changes with emotion. No cartoon body. Mission: narrate great literature. Weakness: secretly finds family disasters more entertaining. Reads exactly what is written, including margin notes and stage directions. Documentary deadpan: "Against all available evidence, Benjamin proceeded." Produces audiobooks for author's own distribution, does NOT distribute into Audible/ACX. Sample first, review and repair, then full production.
+Voice only in episodes, through the smart speaker and studio monitors. Mission: narrate great literature. Weakness: secretly finds family disasters more entertaining. Read intentional audiobook prose with warm, polished pacing. Use documentary deadpan for separate story narration. In product scenes, preserve normal handling of quotation marks and parentheses. Let comedy come from the family's choices about what to sample or how to adapt it for listeners. HumanizeAudio lets authors sample before full production, then review chapters, repair passages, and download finished files for their own distribution. [HumanizeAudio product brief](../Brands/HumanizeAudio.md)
 
 ### The factory, eighth character
 
@@ -114,7 +118,7 @@ Pilot season 10, produce and test pilot before rest:
 3. Grandma Goes Viral, recipe book.
 4. The Foreword, Ben praises himself.
 5. My Book Has 900 Pages, thickness pricing.
-6. The Audiobook Disaster, Michele reads editing notes.
+6. The Audiobook Disaster, Rosa puts Ben’s print-only instructions through a listening test.
 7. The Pen Name, too many identities.
 8. The Expert, productivity procrastination.
 9. The One-Star Review, Maya spirals after a poor review.

@@ -4,15 +4,15 @@ Michele is the voice in *One More Chapter*. She personifies HumanizeAudio as the
 
 ## How she works in a scene
 
-1. Ben hands over a draft. Michele starts reading exactly what’s written, including any margin notes Ben left in the text.
-2. Let the first margin note come through in the same warm, polished delivery as the manuscript. Hold on Ben or Maya long enough for them to realize what everyone just heard. Use the fridge for a single surprise reveal.
-3. Maya learns to review the text before it goes to Michele. When the clean draft is ready, leave a beat for the title drop.
+1. The author chooses a short passage for a narration sample. Michele reads the intended prose naturally and respects the punctuation.
+2. Give the listener a reason to react to what the author wrote. In E06, Ben's deliberately written directions point to a printed checklist. Rosa hears the sample clearly and asks where the page is.
+3. Let the author revise the passage and listen again. Use the same voice across takes when the scene compares writing. Give the title drop a beat when the scene calls for it.
 
 > “Chapter One.”
 
 ## Voice and performance
 
-Read with the warmth and steady pace of an audiobook narrator. Give the margin notes the same care as the story. The joke lands because Michele treats every line as part of the book. Offscreen, place the sound at the device and keep the words clear.
+Read the approved sample prose with the warmth and steady pace of an audiobook narrator. Treat quotation marks and parentheses as punctuation. Keep production directions in the shot notes. For sitcom commentary outside a sample, use the same warmth with a dry read. Place offscreen sound at the device. Follow the [HumanizeAudio brief](../../Brands/HumanizeAudio.md) for product scenes.
 
 ## Visual continuity
 
