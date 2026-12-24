@@ -99,11 +99,11 @@ Five comedy types, minimum two per script: physical Auto and factory, situationa
 
 Stop making episodes, start building universe. Previous disasters have consequences, regulars rewarded, episodes stand alone.
 
-**Season One: Ben's First Book.** Ben promises family he will become published author, tries shortcuts, changes subject, distracted by covers, pricing, discovers real work, genuinely trying underneath. Rosa cookbook parallel arc, she finishes while Ben chooses title. Finale Ben holds finished book, Rosa asks sign her copy, nobody mocks him, Auto prints employee-of-month certificate with Ben name, Michele reads dedication "To everyone who doubted me, especially the robot." Alarm, cut black.
+**Season One: Ben's First Book.** Ben promises family he will become published author, tries shortcuts, changes subject, distracted by covers, pricing, discovers real work, genuinely trying underneath. Rosa cookbook parallel arc, she finishes while Ben chooses title. In The One-Star Review, Ben holds his paperback proof, Rosa asks him to sign her copy, Auto prints Ben's employee-of-the-month certificate, and Michele reads his dedication before the alarm. The last episode, 100 Titles, No Book, ends with a working title for Ben and an approved cookbook title for Rosa.
 
 Conflict rotation targets: Ben disasters 40 percent, Lucas overengineering 20, Maya perfectionism 15, Rosa adventures 10, Auto episodes 10, Porter and Michele 5. Lucas and Maya still co-lead every episode.
 
-Evolving recurring jokes: Auto alarm episode 1, before Ben finishes sentence episode 3, protective helmet episode 5, pretends switched off episode 7, locks factory door episode 9, stunned silence at good idea episode 10. Lucas system overbuild, Rosa terminology, Michele documentary narration, Porter door requirements, Maya chalkboard, Lucas caveat mark.
+Evolving recurring jokes: Auto alarm episode 1, before Ben finishes sentence episode 3, protective helmet episode 5, pretends switched off episode 6, locks factory door episode 8, stunned silence at good idea episode 10. Lucas system overbuild, Rosa terminology, Michele documentary narration, Porter door requirements, Maya chalkboard, Lucas caveat mark.
 
 Continuity ledger every episode: Ben book state, Rosa recipe state, Auto alarm stage, machines revealed, books added to wall, relationships changed, jokes used, question answered. Never reset consequences without story reason.
 
@@ -114,11 +114,11 @@ Pilot season 10, produce and test pilot before rest:
 3. Grandma Goes Viral, recipe book.
 4. The Foreword, Ben praises himself.
 5. My Book Has 900 Pages, thickness pricing.
-6. The Five Doors, publish everywhere.
-7. Audiobook Disaster, Michele reads editing notes.
-8. The Pen Name, too many identities.
-9. The Expert, productivity procrastination.
-10. The One-Star Review, Maya spirals, emotional finale beat.
+6. The Audiobook Disaster, Michele reads editing notes.
+7. The Pen Name, too many identities.
+8. The Expert, productivity procrastination.
+9. The One-Star Review, Maya spirals after a poor review.
+10. 100 Titles, No Book, Ben settles on a working title and drafts chapter four.
 
 Later seasons mapped from 109 OpenSEO questions: Write It, Publish It Wide, Hear It, Sell It Rights and Money. Three content lines: episodes full stories, memes reaction clips and one-liners, extras character interviews and factory incidents. Three edits per pilot episode: full episode at script length, comedy highlight 15-30s, relatable problem 30-45s. Measure 3-second retention, percent watched, rewatches, shares per 1000, character-name comments, returning viewers, site visits and trials.
 
