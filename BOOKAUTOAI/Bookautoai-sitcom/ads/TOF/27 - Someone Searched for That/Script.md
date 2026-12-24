@@ -1,49 +1,85 @@
-# 27 · Someone Searched for That?
+# CHAPTER ONE · Ad 27 · Someone Searched for That?
 
-**Audience** — Hobbyists wondering whether anyone would buy a guide about a very specific problem.
+[Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/PfG) · [Shot list and frames](Storyboard.md)
 
-**Angle** — A narrow topic can give a nonfiction book a clear reader and purpose.
+**Audience** — Hobbyists and hands-on experts who wonder whether their topic is too specific for a book.
 
-**Cast and set** — Porter, Rosa, Auto, and Michele on voice-over. SET-07, the storefront window.
+**Angle** — A specific problem helps you define a reader and give them a useful first step. Rosa turns an oddly precise balcony question into a guide those readers can use.
 
-**Runtime** — 39 seconds, 16:9.
+**Runtime** — 45 seconds, 16:9.
 
 ## Script
 
-### 0:00–0:05 · The long search
+### 01 · 0:00–0:06 · The long search
 
-Auto slides a long handwritten request from the counter tray to Porter. Porter reads it word for word.
+Auto slides a long request slip into the counter tray and rests his open hand beside it. Porter reads the slip aloud. Rosa asks for the detail the request leaves out.
 
 **PORTER** “Balcony gardening. No morning sun.”
 
 **ROSA** “Which direction?”
 
-**Opening overlay** — Your niche could be somebody’s exact problem
+**Edit** — Show the fictional request from the first second · What can I grow on a balcony with no morning sun?
 
-### 0:05–0:12 · Give the reader a name
+### 02 · 0:06–0:12 · Now we know the reader
 
-Porter reveals **WEST-FACING** on a second slip. Rosa opens BookAutoAI on the counter laptop.
+Porter holds up the WEST-FACING slip. Rosa opens the silver MacBook. Auto looks from the slip to Rosa.
+
+**PORTER** “West-facing.”
 
 **ROSA** “Put that in BookAutoAI. Now we know who we’re writing for.”
 
-### 0:12–0:28 · Plan the book for that reader
+**Edit** — Hold on the slip. Cut from the MacBook to the BookAutoAI idea field.
 
-Show a plan preview for *Gardening on a West-Facing Balcony*. The first chapter helps readers observe when sun hits the space. A later edited page shows how to choose a container location after observing it. Show the reviewed ebook cover at the shop counter.
+### 03 · 0:12–0:17 · Describe the exact reader
 
-**MICHELE, voice-over** “Give BookAutoAI a specific reader and problem. It helps you outline and draft a practical guide, then prepare an ebook you can list for people with that same problem.”
+Type the book idea into the active BookAutoAI prompt, then submit it for a free plan.
 
-### 0:28–0:34 · A follow-up
+**MICHELE, voice-over** “Start with who it’s for and the problem they want to solve.”
 
-Auto slides out a second long slip. Porter reads it. Rosa reaches for a pencil before he finishes.
+**Edit** — Prompt · A container gardening guide for renters whose west-facing balconies get afternoon sun and no morning sun.
+
+### 04 · 0:17–0:22 · Make the first chapter useful
+
+Show the chapter plan for Gardening on a West-Facing Balcony. Highlight chapter one, Watch where the sun falls.
+
+**MICHELE, voice-over** “Give that reader a first step. Find out when the sun actually hits.”
+
+**Edit** — Hold on the first chapter and its task.
+
+### 05 · 0:22–0:28 · Add Rosa’s practical tip
+
+Open chapter two in the same project. Show Rosa’s light-mapping tip being added to the draft.
+
+**MICHELE, voice-over** “Rosa adds a practical tip so the reader knows where to put the first pot.”
+
+**Edit** — Highlight in the editor · Check where the light falls in mid-afternoon and again before sunset. Mark the bright and shaded spots before you place a pot.
+
+### 06 · 0:28–0:34 · Review the ebook
+
+Show the finished front cover, the reviewed passage, and the BookAutoAI EPUB Converter. Hold on the title and file format.
+
+**MICHELE, voice-over** “Review the guide, then prepare an ebook you can list for sale.”
+
+**Edit** — Overlay · Publishing tools included with paid plans.
+
+### 07 · 0:34–0:40 · The follow-up
+
+Back at the counter, Auto slides a second long slip into the tray and lowers his arm. Porter reads it with the same seriousness. Rosa turns to him.
 
 **PORTER** “Same balcony. Extremely judgmental cat.”
 
-### 0:34–0:39 · End card
+**ROSA** “The cat gets a vote?”
+
+**Edit** — Show the follow-up as Porter reads it. Hold on Auto’s reaction.
+
+### 08 · 0:40–0:45 · Start your free book plan
+
+Hold the BookAutoAI end card for five seconds.
 
 **MICHELE, voice-over** “Start your free book plan at BookAutoAI.com.”
 
-**On screen** — **BookAutoAI** / **Start Your Free Book Plan** / No card required
+**Edit** — BookAutoAI · Start Your Free Book Plan · BookAutoAI.com · No card required.
 
 ## Production notes
 
-Use the approved [cast sheets and voices](../../README.md#cast-and-starter-premises) and [Scene Quality](../../../Scene-Quality.md). Play the requests as a fictional storefront gag. Use a real plan preview and keep the reader promise readable. Build the rhythm around the practical slip of paper, a quiet music bed, and Porter’s pause before “cat.” [Free book plan](https://bookautoai.com/)
+Use the approved cast and the [Scene Quality rules](../../../Scene-Quality.md). All requests in the ad are fictional. The MacBook opens to BookAutoAI, and the same project appears in the outline, manuscript, and ebook preview. The author reviews the ebook before export and decides where to list it. The free CTA opens the book plan. [BookAutoAI](https://bookautoai.com/)

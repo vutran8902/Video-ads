@@ -23,7 +23,7 @@ These ads introduce a publishing opportunity or a problem the viewer already rec
 - 22 · The Box That Never Arrived · [Script](TOF/22%20-%20The%20Box%20That%20Never%20Arrived/Script.md) · [Storyboard](TOF/22%20-%20The%20Box%20That%20Never%20Arrived/Storyboard.md) · [Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/PaD)
 - 23 · My Calendar Has a Hole in It · [Script](TOF/23%20-%20My%20Calendar%20Has%20a%20Hole%20in%20It/Script.md) · [Storyboard](TOF/23%20-%20My%20Calendar%20Has%20a%20Hole%20in%20It/Storyboard.md) · [Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/PaE)
 - 24 · I’m Retiring. The Answer Isn’t. · [Script](TOF/24%20-%20Im%20Retiring%20The%20Answer%20Isnt/Script.md)
-- 27 · Someone Searched for That? · [Script](TOF/27%20-%20Someone%20Searched%20for%20That/Script.md)
+- 27 · Someone Searched for That? · [Script](TOF/27%20-%20Someone%20Searched%20for%20That/Script.md) · [Storyboard](TOF/27%20-%20Someone%20Searched%20for%20That/Storyboard.md) · [Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/PfG)
 - 28 · The Email That Should’ve Been a Book · [Script](TOF/28%20-%20The%20Email%20That%20Shouldve%20Been%20a%20Book/Script.md)
 - 29 · Add It to the Basket · [Script](TOF/29%20-%20Add%20It%20to%20the%20Basket/Script.md)
 
