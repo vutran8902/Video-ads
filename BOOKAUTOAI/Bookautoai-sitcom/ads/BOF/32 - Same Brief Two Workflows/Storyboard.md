@@ -1,10 +1,12 @@
 # CHAPTER ONE · Ad 32 · Same Brief. Two Workflows.
 
-[Editable Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/PaL) · [Approved script](Script.md)
+[Editable Paper storyboard](https://app.paper.design/file/01MAHCSF8EX6E29WRF3MTB4M3K/PaL) · [Script](Script.md)
 
-**Runtime** — 23 seconds, 16:9.
+**Runtime** — 40 seconds, 16:9.
 
 **Set** — [SET-08 · Lucas’s glass office](../../../Season%201/Scenes/SET-08%20-%20Lucas%20Glass%20Office/A%20-%20Wide%20Master.png).
+
+**What has to read** — Ben gets recipe drafts and pictures in chat, then assembles them into a book. Maya works in a complete cookbook project with editable recipes, photos, page layouts, a cover and export files.
 
 ## Cast and voices
 
@@ -17,88 +19,61 @@
 
 ## Shot list
 
-### 01 · 0:00–0:04 · Two proofs, one brief
+### 01 · 0:00–0:05 · Same brief, different work
 
-[1920 × 1080 frame](Storyboard%20Frames/01%20-%20Two%20proofs%20one%20brief.jpg)
+![Loose recipe pages and food photos beside one full-color bound cookbook, with the shared brief between them](Storyboard%20Frames/01%20-%20Parts%20and%20the%20full%20cookbook.jpg)
 
-**Camera** — X · Desk insert. **Frame source** — Story frame.
+**Camera A / X** — Open low across the walnut desk. On the left, keep Ben’s loose text pages and loose food photos clearly separated. Place the shared brief in the middle. On the right, Auto rests his hand on Maya’s open bound proof. Leave space for the names above each side. Use the finished proof from the demo in the shoot.
 
-Auto sets both printed proofs flat, open to the same recipe. Match angle and scale across both books.
+**LUCAS** “ChatGPT for the pieces. BookAutoAI for the whole cookbook.”
 
-**LUCAS** “Same cookbook brief. ChatGPT and BookAutoAI.”
+**Edit** — **ChatGPT + manual assembly** on the left and **BookAutoAI** on the right from the first frame. The parts and book should read before the line ends.
 
-**Edit** — Label them ChatGPT + layout app on the left and BookAutoAI on the right from frame one. Name the actual layout app in the edit.
+### 02 · 0:05–0:15 · Build the pieces in chat
 
-### 02 · 0:04–0:08 · Show the draft handoff
+![Three-step capture plan showing recipe chapters, food photos and book assembly](Storyboard%20Frames/02%20-%20ChatGPT%20manual%20assembly.jpg)
 
-[1920 × 1080 frame](Storyboard%20Frames/02%20-%20Capture%20the%20draft%20handoff.jpg)
+**Camera X · Screen recording** — Cut through Ben’s actual prompts for recipe sections and photos, the saved assets, then the move into his layout app. Show the dip photo being placed beside its recipe text, then show the actual cover and page assembly. Name the layout app used. The illustration above is an editorial capture plan.
 
-**Camera** — X · Workflow recording. **Frame source** — Capture to record.
+**BEN** “I prompt for the recipe chapters and food photos. Then I take those pieces into my layout app and assemble the book.”
 
-Record the same recipe moving from the ChatGPT draft into the layout app actually used for the comparison.
+**Edit** — **Draft chapters → Generate food photos → Assemble pages and cover**. Hold the same recipe heading across the move into layout.
 
-**BEN** “I move my draft into my layout app.”
+### 03 · 0:15–0:27 · Build the cookbook in BookAutoAI
 
-**Edit** — Keep the label and recipe heading visible. Replace this shot plan with the real handoff recording.
+![Cookbook Studio references showing outline approval, an illustrated recipe spread and export](Storyboard%20Frames/03%20-%20Cookbook%20Studio%20project%20to%20proof.jpg)
 
-### 03 · 0:08–0:13 · Edit and preview in BookAutoAI
+**Camera X · Screen recording** — Show the approved outline, the resulting full recipe list and the exact same dip recipe in a designed spread. Hold on Maya’s ingredient correction and image check. Show the matching cover, then open the full exported PDF and turn pages in more than one chapter. The panel uses saved Cookbook Studio references. Record the new run with one matching book title throughout.
 
-[1920 × 1080 frame](Storyboard%20Frames/03%20-%20Recipe%20edit%20and%20layout%20preview.jpg)
+**MAYA** “BookAutoAI builds the cookbook with recipes, food photos and formatted pages. I review it, add the cover, and export the book.”
 
-**Camera** — X · Workflow recording. **Frame source** — Studio reference.
+**Edit** — **Full cookbook project** / **Recipes · Photos · Layout · Cover · Export**. Give the exported book a readable hold so the audience sees an output beyond the editor.
 
-Record the equivalent recipe edit in Cookbook Studio, then show the layout preview with the updated text.
+### 04 · 0:27–0:35 · How they spend the afternoon
 
-**MAYA** “I edit and lay out mine in BookAutoAI.”
+![Auto offers Ben a binder clip for his loose assets while Maya checks the open proof](Storyboard%20Frames/04%20-%20Review%20the%20proof.jpg)
 
-**Edit** — The displayed Studio still is a framing reference. Use the real paired-run capture in the cut.
+**Camera A · Office four-shot** — Return to the same desk and left–right order. Maya checks a recipe in the bound proof. Ben sorts the loose photos. Auto extends the binder clip toward Ben without a line. Hold Ben’s reaction.
 
-### 04 · 0:13–0:18 · Same recipe, different test
+**MAYA** “I’m spending my afternoon checking recipes.”
 
-[1920 × 1080 frame](Storyboard%20Frames/04%20-%20Same%20recipe%20different%20test.jpg)
+**BEN** “I’m still looking for the right picture.”
 
-**Camera** — A · Office desk four-shot. **Frame source** — Story frame.
+**Timing variant** — If the matched run proves it, Maya says **“This cookbook went from brief to reviewed files in one afternoon.”** Use the actual start and export times and recipe count in the shot. Keep Ben’s reply and the binder-clip beat.
 
-Return to the two matched proofs. Ben and Maya check the same ingredient line. Auto slides a tasting spoon into the gap between the books.
+### 05 · 0:35–0:40 · See the book workflow
 
-**BEN** “Now you’re comparing the cook.”
+![BookAutoAI end card, See the Book Workflow](Storyboard%20Frames/05%20-%20See%20the%20Book%20Workflow.jpg)
 
-**Edit** — Hold for the spoon and Ben’s look. Keep the same left–right proof order as the opening.
+**Camera EDIT · End card** — Hold the original BookAutoAI card for five seconds.
 
-### 05 · 0:18–0:23 · See the book workflow
+**MAYA, voice-over** “Tap to see the BookAutoAI cookbook workflow.”
 
-[1920 × 1080 frame](Storyboard%20Frames/05%20-%20See%20the%20Book%20Workflow.jpg)
+**Destination** — [See the BookAutoAI cookbook workflow](https://bookautoai.com/ai-cookbook-generator#illustrated-workflow)
 
-**Camera** — EDIT · End card. **Frame source** — End card.
+## Capture and continuity
 
-Hold the BookAutoAI name and See the Book Workflow for five seconds.
-
-**MAYA (voice-over)** “Tap to see the BookAutoAI workflow.”
-
-**Edit** — Send viewers to the BookAutoAI cookbook workflow demonstrated.
-
-## Production and continuity
-
-- Record both runs using the same recipes, page specs, image brief, review criteria, and one operator who knows both workflows. List any starting assets or templates and capture three reviewed spreads and one print proof per run.
-- Panel 02 is a cue for a recording still needed. Show the actual move from the ChatGPT draft into the layout app chosen for the run. Use the real app name in the layout label.
-- Panel 03 shows a [saved Cookbook Studio framing reference](../../../../Screenrecord/Cookbook/07%20-%20Recipe%20spread%20with%20generated%20dish%20photos.png). Replace it with the equivalent edit and layout preview from the paired run. Use the actual proofs from those runs in panels 01 and 04.
-- Match the checked ingredient line and proof order between the opener and the spoon beat. Ground any comparison copy in the recorded sessions. Use the [illustrated BookAutoAI cookbook workflow](https://bookautoai.com/ai-cookbook-generator#illustrated-workflow) for the destination.
-
-[CHAPTER ONE scene quality](../../../Scene-Quality.md) · [Cookbook source references](../../../../Screenrecord/README.md#cookbook)
-
-<details>
-<summary>ImageGen prompts for the staging frames</summary>
-
-**01 · Two proofs, one brief**
-
-```text
-Create a single landscape 16:9 visual storyboard keyframe for the original CHAPTER ONE live-action sitcom commercial. A believable physical early-1990s American multi-camera production still, real people and set, practical warm tungsten lighting, friendly natural performance, soft shadows, modern props where needed. Match physical position, set and approved recurring cast from references; do not use the reference sheets as layouts. Camera X in Lucas’s glass office, low oblique tabletop close-up with both open printed cookbook proofs side by side and equal in image size. Auto’s two charcoal ribbed forearms and realistic separate five-finger robot gloves guide the two books to rest flat. Keep a clear strip at the top for separate editorial workflow labels to be added later. Both books are open to the same recipe, indicated by matching orange dip photos in small recipe-image blocks. Use the last reference solely for the printed proportions: white pages, cookbook recipe text columns with soft unreadable text and a color food photo. The differences in actual output will be composited later, so the paper appearance should remain neutral and evenly lit. Walnut desk and green industrial office glass, no faces, no laptop, no spoon yet, no cover titles, no readable words, no graphic overlay.
-```
-
-**04 · Same recipe, different test**
-
-```text
-Create a single landscape 16:9 visual storyboard keyframe for the original CHAPTER ONE live-action sitcom commercial. A believable physical early-1990s American multi-camera production still, real people and set, practical warm tungsten lighting, friendly natural performance, soft shadows, modern props where needed. Match physical position, set and approved recurring cast from references; do not use the reference sheets as layouts. Camera A desk-height office medium-wide. Keep the exact Ben backward cap and light-blue hoodie, Maya mustard collared blouse and round glasses, office glass and desk, and Auto’s practical mustard-scarf charcoal suit from the first reference. Lucas from the second character reference stands slightly back at left in the established navy BookAutoAI shirt and dark topknot. Auto stands in the middle behind the walnut desk and extends one visually clear long-handled small tasting spoon with a natural grip toward the gap between two open printed cookbook proofs. Ben on screen left looks sidelong at Auto, surprised. Maya at right is still checking the ingredient line against one white recipe-brief sheet. Both books are open to the same orange dip from the last reference. See both books, one spoon, believable arm connections and two distinct foreground faces. Keep Lucas smaller and understated. No direct-to-camera looks, no added graphics, no legible invented printed text.
-```
-
-</details>
+- Compare two runs with the same 12 recipes in three chapters, source material, one image per recipe, trim, cover and review standard. Start with the same inputs and end at a complete reviewed digital proof. Record both elapsed time and active work. Show a specific time only when the comparable proof and run log support it.
+- Keep the same recipe example, food image subject and title across the two workflows. For the BookAutoAI run, capture the full cookbook, author’s correction, matching cover and the opened PDF. The example screens above are framing references for this recording.
+- Match Lucas’s clean-shaven face, dark topknot and navy BookAutoAI.com T-shirt. Use Ben’s approved face, blue hoodie and backward cap, Maya’s round glasses and mustard camp shirt, and Auto’s rounded-square charcoal head, paired white eye discs, mustard scarf and six chest studs. Frame all four faces against the approved references in the live-action shots. [Scene Quality](../../../Scene-Quality.md)
+- Use the real chat, image generation and layout tools in the photographed run. Use the matching paid-plan Studio project for the complete cookbook workflow. [ChatGPT Images](https://help.openai.com/en/articles/11084440-images-in-chatgpt) · [Cookbook Studio screen references](../../../../Screenrecord/README.md#cookbook) · [BookAutoAI cookbook capabilities](https://bookautoai.com/affiliates)
