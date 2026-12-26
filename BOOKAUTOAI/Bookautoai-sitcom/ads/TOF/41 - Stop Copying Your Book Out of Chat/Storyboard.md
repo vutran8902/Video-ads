@@ -14,9 +14,9 @@
 
 **Camera A** — Start with Ben already catching the paper stack. The three piles read **CHAPTERS**, **IMAGES**, and **COVER**. Auto brings a fourth tray toward the empty chair beside Ben.
 
-**MICHELE, voice-over across 01–02** “Still copying your book out of chat?”
+**MICHELE, voice-over across 01–02** “You’ve got the chapters. Still assembling the book?”
 
-**Opening overlay** — **One project for the whole book**. Place it above the workbench labels.
+**Opening overlay** — **Still copying your book out of chat?** Place it clear of the workbench labels.
 
 ### 02 · 0:02–0:04 · Formatting takes Ben’s seat
 
@@ -30,7 +30,7 @@
 
 **Camera A** — Maya swivels the silver MacBook toward Ben. Lucas opens the demo project as Ben holds his stack together. Frame the rear lid here and cut to the actual screen on Lucas’s line.
 
-**LUCAS** “Build your whole nonfiction book in one BookAutoAI project.”
+**LUCAS** “Let’s open the whole book in BookAutoAI.”
 
 ### 04 · 0:08–0:11 · Open the editable chapter
 
@@ -38,7 +38,7 @@
 
 **Camera X · Screen insert** — Hold the project title and chapter list, then open **Chapter 7 · Five Lunches from One Prep Session**. Let the cursor land in the manuscript so the editability reads. Establish that this is one chapter inside the full book.
 
-**MICHELE, voice-over across 04–06** “Draft and edit your chapters, make the cover, and review the formatted pages.”
+**MICHELE, voice-over across 04–06** “Edit the chapters, make the cover, and review the formatted book in one project.”
 
 ### 05 · 0:11–0:14.5 · Match the formatted interior
 
@@ -64,20 +64,20 @@
 
 ![Ben holds the finished paperback in one hand as Auto puts the formatting tray back on the empty chair](Storyboard%20Frames/08%20-%20One%20hand.png)
 
-**Camera B** — Show Ben holding the paperback with one hand. Keep Maya’s reaction and the chair in frame. While Ben looks at the book, Auto puts the tray back on the seat. Hold just long enough to register the quiet callback.
+**Camera B** — Ben takes the paperback one-handed and finally lets go of the stack. Auto clears his chair, sees Ben is still standing, and puts the tray back. Hold long enough to register the callback.
 
-**BEN** “Look. I can hold it in one hand.”
+**BEN** “One hand. I can have coffee again.”
 
 ### 09 · 0:23–0:27 · Build Your Free Book Plan
 
-![BookAutoAI end card with Build Your Free Book Plan and No card required](Storyboard%20Frames/09%20-%20Build%20Your%20Free%20Book%20Plan.png)
+![BookAutoAI end card offering a free reader promise and ten-chapter outline with no card required](Storyboard%20Frames/09%20-%20Build%20Your%20Free%20Book%20Plan.png)
 
-**End card** — Hold **BookAutoAI**, **Build Your Free Book Plan**, and **No card required** for four seconds.
+**End card** — Hold **BookAutoAI**, **Build Your Free Book Plan**, **Reader promise and 10-chapter outline**, and **No card required** for four seconds.
 
-**Destination** — [BookAutoAI free book plan](https://bookautoai.com/#baiDemo)
+**Destination** — [BookAutoAI free book planner](https://bookautoai.com/#baiDemo)
 
 ## Production checks
 
-- The ten chapter names come from the live plan in Ad 33. The Chapter 7 body text, cover, and page numbers in this storyboard are demo artwork. Match the same real chapter and cover through the editor, formatted preview, and paperback when recording the final ad. [Ad 33 storyboard](../33%20-%20See%20Your%20Book%20Before%20You%20Write%20It/Storyboard.md) · [Ad 40 chapter continuity](../40%20-%20Write%20Your%20First%20Chapter%20Free/Storyboard.md)
+- The ten chapter names come from the live plan in Ad 33. The Chapter 7 body text, cover, and page numbers in this storyboard are demo artwork. Match the same real chapter and cover through the editor, formatted preview, and paperback when recording the final ad. [Ad 33 storyboard](https://github.com/vutran8902/Video-ads/blob/bbd3f52c73d8d9de4e2e71666d70e319bde43e0d/BOOKAUTOAI/Bookautoai-sitcom/ads/TOF/33%20-%20See%20Your%20Book%20Before%20You%20Write%20It/Storyboard.md) · [Ad 40 chapter continuity](../40%20-%20Write%20Your%20First%20Chapter%20Free/Storyboard.md)
 - Frames 04–06 are storyboard mockups. Record the full book from an eligible paid-plan demo, then keep the paid publishing note through the product insert. The free CTA leads to the book planner. [Manuscript editor reference](../../../../The%20Assembly/References/Product%20Wireframes/10-manuscript-editor.png) · [Interior preview reference](../../../../Screenrecord/Illustrative%20Nonfiction/09%20-%20Preview%20and%20export%20the%20PDF.png) · [Cover Studio reference](../../../../Screenrecord/Nonfiction/15%20-%20Cover%20Studio%20-%20Generate%20a%20Cover.png) · [BookAutoAI workflow and offer](https://bookautoai.com/ai-book-generator)
 - Keep the tray, chair, MacBook, and three labels consistent. The opening cover is a loose print in the **COVER** pile. The last two practical shots show the single bound demo book. Keep the laptop’s rear lid visible in the dialogue coverage and use the dedicated screen inserts for readable UI.

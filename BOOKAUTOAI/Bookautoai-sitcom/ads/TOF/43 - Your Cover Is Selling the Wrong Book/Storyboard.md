@@ -8,15 +8,17 @@
 
 ## Timed frames
 
-### 01 · 0:00–0:02.5 · Ben brings the barn
+### 01 · 0:00–0:02 · Ben brings the barn
 
 ![Ben presents a glossy cover with a red barn to Rosa at Maya’s desk](Storyboard%20Frames/01%20-%20Ben%20brings%20the%20barn.png)
 
 **Camera A** — Ben sets the loose glossy cover over Rosa’s manuscript. Maya looks from the print to Rosa. Auto quietly studies the barn. Let the sheet make one soft slap as it lands.
 
-**Opening overlay** — **What does your cover promise?** Place it clear of the print and Rosa’s face.
+**BEN** “I made it look expensive.”
 
-### 02 · 0:02.5–0:05 · Does the farm come with it?
+**Opening overlay** — **Does your cover attract the right reader?** Place it clear of the print and Rosa’s face.
+
+### 02 · 0:02–0:05 · Does the farm come with it?
 
 ![The front-cover print pairs the title Gardening on a West-Facing Balcony with a large red farm barn](Storyboard%20Frames/02%20-%20Does%20the%20farm%20come%20with%20it.png)
 
@@ -30,7 +32,7 @@
 
 **Camera X · Product insert** — Open Cover Studio from Rosa’s saved project. Hold on the title, apartment renter audience, and growing conditions. Show the art direction for an urban balcony with a few containers.
 
-**MICHELE, voice-over** “Start your BookAutoAI cover from the manuscript and the reader it’s for.”
+**MICHELE, voice-over** “Start your cover in BookAutoAI with the manuscript and the reader it’s for.”
 
 ### 04 · 0:10–0:14 · Compare two cover concepts
 
@@ -46,7 +48,7 @@
 
 **Camera X · Product insert** — Select the balcony concept. Keep both covers in the shot at equal size and leave the selected title readable through the end of Rosa’s line.
 
-**ROSA, over the insert** “That one. Three pots, one balcony.”
+**ROSA, over the insert** “Three pots. That’s my reader’s balcony.”
 
 ### 06 · 0:18–0:19.5 · Rosa hands back the barn
 
@@ -54,21 +56,21 @@
 
 **Camera C** — Ben reaches for the loose print. Rosa slides it back to him with one hand, her eyes still on her work. Keep the barn visible through the handoff.
 
-### 07 · 0:19.5–0:22 · How much land?
+### 07 · 0:19.5–0:22 · Does it have Wi-Fi?
 
 ![Ben studies the red-barn cover with renewed interest as Rosa continues looking at her work](Storyboard%20Frames/07%20-%20How%20much%20land.png)
 
-**Camera C · Tighter reaction** — Ben lifts the loose cover, studies the field around the barn, and asks in earnest. Let Rosa keep her eyes on her work through the cut.
+**Camera C · Tighter reaction** — Ben lifts the loose cover, studies the barn like a property listing, and asks in earnest. Let Rosa keep her eyes on her work through the cut.
 
-**BEN** “How much land are we talking?”
+**BEN** “Does the barn have Wi-Fi?”
 
-### 08 · 0:22–0:26 · Explore Cover Generator
+### 08 · 0:22–0:26 · Create Your First 6 Cover Concepts Free
 
-![BookAutoAI end card reading Explore Cover Generator](Storyboard%20Frames/08%20-%20Explore%20Cover%20Generator.png)
+![BookAutoAI end card offering the first six cover concepts free with an account](Storyboard%20Frames/08%20-%20Create%20Your%20First%206%20Cover%20Concepts%20Free.png)
 
-**End card** — Hold **BookAutoAI** and **Explore Cover Generator** for four seconds.
+**End card** — Hold **BookAutoAI**, **Create Your First 6 Cover Concepts Free**, and **Account required** for four seconds.
 
-**Destination** — [BookAutoAI Cover Generator](https://bookautoai.com/book-cover-generator-processing)
+**Destination** — [BookAutoAI cover concept offer](https://bookautoai.com/book-cover-generator-processing)
 
 ## Production checks
 

@@ -14,7 +14,7 @@
 
 **Camera A** — Lucas is already leaning into the MacBook as he types the extra line. Auto peels the **PAGE 13** sticker from the old proof beside the cream coffee mug. Maya looks from Lucas to the two loose draft pages on her side of the workbench.
 
-**LUCAS, across 01–02** “I fixed page twelve. Page thirteen is taking it personally.”
+**LUCAS, across 01–02** “I added one line. Why is Chapter Three in pieces?”
 
 ### 02 · 0:02.5–0:05 · The heading gets stranded
 
@@ -22,7 +22,7 @@
 
 **Camera X · Staged document insert** — Show the added sentence and the **Chapter 3** heading alone near the bottom of page 13. Its first paragraph starts on the facing page. Hold both pages through the end of Lucas’s line.
 
-**Opening overlay** — **One edit. Another layout fix.**
+**Opening overlay** — **One edit. One stranded heading.**
 
 ### 03 · 0:05–0:08 · Compare the loose openings
 
@@ -30,7 +30,7 @@
 
 **Camera C** — Maya sets the loose chapter openings side by side. Chapter 2 has a bold heading high on the left. Chapter 3 has a centered italic heading set lower. Hold on the difference as she moves to the preview.
 
-**MAYA, across 03–04** “Format the whole book in BookAutoAI. Then check the pages.”
+**MAYA, across 03–04** “Let’s give both chapters the same layout.”
 
 ### 04 · 0:08–0:10 · Open the interior preview
 
@@ -44,7 +44,7 @@
 
 **Camera X · Product detail** — Hold the Chapter 2 opening on page 12. Leave the facing page, chapter label, text block, and page numbers visible so the next shot has clear reference points.
 
-**MICHELE, voice-over across 05–06** “Preview the chapter openings, spacing, and page numbers before you export.”
+**MICHELE, voice-over across 05–06** “In BookAutoAI, preview your formatted pages. Check the headings, margins, and page numbers before you export.”
 
 ### 06 · 0:14–0:18 · Turn to the Chapter 3 opening
 
@@ -68,13 +68,13 @@
 
 **LUCAS** “This page is done.”
 
-### 09 · 0:22–0:26 · See the Formatting Workflow
+### 09 · 0:22–0:26 · Preview a Formatted Page
 
-![BookAutoAI end card with See the Formatting Workflow and Publishing tools on paid plans](Storyboard%20Frames/09%20-%20See%20the%20Formatting%20Workflow.png)
+![BookAutoAI end card with Preview a Formatted Page and Formatting tools on paid plans](Storyboard%20Frames/09%20-%20Preview%20a%20Formatted%20Page.png)
 
-**End card** — Hold **BookAutoAI**, **See the Formatting Workflow**, and **Publishing tools on paid plans** for four seconds.
+**End card** — Hold **BookAutoAI**, **Preview a Formatted Page**, and **Formatting tools on paid plans** for four seconds.
 
-**Destination** — [BookAutoAI formatting and export workflow](https://bookautoai.com/ai-book-generator)
+**Destination** — [BookAutoAI sample formatting preview](https://bookautoai.com/ai-book-generator#formattingPreview)
 
 ## Production checks
 
