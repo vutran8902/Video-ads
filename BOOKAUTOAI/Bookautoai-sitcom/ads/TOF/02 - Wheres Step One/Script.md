@@ -58,4 +58,4 @@ Use the approved [cast sheets and voices](../../README.md#cast-and-starter-premi
 
 Let the unfolding chart supply the opening sound. Use soft keys and brushed percussion under the conversation. Cut the music for the lamination line, then play the closing sting. Use an actual preview of the management topic. Let the screen cut stand for elapsed time.
 
-**Intent and offer** — The buyer wants to turn workshop material into a nonfiction book. The consultant landing page offers a reader promise and chapter outline from a submitted idea. [Marketing framework](../../bookautoai-marketing.md) · [BookAutoAI for consultants](https://bookautoai.com/for-consultants)
+**Intent and offer** — The buyer wants to turn workshop material into a nonfiction book. The consultant landing page offers a reader promise and chapter outline from a submitted idea. [Marketing framework](../../../bookautoai-marketing.md) · [BookAutoAI for consultants](https://bookautoai.com/for-consultants)
