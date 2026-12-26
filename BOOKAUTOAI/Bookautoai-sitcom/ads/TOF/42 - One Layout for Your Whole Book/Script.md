@@ -1,5 +1,7 @@
 # 42 · One Layout for Your Whole Book
 
+[Storyboard](Storyboard.md)
+
 **Audience** — Nonfiction authors who keep fixing page breaks, headings, and spacing every time they revise a manuscript.
 
 **Angle** — Format the book in BookAutoAI and check the chapter openings in the interior preview before export.
