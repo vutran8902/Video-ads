@@ -1,5 +1,7 @@
 # 43 · Your Cover Is Selling the Wrong Book
 
+[Storyboard](Storyboard.md)
+
 **Audience** — Nonfiction authors whose cover looks polished and gives buyers the wrong idea about what’s inside.
 
 **Angle** — Start cover directions from the saved book’s reader and subject. Choose the direction that makes the promise clear at thumbnail size.

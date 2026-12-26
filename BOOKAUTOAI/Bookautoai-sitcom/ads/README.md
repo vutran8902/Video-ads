@@ -31,7 +31,7 @@ These ads introduce a publishing opportunity or a problem the viewer already rec
 - 40 · Write Your First Chapter Free · [Script](TOF/40%20-%20Write%20Your%20First%20Chapter%20Free/Script.md) · [Storyboard](TOF/40%20-%20Write%20Your%20First%20Chapter%20Free/Storyboard.md)
 - 41 · Stop Copying Your Book Out of Chat · [Script](TOF/41%20-%20Stop%20Copying%20Your%20Book%20Out%20of%20Chat/Script.md) · [Storyboard](TOF/41%20-%20Stop%20Copying%20Your%20Book%20Out%20of%20Chat/Storyboard.md)
 - 42 · One Layout for Your Whole Book · [Script](TOF/42%20-%20One%20Layout%20for%20Your%20Whole%20Book/Script.md) · [Storyboard](TOF/42%20-%20One%20Layout%20for%20Your%20Whole%20Book/Storyboard.md)
-- 43 · Your Cover Is Selling the Wrong Book · [Script](TOF/43%20-%20Your%20Cover%20Is%20Selling%20the%20Wrong%20Book/Script.md)
+- 43 · Your Cover Is Selling the Wrong Book · [Script](TOF/43%20-%20Your%20Cover%20Is%20Selling%20the%20Wrong%20Book/Script.md) · [Storyboard](TOF/43%20-%20Your%20Cover%20Is%20Selling%20the%20Wrong%20Book/Storyboard.md)
 - 44 · Still Waiting on the Recipe Photos? · [Script](TOF/44%20-%20Still%20Waiting%20on%20the%20Recipe%20Photos/Script.md)
 - 45 · Give Your Ebook a Contents Menu · [Script](TOF/45%20-%20Give%20Your%20Ebook%20a%20Contents%20Menu/Script.md)
 - 46 · Your Book Is Buried in Voice Notes · [Script](TOF/46%20-%20Your%20Book%20Is%20Buried%20in%20Voice%20Notes/Script.md)
