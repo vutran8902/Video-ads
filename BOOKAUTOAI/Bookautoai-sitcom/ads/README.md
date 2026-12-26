@@ -28,6 +28,7 @@ These ads introduce a publishing opportunity or a problem the viewer already rec
 - 29 · Add It to the Basket · [Script](TOF/29%20-%20Add%20It%20to%20the%20Basket/Script.md)
 - 37 · Show the Movement on the Page · [Script](TOF/37%20-%20Show%20the%20Movement%20on%20the%20Page/Script.md) · [Storyboard](TOF/37%20-%20Show%20the%20Movement%20on%20the%20Page/Storyboard.md)
 - 38 · Get Your Book Ready for Paperback · [Script](TOF/38%20-%20Get%20Your%20Book%20Ready%20for%20Paperback/Script.md) · [Storyboard](TOF/38%20-%20Get%20Your%20Book%20Ready%20for%20Paperback/Storyboard.md)
+- 40 · Write Your First Chapter Free · [Script](TOF/40%20-%20Write%20Your%20First%20Chapter%20Free/Script.md) · [Storyboard](TOF/40%20-%20Write%20Your%20First%20Chapter%20Free/Storyboard.md)
 
 ## BOF · Evaluate BookAutoAI
 
