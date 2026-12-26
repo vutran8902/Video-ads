@@ -1,5 +1,7 @@
 # 41 · Stop Copying Your Book Out of Chat
 
+[Storyboard](Storyboard.md)
+
 **Audience** — Nonfiction authors who can get chapters out of a chat tool and still have to assemble the book themselves.
 
 **Angle** — Keep the whole editable draft, cover, and formatted pages in one BookAutoAI project. Show the book the viewer is trying to make.
