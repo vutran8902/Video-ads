@@ -1,36 +1,38 @@
 # 48 · Make Your Draft Sound Like You
 
-**Audience** — Nonfiction authors who have a draft and wince when they hear its stiff phrasing aloud.
+[Storyboard](Storyboard.md)
 
-**Angle** — Rewrite one awkward passage in BookAutoAI, then check that it still says what the author means.
+**Audience** — Nonfiction authors whose draft is technically right but sounds stiff when someone reads it back.
+
+**Angle** — Compare a stiff sentence, a rewrite suggestion, and the author’s own final wording. Let viewers preview the manuscript editor.
 
 **Runtime** — 26 seconds, 16:9. Rosa, Maya, and Ben, with Michele on voice-over. SET-01, Maya’s Studio.
 
 ## Script
 
-### 0:00–0:05 · Who talks like that? · A → C
+### 0:00–0:05 · An announcement about dirt · A → C
 
-Ben reads from Rosa’s balcony gardening draft with the seriousness of an airport announcement. Rosa sets a small potted plant in front of him.
+Ben reads from *Gardening on a West-Facing Balcony* like he’s making an airport announcement. Rosa sets a small pot in front of him. Maya looks up.
 
 **BEN** “Assess the moisture level of the growing medium.”
 
 **ROSA** “It’s dirt, Benjamin.”
 
-**Opening overlay** — When your draft sounds nothing like you
+**Opening overlay** — **Does your draft sound like you?**
 
-### 0:05–0:11 · Rewrite the stiff bit · X
+### 0:05–0:11 · Ask for a plainer sentence · X
 
-Open Rosa’s chapter in the BookAutoAI manuscript editor. Select that passage and use the available writing tool to request simpler wording. Use the actual credit review step if shown.
+Open that passage in BookAutoAI. Select the stiff line and request simpler wording with the writing tool. If the action is shown, include the credit review as it appears on screen.
 
-**MICHELE, voice-over** “Rewrite a stiff passage in BookAutoAI, then make the wording your own.”
+**MICHELE, voice-over** “Select the stiff sentence in BookAutoAI and ask for simpler wording.”
 
-### 0:11–0:18 · Read it back · X → C
+### 0:11–0:18 · Put Rosa’s words on the page · X
 
-Show the suggested version. Rosa checks it against what she teaches and edits the final opening to **Check the soil before you water.** Give the sentence a readable hold in the manuscript.
+Show the actual suggestion, then Rosa edits it to **Check the soil before you water.** Hold the finished sentence long enough to read.
 
-**ROSA** “Read that one.”
+**MICHELE, voice-over** “Review the suggestion. Keep the words you’d actually say.”
 
-**Proof overlay** — Rewrite · Review · Edit
+**Proof overlay** — **Rosa’s final edit**
 
 ### 0:18–0:22 · Ben assesses the dirt · C
 
@@ -42,16 +44,17 @@ Ben puts a finger into the soil and looks up.
 
 ### 0:22–0:26 · End card
 
-**On screen** — **BookAutoAI** / **See the Editing Workflow** / Rewriting tools on paid plans
+**On screen** — **BookAutoAI** / **Preview the Manuscript Editor** / Rewriting tools on paid plans
 
 ## Ad copy
 
-**Primary text** — Does your draft sound stiff out loud? Rewrite a passage in BookAutoAI and keep the wording you’d actually say.
+**Primary text** — Does your draft sound stiff out loud? Preview BookAutoAI’s editor for revising nonfiction in words you’d actually say.
 
 **Headline** — Make Your Draft Sound Like You
 
-**Destination** — [BookAutoAI manuscript editing](https://bookautoai.com/ai-book-generator)
+**Destination** — [BookAutoAI manuscript editor preview](https://bookautoai.com/ai-book-generator#tools)
 
 ## Production notes
 
-Use a paid demo account with writing tools enabled. Treat the stiff line as Rosa’s staged working text and capture the actual suggestion. Use Rosa’s final edit for the exact line shown, then read it aloud in the reaction beat. [BookAutoAI revision guide](https://blog.bookautoai.com/revise-ai-generated-manuscript/) · [Manuscript editor and writing tools reference](../../../../The%20Assembly/References/Product%20Wireframes/10-manuscript-editor.png)
+- Capture the live writing tool on a paid demo account and keep its real suggestion visible before Rosa’s manual edit. Carry the gardening title over from [Ad 43](../43%20-%20Your%20Cover%20Is%20Selling%20the%20Wrong%20Book/Storyboard.md). [Manuscript editor and writing tools reference](../../../../The%20Assembly/References/Product%20Wireframes/10-manuscript-editor.png) · [BookAutoAI revision guide](https://blog.bookautoai.com/revise-ai-generated-manuscript/)
+- The click leads to the product section where viewers can select **Preview the manuscript editor**. Track preview opens and how many visitors continue to a manuscript project. [Direct-response marketing guide](../../../bookautoai-marketing.md#direct-response-rules-for-bookautoai)

@@ -33,9 +33,9 @@ These ads introduce a publishing opportunity or a problem the viewer already rec
 - 42 · One Layout for Your Whole Book · [Script](TOF/42%20-%20One%20Layout%20for%20Your%20Whole%20Book/Script.md) · [Storyboard](TOF/42%20-%20One%20Layout%20for%20Your%20Whole%20Book/Storyboard.md)
 - 43 · Your Cover Is Selling the Wrong Book · [Script](TOF/43%20-%20Your%20Cover%20Is%20Selling%20the%20Wrong%20Book/Script.md) · [Storyboard](TOF/43%20-%20Your%20Cover%20Is%20Selling%20the%20Wrong%20Book/Storyboard.md)
 - 44 · Still Waiting on the Recipe Photos? · [Script](TOF/44%20-%20Still%20Waiting%20on%20the%20Recipe%20Photos/Script.md) · [Storyboard](TOF/44%20-%20Still%20Waiting%20on%20the%20Recipe%20Photos/Storyboard.md)
-- 45 · Give Your Ebook a Contents Menu · [Script](TOF/45%20-%20Give%20Your%20Ebook%20a%20Contents%20Menu/Script.md)
-- 46 · Your Book Is Buried in Voice Notes · [Script](TOF/46%20-%20Your%20Book%20Is%20Buried%20in%20Voice%20Notes/Script.md)
-- 48 · Make Your Draft Sound Like You · [Script](TOF/48%20-%20Make%20Your%20Draft%20Sound%20Like%20You/Script.md)
+- 45 · Give Your Ebook a Contents Menu · [Script](TOF/45%20-%20Give%20Your%20Ebook%20a%20Contents%20Menu/Script.md) · [Storyboard](TOF/45%20-%20Give%20Your%20Ebook%20a%20Contents%20Menu/Storyboard.md)
+- 46 · Your Book Is Buried in Voice Notes · [Script](TOF/46%20-%20Your%20Book%20Is%20Buried%20in%20Voice%20Notes/Script.md) · [Storyboard](TOF/46%20-%20Your%20Book%20Is%20Buried%20in%20Voice%20Notes/Storyboard.md)
+- 48 · Make Your Draft Sound Like You · [Script](TOF/48%20-%20Make%20Your%20Draft%20Sound%20Like%20You/Script.md) · [Storyboard](TOF/48%20-%20Make%20Your%20Draft%20Sound%20Like%20You/Storyboard.md)
 - 50 · Stop Exporting Ebooks One at a Time · [Script](TOF/50%20-%20Stop%20Exporting%20Ebooks%20One%20at%20a%20Time/Script.md)
 
 ## BOF · Evaluate BookAutoAI

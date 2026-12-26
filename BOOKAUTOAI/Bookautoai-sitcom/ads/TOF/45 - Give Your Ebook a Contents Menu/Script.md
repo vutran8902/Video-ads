@@ -1,36 +1,38 @@
 # 45 · Give Your Ebook a Contents Menu
 
-**Audience** — Authors of practical nonfiction guides whose readers need to jump straight to a chapter on a phone or e-reader.
+[Storyboard](Storyboard.md)
 
-**Angle** — Give the ebook a table of contents and check that a chapter entry opens the right page in the exported EPUB.
+**Audience** — Authors preparing a practical nonfiction ebook that readers will use to look up a specific task.
+
+**Angle** — Show a reader stuck swiping, then show the same book opening to the right chapter from its contents menu.
 
 **Runtime** — 25 seconds, 16:9. Ben, Maya, and Auto, with Michele on voice-over. SET-04, Export Station.
 
 ## Script
 
-### 0:00–0:05 · Where’s the measuring guide? · A → X
+### 0:00–0:05 · The doorway is waiting · A → X
 
-Ben swipes through a long, fixed-layout draft on his phone while Maya waits with a tape measure. Auto holds the other end of the tape against the edge of a doorway.
+Maya stretches a tape measure across the doorway with Auto. Ben swipes through the fixed-layout review copy of *A First Apartment That Works*. He’s still on the dedication.
 
 **MAYA** “Which chapter tells me if the sofa fits?”
 
-**Opening overlay** — Readers need to find the chapter
+**Opening overlay** — **Still swiping to find the right chapter?**
 
-### 0:05–0:11 · Add ebook navigation · X
+### 0:05–0:10 · Give the ebook linked contents · X
 
-Maya opens the saved *A First Apartment That Works* manuscript in BookAutoAI’s EPUB Converter. Show the table-of-contents options. Cut to the exported ebook open in the phone’s reader app.
+Open the same manuscript in BookAutoAI’s EPUB Converter. Show the linked-contents option, then cut past conversion to the exported ebook in a reader app.
 
-**MICHELE, voice-over** “Prepare your ebook with a chapter menu in BookAutoAI’s EPUB Converter.”
+**MICHELE, voice-over** “Add linked contents when you convert your book to EPUB in BookAutoAI.”
 
-### 0:11–0:17 · Jump straight to the chapter · X
+### 0:10–0:17 · Tap straight to the answer · X
 
-Tap the contents menu and choose **Measure for a Sofa**. Hold the chapter opening and its first instruction. Maya reaches for the tape on the cut.
+Open the contents menu. Tap **Measure for a Sofa**. Hold the chapter opening and its first instruction, **Measure the clear width between the doorjambs.**
 
-**Proof overlay** — Tap a chapter. Open it.
+**MICHELE, voice-over** “Open the finished EPUB and check where the chapter link takes you.”
 
 ### 0:17–0:21 · Ben was close · C
 
-Auto holds the tape steady as Maya reads the measurement. Ben folds his arms, still holding his phone.
+Maya reads the tape measure while Auto holds it steady. Ben looks up from his phone.
 
 **BEN** “I was almost there.”
 
@@ -38,16 +40,17 @@ Auto holds the tape steady as Maya reads the measurement. Ben folds his arms, st
 
 ### 0:21–0:25 · End card
 
-**On screen** — **BookAutoAI** / **See EPUB Converter** / Included with paid plans
+**On screen** — **BookAutoAI** / **Get EPUB Converter** / Included with paid plans
 
 ## Ad copy
 
-**Primary text** — Help readers find the chapter they need. Prepare your EPUB with a table of contents and check it in a reader app.
+**Primary text** — Still swiping to find the right chapter? Give your nonfiction EPUB linked contents with BookAutoAI’s paid-plan converter.
 
-**Headline** — Make Your Ebook Easy to Navigate
+**Headline** — Give Your Ebook Linked Contents
 
-**Destination** — [BookAutoAI EPUB Converter](https://bookautoai.com/epub-converter)
+**Destination** — [Get BookAutoAI EPUB Converter](https://bookautoai.com/epub-converter)
 
 ## Production notes
 
-Use the same title and chapter in the manuscript, converter, and exported ebook. Record the actual tap through the contents menu in a compatible reader. If the demo uses a different chapter title, use that title on screen and keep the spoken sofa setup matched to the chosen passage. [BookAutoAI EPUB Converter](https://bookautoai.com/epub-converter) · [EPUB Converter screen reference](../../../../Screenrecord/Nonfiction/18%20-%20EPUB%20Converter.png)
+- Capture the same manuscript in the converter and the EPUB reader. Use the same title, chapter name, and first instruction across the tap and the result. The dedication belongs to the staged review copy. [EPUB Converter screen reference](../../../../Screenrecord/Nonfiction/18%20-%20EPUB%20Converter.png) · [BookAutoAI EPUB Converter](https://bookautoai.com/epub-converter)
+- Track converter starts and completed exports from this creative. [Direct-response marketing guide](../../../bookautoai-marketing.md#direct-response-rules-for-bookautoai)
