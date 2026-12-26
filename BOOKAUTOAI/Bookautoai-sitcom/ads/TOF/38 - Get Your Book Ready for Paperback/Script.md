@@ -2,46 +2,64 @@
 
 [Storyboard](Storyboard.md)
 
-**Audience** — Nonfiction writers who have chapters in a document and want to turn them into a paperback they can submit.
+**Audience** — Nonfiction authors with a finished manuscript and front-cover art who are getting ready to upload a KDP paperback.
 
-**Angle** — Prepare the two paperback pieces an author can inspect before upload, the formatted interior and the full cover wrap.
+**Angle** — Check for two matching files before upload. BookAutoAI helps prepare the formatted interior and the full wrap from the same book project.
 
-**Runtime** — 28 seconds, 16:9. Ben, Lucas, Maya and Auto, with Michele on voice-over. SET-04, Export Station.
+**Runtime** — 28 seconds, 16:9. Ben, Lucas, Maya, and Auto, with Michele on voice-over. SET-04, Export Station.
 
 ## Script
 
-### 0:00–0:05 · He brought a cover · A → X
+### 0:00–0:05 · The front is ready · A → X
 
-Ben proudly holds up the printed front of *Finish First*. Auto flips the sheet over. The back is blank.
+Ben holds up the glossy front of *Finish First* like he's ready for the final check. Auto flips the loose print toward him. The back is blank.
 
-**MICHELE, voice-over** “Turn your nonfiction manuscript into paperback files you can review.”
+**MICHELE, voice-over** “Uploading a paperback? Check for these two files.”
 
-### 0:05–0:17 · Put both files in view · X
+**BEN** “That side’s a draft.”
 
-Open the project’s preview. Show one formatted interior spread, then the corresponding full cover wrap with back, spine and front. Show the separate files in the export folder and hold on the title matching both.
+**Opening overlay** — **Paperback upload checklist**
 
-**LUCAS** “BookAutoAI helps you prepare the print interior and full cover wrap. You check the files before you upload.”
+### 0:05–0:13 · Show the pages and the wrap · X
 
-### 0:17–0:24 · The part he forgot · C
+Open the *Finish First* project in BookAutoAI. Show a formatted interior spread with chapter text, margins, and page numbers. Cut to the full cover in the same project. Show the back, spine, and front together, with the same front Ben held up.
 
-Ben traces the title on the proof’s spine and sets the proof upright. Maya turns it so the back faces him.
+**LUCAS, off camera** “In BookAutoAI, review your formatted pages. Then check the back, spine, and front in one cover wrap.”
 
-**MAYA** “Now I can find out what it’s about.”
+**Proof overlays** — **Interior PDF** / **Full cover wrap**
 
-Ben reads his own back-cover copy for one quiet beat.
+### 0:13–0:17 · Check the pair · X
+
+Show **Finish First - Interior.pdf** and **Finish First - Cover Wrap.pdf** in the same export folder. Hold on both filenames. Both carry the title Ben started with.
+
+**LUCAS, off camera** “Export both. Review them before you upload.”
+
+**On screen** — **Paperback tools on paid plans**
+
+### 0:17–0:24 · It’s personal · C
+
+Ben runs his finger down the title on the bound proof. Maya turns it to the now-printed back. Ben follows the first line of his own copy, then looks up at her.
+
+**BEN** “Finish one thing this week. Feels personal.”
+
+**MAYA** “You wrote it.”
+
+Hold on Ben as he looks back at the book.
 
 ### 0:24–0:28 · End card
 
-**On screen** — **BookAutoAI** / **See the Paperback Workflow**
+**On screen** — **BookAutoAI** / **See the Paperback File Checklist** / Interior PDF · Full cover wrap
 
 ## Ad copy
 
-**Primary text** — Get your nonfiction draft ready for paperback with a formatted interior and full cover wrap you can inspect.
+**Primary text** — Uploading a KDP paperback? Use BookAutoAI’s checklist to review your interior PDF and full cover wrap before you submit.
 
-**Headline** — Get Your Book Ready for Print
+**Headline** — Check Your Two Paperback Files
 
-**Destination** — [BookAutoAI paperback workflow and file checklist](https://bookautoai.com/amazon-kdp-book-generator#kdp-files)
+**Destination** — [BookAutoAI paperback file checklist](https://bookautoai.com/amazon-kdp-book-generator#kdp-files)
 
 ## Production notes
 
-Use a paid-plan demo project with real, matching exports. Treat *Finish First* as a demo proof for the spot. Hold the back, spine and front in their actual order. Add **Interior PDF** and **Full cover wrap** as editorial labels. [Cover Studio reference](../../../../Screenrecord/Nonfiction/15%20-%20Cover%20Studio%20-%20Generate%20a%20Cover.png) · [Cast and wardrobe](../../../Scene-Quality.md)
+- Use a paid-plan demo project with real, matching exports. Let the viewer see both filenames before the cut. The author reviews and uploads the files through their own KDP account. [KDP upload guidance](https://kdp.amazon.com/en_US/help/topic/G200735480)
+- Carry the same *Finish First* artwork across the loose print, wrap, and bound proof. Match the final page count, trim size, and paper type when sizing the wrap. Keep the back, spine, and front in order. [Cover Studio reference](../../../../Screenrecord/Nonfiction/15%20-%20Cover%20Studio%20-%20Generate%20a%20Cover.png) · [KDP paperback cover requirements](https://kdp.amazon.com/en_US/help/topic/G201953020) · [Cast and wardrobe](../../../Scene-Quality.md)
+- Send the click directly to the file checklist. For a paid test, use a distinct creative tracking ID and compare cost per checklist view, then track how many visitors continue to the paperback workflow. [Direct-response marketing guide](../../../bookautoai-marketing.md#direct-response-rules-for-bookautoai)
