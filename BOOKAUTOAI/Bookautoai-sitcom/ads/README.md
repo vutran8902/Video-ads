@@ -37,6 +37,7 @@ These ads introduce a publishing opportunity or a problem the viewer already rec
 - 46 · Your Book Is Buried in Voice Notes · [Script](TOF/46%20-%20Your%20Book%20Is%20Buried%20in%20Voice%20Notes/Script.md) · [Storyboard](TOF/46%20-%20Your%20Book%20Is%20Buried%20in%20Voice%20Notes/Storyboard.md)
 - 48 · Make Your Draft Sound Like You · [Script](TOF/48%20-%20Make%20Your%20Draft%20Sound%20Like%20You/Script.md) · [Storyboard](TOF/48%20-%20Make%20Your%20Draft%20Sound%20Like%20You/Storyboard.md)
 - 50 · Stop Exporting Ebooks One at a Time · [Script](TOF/50%20-%20Stop%20Exporting%20Ebooks%20One%20at%20a%20Time/Script.md)
+- 61 · Give That Book an Afternoon · [Script](TOF/61/Script.md) · [Storyboard](TOF/61/Storyboard.md)
 
 ## BOF · Evaluate BookAutoAI
 
