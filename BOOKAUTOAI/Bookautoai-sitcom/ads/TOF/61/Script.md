@@ -40,7 +40,7 @@ Open the full chapter list and select **Make Room for Tomorrow**. Ben replaces *
 
 ### 0:15–0:19 · Build the cover and pages · X
 
-Match the edited line into the formatted interior. Show the deep green cover beside the pages, with the title visible on both.
+Match the edited line into the formatted interior. Show Ben Billion’s teal-and-orange cover beside the pages, with the title visible on both.
 
 **MICHELE, voice-over** “Finish the cover and format the pages.”
 
@@ -78,4 +78,4 @@ Back at the desk, Ben holds his paperback proof. The same yellow reminder sticks
 
 - Follow the same title and edited line from the draft to the inspected exports. Use an eligible paid demo account for the signed-in workflow. The public CTA opens the tools section with the manuscript editor preview. [Product workflow](https://bookautoai.com/ai-book-generator#ai-book-generator-workflow)
 - “Give that book an afternoon” asks viewers to work on the project. A timed version may say **“We put this nonfiction book together in one afternoon”** after a recorded run reaches these outputs. Show the starting manuscript, word count, real start and export times, elapsed waits, and author review. See “The afternoon ad” in `BOOKAUTOAI/market-manesfesto.md`.
-- The draft history, handwritten note, and book title are staged for the scene. Keep the physical book and screen cover matched. Show the author’s file check before the publish decision.
+- The draft history, handwritten note, and book title are staged for the scene. Use the supplied cover for both the on-screen preview and the physical book. Show the author’s file check before the publish decision. [Approved front cover](The%20Clear%20Desk%20Handbook%20-%20Front%20Cover.png)

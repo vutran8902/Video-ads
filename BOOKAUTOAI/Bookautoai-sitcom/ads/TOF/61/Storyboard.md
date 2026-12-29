@@ -46,9 +46,9 @@
 
 ### 05 · 0:15–0:19 · Cover and formatted pages
 
-![The green cover and formatted spread carry the same book title and Ben’s new opening line](Storyboard%20Frames/05%20-%20Cover%20and%20formatted%20pages.png)
+![Ben Billion’s teal cover with an orange desk tray sits beside the formatted spread with Ben’s new opening line](Storyboard%20Frames/05%20-%20Cover%20and%20formatted%20pages.png)
 
-**Camera X · Cover and print layout** — Match Ben’s edited line into the formatted page. Hold the forest-green cover beside the spread so the viewer sees the title and the layout together.
+**Camera X · Cover and print layout** — Match Ben’s edited line into the formatted page. Hold the supplied cover beside the spread so the viewer can read the title and the **Ben Billion** byline. [Approved front cover](The%20Clear%20Desk%20Handbook%20-%20Front%20Cover.png)
 
 **MICHELE, voice-over** “Finish the cover and format the pages.”
 
@@ -66,7 +66,7 @@
 
 ![Ben holds The Clear Desk Handbook with a yellow note peeking out while Maya and Auto look on](Storyboard%20Frames/07%20-%20The%20reminder%20is%20a%20bookmark.png)
 
-**Camera C** — Ben angles the proof enough for the camera to read its title. The yellow reminder sticks out of the book. Maya looks at it. Let Ben glance back to her before his last line.
+**Camera C** — Ben angles the proof enough for the camera to read the title and byline on the approved cover. The yellow reminder sticks out of the book. Maya looks at it. Let Ben glance back to her before his last line.
 
 **MAYA** “You kept the reminder?”
 
@@ -83,7 +83,7 @@
 ## Production checks
 
 - Frame 02 is staged draft history. Frame 03 uses the approved BookAutoAI import capture with the story’s source file as an editorial callout. Frames 04–06 are labeled storyboard mockups. Record the signed-in editor, cover, layout, and actual exports on an eligible paid plan. [Import reference](../../../../Screenrecord/Nonfiction/09%20-%20Choose%20how%20to%20start.png) · [Manuscript editor reference](../../../../The%20Assembly/References/Product%20Wireframes/10-manuscript-editor.png) · [Cover Studio reference](../../../../Screenrecord/Nonfiction/15%20-%20Cover%20Studio%20-%20Generate%20a%20Cover.png) · [EPUB Converter reference](../../../../Screenrecord/Nonfiction/18%20-%20EPUB%20Converter.png)
-- Keep the title, cream lettering on forest green, yellow note, and revised line consistent across cuts. Use the same MacBook in any connected character coverage and fill the screen with the product inserts at the indicated beats.
+- Keep the approved cover’s bold cream lettering, deep teal background, orange tray, and **Ben Billion** byline consistent across cuts. Use the same yellow note, revised line, and MacBook throughout.
 - Use the afternoon as the hook. A timed claim belongs to a recorded example with an actual start and export time, book scope, and author review. See “The afternoon ad” in `BOOKAUTOAI/market-manesfesto.md`.
 - The offer structure follows Hormozi’s discussion of time and effort in chapter 6 of *$100M Offers*. The single CTA follows Kennedy’s direct-response rules in chapter 2 of *No B.S. Direct Marketing*. Find both titles in the local marketing library at `BOOKAUTOAI/Book/`.
 
@@ -92,4 +92,4 @@
 **Both shots** — 16:9, photoreal multicamera sitcom stills. Use the approved Ben, Maya, Auto, and studio references with warm practical light and clear eyelines. Ben wears his blue hoodie and backward navy cap. Maya wears her mustard camp shirt and round glasses. Auto wears his mustard scarf over the practical charcoal suit.
 
 - **Opening** — At the walnut desk, Ben handles a yellow reminder beside his loose manuscript. Maya shows him two more. Auto looks on with hands at his sides. Add the reminder text in the edit.
-- **Callback** — From the same desk, Ben holds the cream-on-green paperback with the yellow note as a bookmark. Maya notices the note. Auto looks at the book. Keep all three faces and the cover in frame.
+- **Callback** — From the same desk, Ben holds the teal paperback with the supplied orange-tray artwork and a yellow note as a bookmark. Maya notices the note. Auto looks at the book. Keep all three faces and the cover in frame.
